@@ -1,0 +1,53 @@
+// Ring 11 of the expansion: the French novelists, poets and playwrights that Dostoevsky, Turgenev,
+// Tolstoy, Chekhov and Nietzsche name. Every link is tied to a public-domain translation already
+// registered in data/texts.json, and gets a text check in data/checks.json.
+import { loadDb, upsert } from '../lib/store.mjs';
+const NOTE = 'Ring 11 (the French novelists and poets)';
+const on = '2026-12-14';
+const thinkers = [
+  { id: 'moliere', name: 'Molière', born: 1622, died: 1673, origin: 'France', summary: 'French comic playwright and actor, author of Tartuffe, The Misanthrope, George Dandin and The Imaginary Invalid, whose characters became bywords for types of folly.' },
+  { id: 'stendhal', name: 'Stendhal', born: 1783, died: 1842, origin: 'France', summary: 'Pen name of Marie-Henri Beyle, French novelist of The Red and the Black and The Charterhouse of Parma, and author of the treatise On Love.' },
+  { id: 'paul-de-kock', name: 'Paul de Kock', born: 1793, died: 1871, origin: 'France', summary: 'French author of a great many comic novels of Parisian lower-middle-class life, widely read in Russia in the 1840s and thought somewhat risqué.' },
+  { id: 'balzac', name: 'Honoré de Balzac', born: 1799, died: 1850, origin: 'France', summary: 'French novelist of La Comédie humaine, close to a hundred linked novels and stories of French society after Napoleon. Dostoevsky\'s first published work was a translation of his Eugénie Grandet (1844).' },
+  { id: 'victor-hugo', name: 'Victor Hugo', born: 1802, died: 1885, origin: 'France', summary: 'French poet, playwright and novelist who led French Romanticism, spent nearly twenty years in exile under Napoleon III, and wrote Notre-Dame de Paris and Les Misérables.' },
+  { id: 'george-sand', name: 'George Sand', born: 1804, died: 1876, origin: 'France', summary: 'Pen name of Aurore Dupin, French novelist whose books on love, women\'s freedom and social reform made her one of the most widely read writers in Europe, not least in Russia in the 1840s.' },
+  { id: 'baudelaire', name: 'Charles Baudelaire', born: 1821, died: 1867, origin: 'France', summary: 'French poet of Les Fleurs du mal (1857), which was prosecuted for offending public morals, and translator of Poe; a forerunner of the Symbolists and Decadents.' },
+  { id: 'zola', name: 'Émile Zola', born: 1840, died: 1902, origin: 'France', summary: 'French novelist who led naturalism, wrote the twenty-novel Rougon-Macquart cycle, and in 1898 accused the army of a cover-up in the Dreyfus affair with "J\'accuse…!".' },
+];
+const works = [
+  { id: 'hugo-notre-dame', title: 'Notre-Dame de Paris', author: 'victor-hugo', year: 1831, form: 'novel', overview: 'A historical novel of Paris under Louis XI, built around the cathedral: the archdeacon Frollo\'s obsession with the dancer Esmeralda, and the bell-ringer Quasimodo who loves her.', key_points: ['Opens with a mystery play staged for the people at the Palais de Justice.', 'The cathedral itself as a book of stone, soon to be replaced by the printed book ("this will kill that").', 'Pity for the outcast and the deformed.'] },
+  { id: 'hugo-les-miserables', title: 'Les Misérables', author: 'victor-hugo', year: 1862, form: 'novel', overview: 'The convict Jean Valjean, turned to good by a bishop\'s mercy, spends his life redeeming himself while the policeman Javert pursues him, across France from 1815 to the Paris uprising of 1832 and after.', key_points: ['Mercy against the letter of the law.', 'Poverty as the social cause of crime.', 'Redemption through self-sacrifice.'] },
+  { id: 'baudelaire-fleurs-du-mal', title: 'The Flowers of Evil', original_title: 'Les Fleurs du mal', author: 'baudelaire', year: 1857, form: 'poem', overview: 'A collection of poems on beauty, sin, boredom and the modern city, arranged as a journey from "Spleen and Ideal" through Paris, wine and evil to revolt and death.', key_points: ['Beauty found in what is ugly, morbid or forbidden.', 'Ennui (spleen) as the vice of the modern soul.', 'Six poems were banned after the 1857 trial.'] },
+];
+const link = (id, from, to, locator, claim, src) => ({ id, from, to, type: 'references', locator, claim, sources: [{ source: src, locator }], added_by: 'claude', added_at: on });
+const links = [
+  // Dostoevsky
+  link('demons--george-sand--references', 'dostoevsky-demons', 'george-sand', 'Part I, ch. 1, §1; §9', 'Stepan Trofimovitch publishes in a progressive review that "advocated the views of George Sand", and tells the narrator that George Sand showed in one of her great novels how Christianity has failed to understand woman.', 'text-dostoevsky-demons'),
+  link('demons--paul-de-kock--references', 'dostoevsky-demons', 'paul-de-kock', 'Part I, ch. 1, §5; ch. 2, §4', 'Stepan Trofimovitch takes Tocqueville into the garden with a Paul de Kock in his pocket, and Varvara Petrovna reproaches him for reading "nothing but Paul de Kock".', 'text-dostoevsky-demons'),
+  link('karamazov--paul-de-kock--references', 'dostoevsky-karamazov', 'paul-de-kock', 'Part I, Book III, ch. 4', 'Dmitri calls his early debauches mere "wayside blossoms à la Paul de Kock".', 'text-dostoevsky-karamazov'),
+  link('poor-folk--paul-de-kock--references', 'dostoevsky-poor-folk', 'paul-de-kock', 'letter of June 26th', 'Makar Devushkin finds a Paul de Kock novel at Rataziaev\'s and refuses to bring it to Varvara: such a book is "unfit for your eyes".', 'text-dostoevsky-poor-folk'),
+  link('karamazov--notre-dame--references', 'dostoevsky-karamazov', 'hugo-notre-dame', 'Part II, Book V, ch. 5', 'Introducing "The Grand Inquisitor", Ivan recalls the mystery play staged for the people in Hugo\'s Notre-Dame de Paris, where the Virgin herself appears on stage, as a precedent for bringing heavenly powers to earth.', 'text-dostoevsky-karamazov'),
+  link('idiot--moliere--references', 'dostoevsky-idiot', 'moliere', 'Part IV, ch. 1', 'The narrator, writing about ordinary people, says Molière\'s Georges Dandin might exist exactly as presented, and that millions of husbands feel his "Tu l\'as voulu, Georges Dandin!" after the honeymoon.', 'text-dostoevsky-idiot'),
+  // Turgenev, Tolstoy, Chekhov
+  link('fathers-sons--george-sand--references', 'turgenev-fathers-sons', 'george-sand', 'ch. 13', 'Madame Kukshin scolds Sitnikov for praising George Sand again: "a retrograde woman", not to be compared with Emerson, who knows nothing of education or embryology.', 'text-turgenev-fathers-sons'),
+  link('what-is-art--les-miserables--references', 'tolstoy-what-is-art', 'hugo-les-miserables', 'ch. 16', 'Tolstoy names Hugo\'s Les Pauvres Gens and Les Misérables among his modern examples of the highest art, art flowing from love of God and man.', 'text-tolstoy-what-is-art'),
+  link('what-is-art--fleurs-du-mal--references', 'tolstoy-what-is-art', 'baudelaire-fleurs-du-mal', 'ch. 10', 'Tolstoy quotes poems from Les Fleurs du mal as examples of the new obscure poetry, and explains Baudelaire\'s and Verlaine\'s fame by art having become a mere amusement for the upper classes, which needs ever new novelties.', 'text-tolstoy-what-is-art'),
+  link('what-is-art--zola--references', 'tolstoy-what-is-art', 'zola', 'ch. 12; ch. 14', 'Tolstoy lists Zola among the modern writers extolled by critics, and says he read Zola\'s celebrated novels "with great effort" and was not touched by them for a moment.', 'text-tolstoy-what-is-art'),
+  link('what-is-art--moliere--references', 'tolstoy-what-is-art', 'moliere', 'ch. 16', 'Tolstoy says Molière\'s comedies, Don Quixote and Dickens come nearest to good universal art among modern works, but are mostly understood only by people of their own circle.', 'text-tolstoy-what-is-art'),
+  link('kingdom-of-god--zola--references', 'tolstoy-kingdom-of-god', 'zola', 'ch. 6', 'Tolstoy quotes Zola, "the most popular novelist in Europe", calling war a fatal necessity rooted in human nature, among the writers who see war as necessary.', 'text-tolstoy-kingdom-of-god'),
+  link('anna-karenina--zola--references', 'tolstoy-anna-karenina', 'zola', 'Part VII, ch. 10', 'Levin says the French carried conventionality further than anyone and so prize the return to realism; Anna says this "hits off French art now", naming Zola and Daudet.', 'text-tolstoy-anna-karenina'),
+  link('seagull--zola--references', 'chekhov-seagull', 'zola', 'Act I', 'Treplieff says Trigorin\'s stories are pleasing and talented, but after Tolstoy or Zola one does not enjoy Trigorin.', 'text-chekhov-seagull'),
+  // Nietzsche
+  link('twilight--george-sand--references', 'nietzsche-twilight', 'george-sand', '"Skirmishes of an Untimely Man", §6', 'Nietzsche finds George Sand\'s Lettres d\'un voyageur false and inflated, like everything that comes from Rousseau, and calls her a cold artist who wound herself up like a clock and wrote, "as cold as Hugo and Balzac".', 'text-nietzsche-twilight'),
+  link('bge--george-sand--references', 'nietzsche-beyond-good-evil', 'george-sand', 'Ch. VII, §233', 'Nietzsche calls it bad taste for a woman to cite Madame Roland, Madame de Staël or "Monsieur George Sand" as proof of anything in favour of woman.', 'text-nietzsche-beyond-good-evil'),
+  link('bge--balzac--references', 'nietzsche-beyond-good-evil', 'balzac', 'Ch. VI, §204; Ch. VIII, §256', 'Nietzsche borrows Balzac\'s "montrer ses plaies", and holds Balzac up as the type of the late Romantics: plebeian parvenus incapable of a noble tempo, working themselves almost to death.', 'text-nietzsche-beyond-good-evil'),
+  link('bge--stendhal--references', 'nietzsche-beyond-good-evil', 'stendhal', 'Ch. II, §39', 'Nietzsche quotes Stendhal, "this last great psychologist", for the free spirit: to be a good philosopher one must be dry, clear and without illusion.', 'text-nietzsche-beyond-good-evil'),
+  link('genealogy--stendhal--references', 'nietzsche-genealogy', 'stendhal', 'Third Essay, §6', 'Nietzsche sets Stendhal\'s definition of the beautiful as "une promesse de bonheur" against Kant\'s disinterested pleasure, and asks which of them is right.', 'text-nietzsche-genealogy'),
+  link('bge--moliere--references', 'nietzsche-beyond-good-evil', 'moliere', 'Ch. I, §11', 'Nietzsche compares Kant\'s "by means of a faculty" to the answer of the doctor in Molière: opium puts one to sleep by its virtus dormitiva.', 'text-nietzsche-beyond-good-evil'),
+];
+const db = await loadDb();
+const has = (c, id) => db[c].some((r) => r.id === id);
+for (const t of thinkers) if (!has('thinkers', t.id)) await upsert('thinkers', t, { note: NOTE });
+for (const w of works) if (!has('works', w.id)) await upsert('works', w, { note: NOTE });
+for (const l of links) if (!has('links', l.id)) await upsert('links', l, { note: NOTE });
+console.log('ring 11 applied');

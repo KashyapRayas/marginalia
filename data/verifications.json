@@ -4715,5 +4715,704 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 181,
+    "link": "demons--george-sand--references",
+    "kind": "text",
+    "patterns": [
+      "advocated the views of George Sand"
+    ],
+    "expected": "Part I, ch. 1, §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 1, §1",
+        "excerpt": "… a man they had lost) in a progressive monthly review, which translated Dickens and  advocated the views of George Sand, the beginning of a very profound investigation into the causes, I believe, of the extraordinary moral nobility of certain …",
+        "where": {
+          "part": 1,
+          "chapter": 1,
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 182,
+    "link": "demons--george-sand--references",
+    "kind": "text",
+    "patterns": [
+      "George Sand has so splendidly shown",
+      "understand woman"
+    ],
+    "expected": "Part I, ch. 1, §9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 1, §9",
+        "excerpt": "… Greek. The very fact that Christianity has failed to understand woman is enough, as  George Sand has so splendidly shown in one of her great novels. As for the bowings, fasting and all the rest of it, I don't …",
+        "where": {
+          "part": 1,
+          "chapter": 1,
+          "section": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 183,
+    "link": "demons--paul-de-kock--references",
+    "kind": "text",
+    "patterns": [
+      "De Tocqueville",
+      "Paul de Kock"
+    ],
+    "expected": "Part I, ch. 1, §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 1, §5",
+        "excerpt": "… the undertaking with a gesture of despair. It sometimes happened that he would take  De Tocqueville with him into the garden while he had a Paul de Kock in his pocket. But these are trivial matters.",
+        "where": {
+          "part": 1,
+          "chapter": 1,
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 184,
+    "link": "demons--paul-de-kock--references",
+    "kind": "text",
+    "patterns": [
+      "read nothing but Paul de Kock"
+    ],
+    "expected": "Part I, ch. 2, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 2, §4",
+        "excerpt": "… up impossible habits, you've grown feeble, you can't do without wine and cards, you  read nothing but Paul de Kock, and write nothing, while all of them write; all your time's wasted in gossip. How can you bring yourself …",
+        "where": {
+          "part": 1,
+          "chapter": 2,
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 185,
+    "link": "karamazov--paul-de-kock--references",
+    "kind": "text",
+    "patterns": [
+      "wayside blossoms",
+      "Paul de Kock"
+    ],
+    "expected": "Part I, Book III, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, Book III, ch. 4",
+        "excerpt": "… your eyes flashed. Enough of this filth with you. And all this was nothing much— wayside blossoms _à la_ Paul de Kock—though the cruel insect had already grown strong in my soul. I’ve a perfect album of reminiscences, brother. God …",
+        "where": {
+          "part": 1,
+          "book": 3,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 186,
+    "link": "poor-folk--paul-de-kock--references",
+    "kind": "text",
+    "patterns": [
+      "Paul de Kock",
+      "unfit for your eyes"
+    ],
+    "expected": "letter of June 26th",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2302",
+    "source_url": "https://www.gutenberg.org/ebooks/2302",
+    "edition": "Poor Folk, tr. C. J. Hogarth (Project Gutenberg #2302)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "letter of June 26th",
+        "excerpt": "… (for I certainly mean to bring one). The novel in question was one of  Paul de Kock’s, and not a novel for you to read. No, no! Such a work is unfit for your eyes. In fact, it is …",
+        "where": {
+          "letter": "June 26th"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 187,
+    "link": "karamazov--notre-dame--references",
+    "kind": "text",
+    "patterns": [
+      "Notre Dame de Paris",
+      "bon jugement"
+    ],
+    "expected": "Part II, Book V, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, Book V, ch. 5",
+        "excerpt": "… the stage. In those days it was done in all simplicity. In Victor Hugo’s _ Notre Dame de Paris_ an edifying and gratuitous spectacle was provided for the people in the Hôtel de Ville of Paris in the reign of …",
+        "where": {
+          "part": 2,
+          "book": 5,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 188,
+    "link": "idiot--moliere--references",
+    "kind": "text",
+    "patterns": [
+      "Georges Dandin",
+      "Moli.re"
+    ],
+    "expected": "Part IV, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2638",
+    "source_url": "https://www.gutenberg.org/ebooks/2638",
+    "edition": "The Idiot, tr. Eva Martin (Project Gutenberg #2638)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, ch. 1",
+        "excerpt": "… Nor does every husband feel bound to repeat at every step, “_Tu l’as voulu,  Georges Dandin!_” like another typical personage; and yet how many millions and billions of Georges Dandins there are in real life who feel inclined to …",
+        "where": {
+          "part": 4,
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 189,
+    "link": "fathers-sons--george-sand--references",
+    "kind": "text",
+    "patterns": [
+      "praises of George Sand",
+      "retrograde"
+    ],
+    "expected": "ch. 13",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg30723",
+    "source_url": "https://www.gutenberg.org/ebooks/30723",
+    "edition": "Fathers and Children, tr. Constance Garnett (Project Gutenberg #30723)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 13",
+        "excerpt": "'They tell me you've begun singing the  praises of George Sand again. A retrograde woman, and nothing else! How can people compare her with Emerson! She hasn't an idea on education, nor physiology, nor anything. She'd never, I'm persuaded, …",
+        "where": {
+          "chapter": 13
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 190,
+    "link": "what-is-art--les-miserables--references",
+    "kind": "text",
+    "patterns": [
+      "Les Mis.rables",
+      "highest art"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… literature I should name _The Robbers_ by Schiller: Victor Hugo’s _Les Pauvres Gens_ and _ Les Misérables_: the novels and stories of Dickens—_The Tale of Two Cities_, _The Christmas Carol_, _The Chimes_, and others: _Uncle Tom’s Cabin_: Dostoievsky’s works—especially his …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 191,
+    "link": "what-is-art--fleurs-du-mal--references",
+    "kind": "text",
+    "patterns": [
+      "Fleurs du Mal",
+      "Baudelaire"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "Théophile Gautier, in his preface to the celebrated _ Fleurs du Mal_, says that Baudelaire, as far as possible, banished from poetry eloquence, passion, and truth too strictly copied (“_l’éloquence, la passion, et la vérité calquée trop exactement_”).",
+        "where": {
+          "chapter": 10
+        }
+      },
+      {
+        "locator": "ch. 10",
+        "excerpt": "… a great artist worthy of a monument—Baudelaire. This is a poem from his celebrated _ Fleurs du Mal_:—",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 3
+  },
+  {
+    "check": 192,
+    "link": "what-is-art--fleurs-du-mal--references",
+    "kind": "text",
+    "patterns": [
+      "only explanation of the success, not of Baudelaire"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "This is the  only explanation of the success, not of Baudelaire and Verlaine only, but of all the Decadents.",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 193,
+    "link": "what-is-art--zola--references",
+    "kind": "text",
+    "patterns": [
+      "Zola and Ibsen"
+    ],
+    "expected": "ch. 12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 12",
+        "excerpt": "… tragedians, Dante, Tasso, Milton, Shakespear, Goethe (almost all he wrote), and, among recent writers,  Zola and Ibsen; in music, Beethoven’s last period, and Wagner. To justify their praise of these brain-spun, invented works, they devise entire theories (of which …",
+        "where": {
+          "chapter": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 194,
+    "link": "what-is-art--zola--references",
+    "kind": "text",
+    "patterns": [
+      "written by Zola",
+      "great effort"
+    ],
+    "expected": "ch. 14",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 14",
+        "excerpt": "… diligently, though with great effort, the celebrated novels and stories, praised by all Europe,  written by Zola, Bourget, Huysmans, and Kipling. At the same time I chanced on a story in a child’s magazine, and by a quite unknown …",
+        "where": {
+          "chapter": 14
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 195,
+    "link": "what-is-art--moliere--references",
+    "kind": "text",
+    "patterns": [
+      "Moli.re.s comedies",
+      "comprehensible only"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… by their inner contents might be assigned to this class (such as _Don Quixote_,  Molière’s comedies, _David Copperfield_ and _The Pickwick Papers_ by Dickens, Gogol’s and Pushkin’s tales, and some things of Maupassant’s), these works are for the most …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 196,
+    "link": "kingdom-of-god--zola--references",
+    "kind": "text",
+    "patterns": [
+      "most popular novelist in Europe",
+      "Zola"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "And here now is the view lately expressed by the  most popular novelist in Europe, Émile Zola:",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 197,
+    "link": "anna-karenina--zola--references",
+    "kind": "text",
+    "patterns": [
+      "Zola, Daudet",
+      "French art"
+    ],
+    "expected": "Part VII, ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VII, ch. 10",
+        "excerpt": "… What you said so perfectly hits off French art now, painting and literature too, indeed— Zola, Daudet. But perhaps it is always so, that men form their conceptions from fictitious, conventional types, and then—all the _combinaisons_ made—they are tired of …",
+        "where": {
+          "part": 7,
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 198,
+    "link": "seagull--zola--references",
+    "kind": "text",
+    "patterns": [
+      "Tolstoi or Zola",
+      "Trigorin"
+    ],
+    "expected": "Act I",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1754",
+    "source_url": "https://www.gutenberg.org/ebooks/1754",
+    "edition": "The Sea-Gull, tr. an unnamed translator (Project Gutenberg #1754)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Act I",
+        "excerpt": "… they are--how shall I put it?--pleasing, full of talent, but if you have read  Tolstoi or Zola you somehow don’t enjoy Trigorin.",
+        "where": {
+          "act": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 199,
+    "link": "twilight--george-sand--references",
+    "kind": "text",
+    "patterns": [
+      "Lettres d.un Voyageur",
+      "Rousseau"
+    ],
+    "expected": "Skirmishes, §6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §6",
+        "excerpt": "_George Sand._—I have been reading the first “_ Lettres d’un Voyageur_:” like everything that springs from Rousseau’s influence it is false, made-up, blown out, and exaggerated! I cannot endure this bright wall-paper style, any more than I can bear the …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 200,
+    "link": "twilight--george-sand--references",
+    "kind": "text",
+    "patterns": [
+      "as cold as Hugo and Balzac"
+    ],
+    "expected": "Skirmishes, §6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §6",
+        "excerpt": "… all the while, this insufferable artist! She wound herself up like a clock—and wrote.  As cold as Hugo and Balzac, as cold as all Romanticists are as soon as they begin to write! And how self-complacently she must have …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 201,
+    "link": "bge--george-sand--references",
+    "kind": "text",
+    "patterns": [
+      "Monsieur George Sand"
+    ],
+    "expected": "Ch. VII, §233",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 7, §233",
+        "excerpt": "… betrays bad taste--when a woman refers to Madame Roland, or Madame de Stael, or  Monsieur George Sand, as though something were proved thereby in favour of \"woman as she is.\" Among men, these are the three comical women as …",
+        "where": {
+          "chapter": 7,
+          "section": 233
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 202,
+    "link": "bge--balzac--references",
+    "kind": "text",
+    "patterns": [
+      "according to Balzac",
+      "PLAIES"
+    ],
+    "expected": "Ch. VI, §204",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6, §204",
+        "excerpt": "which it has always been--namely, resolutely MONTRER SES PLAIES,  according to Balzac--I would venture to protest against an improper and injurious alteration of rank, which quite unnoticed, and as if with the best conscience, threatens nowadays to establish itself …",
+        "where": {
+          "chapter": 6,
+          "section": 204
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 203,
+    "link": "bge--balzac--references",
+    "kind": "text",
+    "patterns": [
+      "think of Balzac",
+      "parvenus"
+    ],
+    "expected": "Ch. VIII, §256",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §256",
+        "excerpt": "… to be incapable of a noble TEMPO or of a LENTO in life and action-- think of Balzac, for instance,--unrestrained workers, almost destroying themselves by work; antinomians and rebels in manners, ambitious and insatiable, without equilibrium and enjoyment; all of …",
+        "where": {
+          "chapter": 8,
+          "section": 256
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 204,
+    "link": "bge--stendhal--references",
+    "kind": "text",
+    "patterns": [
+      "Stendhal furnishes",
+      "bon philosophe"
+    ],
+    "expected": "Ch. II, §39",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2, §39",
+        "excerpt": "… not confined to the philosopher who writes books, or even introduces HIS philosophy into books!-- Stendhal furnishes a last feature of the portrait of the free-spirited philosopher, which for the sake of German taste I will not omit to underline--for …",
+        "where": {
+          "chapter": 2,
+          "section": 39
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 205,
+    "link": "genealogy--stendhal--references",
+    "kind": "text",
+    "patterns": [
+      "promesse de bonheur",
+      "Kant"
+    ],
+    "expected": "Third Essay, §6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §6",
+        "excerpt": "… made by a real \"spectator\" and \"artist\"--by Stendhal, who once called the beautiful _une  promesse de bonheur_. Here, at any rate, the one point which Kant makes prominent in the æsthetic position is repudiated and eliminated--_le désintéressement_. Who is …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 206,
+    "link": "bge--moliere--references",
+    "kind": "text",
+    "patterns": [
+      "doctor in Moliere",
+      "virtus dormitiva"
+    ],
+    "expected": "Ch. I, §11",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §11",
+        "excerpt": "… induce sleep? \"By means of a means (faculty),\" namely the virtus dormitiva, replies the  doctor in Moliere,",
+        "where": {
+          "chapter": 1,
+          "section": 11
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

@@ -2223,5 +2223,359 @@
    "section": 1
   },
   "expect_label": "\"The Use and Abuse of History\", §1"
+ },
+ {
+  "link": "demons--george-sand--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "advocated the views of George Sand"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 1,
+   "section": 1
+  },
+  "expect_label": "Part I, ch. 1, §1"
+ },
+ {
+  "link": "demons--george-sand--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "George Sand has so splendidly shown",
+   "understand woman"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 1,
+   "section": 9
+  },
+  "expect_label": "Part I, ch. 1, §9"
+ },
+ {
+  "link": "demons--paul-de-kock--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "De Tocqueville",
+   "Paul de Kock"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 1,
+   "section": 5
+  },
+  "expect_label": "Part I, ch. 1, §5"
+ },
+ {
+  "link": "demons--paul-de-kock--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "read nothing but Paul de Kock"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 2,
+   "section": 4
+  },
+  "expect_label": "Part I, ch. 2, §4"
+ },
+ {
+  "link": "karamazov--paul-de-kock--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "wayside blossoms",
+   "Paul de Kock"
+  ],
+  "expect": {
+   "part": 1,
+   "book": 3,
+   "chapter": 4
+  },
+  "expect_label": "Part I, Book III, ch. 4"
+ },
+ {
+  "link": "poor-folk--paul-de-kock--references",
+  "kind": "text",
+  "text": "pg2302",
+  "all": [
+   "Paul de Kock",
+   "unfit for your eyes"
+  ],
+  "expect": {
+   "letter": "June 26th"
+  },
+  "expect_label": "letter of June 26th"
+ },
+ {
+  "link": "karamazov--notre-dame--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Notre Dame de Paris",
+   "bon jugement"
+  ],
+  "expect": {
+   "part": 2,
+   "book": 5,
+   "chapter": 5
+  },
+  "expect_label": "Part II, Book V, ch. 5"
+ },
+ {
+  "link": "idiot--moliere--references",
+  "kind": "text",
+  "text": "pg2638",
+  "all": [
+   "Georges Dandin",
+   "Moli.re"
+  ],
+  "expect": {
+   "part": 4,
+   "chapter": 1
+  },
+  "expect_label": "Part IV, ch. 1"
+ },
+ {
+  "link": "fathers-sons--george-sand--references",
+  "kind": "text",
+  "text": "pg30723",
+  "all": [
+   "praises of George Sand",
+   "retrograde"
+  ],
+  "expect": {
+   "chapter": 13
+  },
+  "expect_label": "ch. 13"
+ },
+ {
+  "link": "what-is-art--les-miserables--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Les Mis.rables",
+   "highest art"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--fleurs-du-mal--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Fleurs du Mal",
+   "Baudelaire"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "what-is-art--fleurs-du-mal--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "only explanation of the success, not of Baudelaire"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "what-is-art--zola--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Zola and Ibsen"
+  ],
+  "expect": {
+   "chapter": 12
+  },
+  "expect_label": "ch. 12"
+ },
+ {
+  "link": "what-is-art--zola--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "written by Zola",
+   "great effort"
+  ],
+  "expect": {
+   "chapter": 14
+  },
+  "expect_label": "ch. 14"
+ },
+ {
+  "link": "what-is-art--moliere--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Moli.re.s comedies",
+   "comprehensible only"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "kingdom-of-god--zola--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "most popular novelist in Europe",
+   "Zola"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "anna-karenina--zola--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "Zola, Daudet",
+   "French art"
+  ],
+  "expect": {
+   "part": 7,
+   "chapter": 10
+  },
+  "expect_label": "Part VII, ch. 10"
+ },
+ {
+  "link": "seagull--zola--references",
+  "kind": "text",
+  "text": "pg1754",
+  "all": [
+   "Tolstoi or Zola",
+   "Trigorin"
+  ],
+  "expect": {
+   "act": 1
+  },
+  "expect_label": "Act I"
+ },
+ {
+  "link": "twilight--george-sand--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Lettres d.un Voyageur",
+   "Rousseau"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 6
+  },
+  "expect_label": "Skirmishes, §6"
+ },
+ {
+  "link": "twilight--george-sand--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "as cold as Hugo and Balzac"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 6
+  },
+  "expect_label": "Skirmishes, §6"
+ },
+ {
+  "link": "bge--george-sand--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Monsieur George Sand"
+  ],
+  "expect": {
+   "chapter": 7,
+   "section": 233
+  },
+  "expect_label": "Ch. VII, §233"
+ },
+ {
+  "link": "bge--balzac--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "according to Balzac",
+   "PLAIES"
+  ],
+  "expect": {
+   "chapter": 6,
+   "section": 204
+  },
+  "expect_label": "Ch. VI, §204"
+ },
+ {
+  "link": "bge--balzac--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "think of Balzac",
+   "parvenus"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 256
+  },
+  "expect_label": "Ch. VIII, §256"
+ },
+ {
+  "link": "bge--stendhal--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Stendhal furnishes",
+   "bon philosophe"
+  ],
+  "expect": {
+   "chapter": 2,
+   "section": 39
+  },
+  "expect_label": "Ch. II, §39"
+ },
+ {
+  "link": "genealogy--stendhal--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "promesse de bonheur",
+   "Kant"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 6
+  },
+  "expect_label": "Third Essay, §6"
+ },
+ {
+  "link": "bge--moliere--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "doctor in Moliere",
+   "virtus dormitiva"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 11
+  },
+  "expect_label": "Ch. I, §11"
  }
 ]

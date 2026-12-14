@@ -154,10 +154,25 @@
       "note": "Added Locke, Hume, Bentham, Joseph de Maistre, Malthus (with An Essay on the Principle of Population), Comte, John Stuart Mill, Buckle and Grant Allen. They come from Notes from Underground (Buckle), The Idiot (Lebedeff on Malthus), Anna Karenina (Levin reading Mill), War and Peace (Buckle in the Second Epilogue), What Is Art? and The Kingdom of God Is Within You, and Nietzsche’s Beyond Good and Evil, Genealogy, Untimely Meditations and Twilight of the Idols. Every link is confirmed in a public-domain translation at the place it cites. Not added: one-line caricatures in passing lists (Mill and Michelet in Twilight, Skirmishes §1), the capitalist named Malthus in Anna Karenina, who is a different person, and F. A. Lange, who appears only in a translator’s introduction to Stirner."
     },
     {
-      "label": "The French: Pascal, George Sand, Hugo, Balzac and Zola",
+      "label": "The French novelists and poets",
+      "state": "done",
+      "thinkers": [
+        "moliere",
+        "stendhal",
+        "paul-de-kock",
+        "balzac",
+        "victor-hugo",
+        "george-sand",
+        "baudelaire",
+        "zola"
+      ],
+      "note": "Added Molière, Stendhal, Paul de Kock, Balzac, Victor Hugo (with Notre-Dame de Paris and Les Misérables), George Sand, Baudelaire (with Les Fleurs du mal) and Zola. They come from Demons (Stepan Trofimovitch’s George Sand and Paul de Kock), The Brothers Karamazov (Paul de Kock; Hugo’s mystery play before the Grand Inquisitor), Poor Folk, The Idiot (Georges Dandin), Fathers and Children, What Is Art?, The Kingdom of God Is Within You, Anna Karenina, The Seagull, and Nietzsche. Every link is confirmed in a public-domain translation at the place it cites. Not added: the one-line caricatures of Hugo and George Sand in Twilight, Skirmishes §1; the keepsake “The Women of Balzac” in Demons, which is an album, not Balzac’s work; and Pascal, held for the next ring with the moralists."
+    },
+    {
+      "label": "The French socialists, moralists and historians",
       "state": "next",
       "thinkers": [],
-      "note": "Queued from the cached texts: George Sand and Balzac (Demons; Twilight), Pascal (Demons; Beyond Good and Evil; Twilight), Victor Hugo (The Brothers Karamazov; What Is Art?), Zola and Guyau (What Is Art?), Galiani and Stendhal (Beyond Good and Evil), Renan already in the catalog with more passages to check."
+      "note": "Queued from the cached texts: Proudhon (Demons, The Brothers Karamazov, Crime and Punishment, Fathers and Children, the Communist Manifesto, Stirner), Saint-Simon and Robert Owen (the Communist Manifesto), Cabet (Demons), Pascal (Demons, Nietzsche), Montaigne (Untimely Meditations), Thiers (War and Peace), Guyau (What Is Art?), Galiani (Beyond Good and Evil), Tocqueville and Littré (Demons)."
     }
   ]
 }

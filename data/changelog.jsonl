@@ -365,3 +365,42 @@
 {"at":"2026-12-14T12:58:32.766Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"joseph-de-maistre"}
 {"at":"2026-12-14T12:58:34.387Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"locke"}
 {"at":"2026-12-14T12:58:36.117Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"malthus"}
+{"at":"2026-12-14T13:17:06.143Z","by":"claude","action":"create","collection":"thinkers","id":"moliere","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.152Z","by":"claude","action":"create","collection":"thinkers","id":"stendhal","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.160Z","by":"claude","action":"create","collection":"thinkers","id":"paul-de-kock","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.168Z","by":"claude","action":"create","collection":"thinkers","id":"balzac","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.177Z","by":"claude","action":"create","collection":"thinkers","id":"victor-hugo","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.184Z","by":"claude","action":"create","collection":"thinkers","id":"george-sand","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.192Z","by":"claude","action":"create","collection":"thinkers","id":"baudelaire","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.198Z","by":"claude","action":"create","collection":"thinkers","id":"zola","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.205Z","by":"claude","action":"create","collection":"works","id":"hugo-notre-dame","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.211Z","by":"claude","action":"create","collection":"works","id":"hugo-les-miserables","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.219Z","by":"claude","action":"create","collection":"works","id":"baudelaire-fleurs-du-mal","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.225Z","by":"claude","action":"create","collection":"links","id":"demons--george-sand--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.231Z","by":"claude","action":"create","collection":"links","id":"demons--paul-de-kock--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.241Z","by":"claude","action":"create","collection":"links","id":"karamazov--paul-de-kock--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.248Z","by":"claude","action":"create","collection":"links","id":"poor-folk--paul-de-kock--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.254Z","by":"claude","action":"create","collection":"links","id":"karamazov--notre-dame--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.260Z","by":"claude","action":"create","collection":"links","id":"idiot--moliere--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.267Z","by":"claude","action":"create","collection":"links","id":"fathers-sons--george-sand--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.274Z","by":"claude","action":"create","collection":"links","id":"what-is-art--les-miserables--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.280Z","by":"claude","action":"create","collection":"links","id":"what-is-art--fleurs-du-mal--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.286Z","by":"claude","action":"create","collection":"links","id":"what-is-art--zola--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.294Z","by":"claude","action":"create","collection":"links","id":"what-is-art--moliere--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.300Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--zola--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.306Z","by":"claude","action":"create","collection":"links","id":"anna-karenina--zola--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.311Z","by":"claude","action":"create","collection":"links","id":"seagull--zola--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.318Z","by":"claude","action":"create","collection":"links","id":"twilight--george-sand--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.323Z","by":"claude","action":"create","collection":"links","id":"bge--george-sand--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.331Z","by":"claude","action":"create","collection":"links","id":"bge--balzac--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.337Z","by":"claude","action":"create","collection":"links","id":"bge--stendhal--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.343Z","by":"claude","action":"create","collection":"links","id":"genealogy--stendhal--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:06.349Z","by":"claude","action":"create","collection":"links","id":"bge--moliere--references","note":"Ring 11 (the French novelists and poets)"}
+{"at":"2026-12-14T13:17:16.806Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"balzac"}
+{"at":"2026-12-14T13:17:18.535Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"baudelaire"}
+{"at":"2026-12-14T13:17:20.174Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"george-sand"}
+{"at":"2026-12-14T13:17:21.892Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"moliere"}
+{"at":"2026-12-14T13:17:23.531Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"paul-de-kock"}
+{"at":"2026-12-14T13:17:25.290Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"stendhal"}
+{"at":"2026-12-14T13:17:26.988Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"victor-hugo"}
+{"at":"2026-12-14T13:17:28.615Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"zola"}

@@ -64,6 +64,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "anna-karenina--zola--references",
+    "from": "tolstoy-anna-karenina",
+    "to": "zola",
+    "type": "references",
+    "locator": "Part VII, ch. 10",
+    "claim": "Levin says the French carried conventionality further than anyone and so prize the return to realism; Anna says this \"hits off French art now\", naming Zola and Daudet.",
+    "sources": [
+      {
+        "source": "text-tolstoy-anna-karenina",
+        "locator": "Part VII, ch. 10"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "anthropological-principle--essence-christianity--influenced",
     "from": "chernyshevsky-anthropological-principle",
     "to": "feuerbach-essence-christianity",
@@ -228,6 +244,22 @@
     ]
   },
   {
+    "id": "bge--balzac--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "balzac",
+    "type": "references",
+    "locator": "Ch. VI, §204; Ch. VIII, §256",
+    "claim": "Nietzsche borrows Balzac's \"montrer ses plaies\", and holds Balzac up as the type of the late Romantics: plebeian parvenus incapable of a noble tempo, working themselves almost to death.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VI, §204; Ch. VIII, §256"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--bentham--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "bentham",
@@ -270,6 +302,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. III, §48"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--george-sand--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "george-sand",
+    "type": "references",
+    "locator": "Ch. VII, §233",
+    "claim": "Nietzsche calls it bad taste for a woman to cite Madame Roland, Madame de Staël or \"Monsieur George Sand\" as proof of anything in favour of woman.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VII, §233"
       }
     ],
     "added_by": "claude",
@@ -340,6 +388,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--moliere--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "moliere",
+    "type": "references",
+    "locator": "Ch. I, §11",
+    "claim": "Nietzsche compares Kant's \"by means of a faculty\" to the answer of the doctor in Molière: opium puts one to sleep by its virtus dormitiva.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. I, §11"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--schelling--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "schelling",
@@ -366,6 +430,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. I, §5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--stendhal--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "stendhal",
+    "type": "references",
+    "locator": "Ch. II, §39",
+    "claim": "Nietzsche quotes Stendhal, \"this last great psychologist\", for the free spirit: to be a good philosopher one must be dry, clear and without illusion.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. II, §39"
       }
     ],
     "added_by": "claude",
@@ -669,6 +749,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "demons--george-sand--references",
+    "from": "dostoevsky-demons",
+    "to": "george-sand",
+    "type": "references",
+    "locator": "Part I, ch. 1, §1; §9",
+    "claim": "Stepan Trofimovitch publishes in a progressive review that \"advocated the views of George Sand\", and tells the narrator that George Sand showed in one of her great novels how Christianity has failed to understand woman.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 1, §1; §9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "demons--granovsky--character",
     "from": "dostoevsky-demons",
     "to": "granovsky",
@@ -746,6 +842,22 @@
       },
       {
         "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--paul-de-kock--references",
+    "from": "dostoevsky-demons",
+    "to": "paul-de-kock",
+    "type": "references",
+    "locator": "Part I, ch. 1, §5; ch. 2, §4",
+    "claim": "Stepan Trofimovitch takes Tocqueville into the garden with a Paul de Kock in his pocket, and Varvara Petrovna reproaches him for reading \"nothing but Paul de Kock\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 1, §5; ch. 2, §4"
       }
     ],
     "added_by": "claude",
@@ -989,6 +1101,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "fathers-sons--george-sand--references",
+    "from": "turgenev-fathers-sons",
+    "to": "george-sand",
+    "type": "references",
+    "locator": "ch. 13",
+    "claim": "Madame Kukshin scolds Sitnikov for praising George Sand again: \"a retrograde woman\", not to be compared with Emerson, who knows nothing of education or embryology.",
+    "sources": [
+      {
+        "source": "text-turgenev-fathers-sons",
+        "locator": "ch. 13"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "fathers-sons--nihilism--embodies",
     "from": "turgenev-fathers-sons",
     "to": "russian-nihilism",
@@ -1075,6 +1203,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "genealogy--stendhal--references",
+    "from": "nietzsche-genealogy",
+    "to": "stendhal",
+    "type": "references",
+    "locator": "Third Essay, §6",
+    "claim": "Nietzsche sets Stendhal's definition of the beautiful as \"une promesse de bonheur\" against Kant's disinterested pleasure, and asks which of them is right.",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Third Essay, §6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "idiot--don-quixote--influenced",
     "from": "dostoevsky-idiot",
     "to": "cervantes-don-quixote",
@@ -1103,6 +1247,22 @@
       {
         "source": "text-dostoevsky-idiot",
         "locator": "Part III, ch. 4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "idiot--moliere--references",
+    "from": "dostoevsky-idiot",
+    "to": "moliere",
+    "type": "references",
+    "locator": "Part IV, ch. 1",
+    "claim": "The narrator, writing about ordinary people, says Molière's Georges Dandin might exist exactly as presented, and that millions of husbands feel his \"Tu l'as voulu, Georges Dandin!\" after the honeymoon.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-idiot",
+        "locator": "Part IV, ch. 1"
       }
     ],
     "added_by": "claude",
@@ -1181,6 +1341,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "karamazov--notre-dame--references",
+    "from": "dostoevsky-karamazov",
+    "to": "hugo-notre-dame",
+    "type": "references",
+    "locator": "Part II, Book V, ch. 5",
+    "claim": "Introducing \"The Grand Inquisitor\", Ivan recalls the mystery play staged for the people in Hugo's Notre-Dame de Paris, where the Virgin herself appears on stage, as a precedent for bringing heavenly powers to earth.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part II, Book V, ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "karamazov--ode-to-joy--references",
     "from": "dostoevsky-karamazov",
     "to": "schiller-ode-to-joy",
@@ -1191,6 +1367,22 @@
       {
         "source": "text-dostoevsky-karamazov",
         "locator": "Book III, ch. 3 (\"The Confession of an Ardent Heart. In Verse\")"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--paul-de-kock--references",
+    "from": "dostoevsky-karamazov",
+    "to": "paul-de-kock",
+    "type": "references",
+    "locator": "Part I, Book III, ch. 4",
+    "claim": "Dmitri calls his early debauches mere \"wayside blossoms à la Paul de Kock\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part I, Book III, ch. 4"
       }
     ],
     "added_by": "claude",
@@ -1321,6 +1513,22 @@
     "type": "references",
     "locator": "ch. 6",
     "claim": "Tolstoy quotes the Vicomte de Vogüé, who defends war by joining Joseph de Maistre's view of it as a divine law of redemption by sacrifice to Darwin's struggle for existence.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--zola--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "zola",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy quotes Zola, \"the most popular novelist in Europe\", calling war a fatal necessity rooted in human nature, among the writers who see war as necessary.",
     "sources": [
       {
         "source": "text-tolstoy-kingdom-of-god",
@@ -1734,6 +1942,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "poor-folk--paul-de-kock--references",
+    "from": "dostoevsky-poor-folk",
+    "to": "paul-de-kock",
+    "type": "references",
+    "locator": "letter of June 26th",
+    "claim": "Makar Devushkin finds a Paul de Kock novel at Rataziaev's and refuses to bring it to Varvara: such a book is \"unfit for your eyes\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-poor-folk",
+        "locator": "letter of June 26th"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "poor-folk--stationmaster--references",
     "from": "dostoevsky-poor-folk",
     "to": "pushkin-stationmaster",
@@ -2102,6 +2326,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "seagull--zola--references",
+    "from": "chekhov-seagull",
+    "to": "zola",
+    "type": "references",
+    "locator": "Act I",
+    "claim": "Treplieff says Trigorin's stories are pleasing and talented, but after Tolstoy or Zola one does not enjoy Trigorin.",
+    "sources": [
+      {
+        "source": "text-chekhov-seagull",
+        "locator": "Act I"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--aristotle--references",
     "from": "nietzsche-twilight",
     "to": "aristotle",
@@ -2208,6 +2448,22 @@
       {
         "source": "text-nietzsche-twilight",
         "locator": "\"Skirmishes of an Untimely Man\", §13"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--george-sand--references",
+    "from": "nietzsche-twilight",
+    "to": "george-sand",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §6",
+    "claim": "Nietzsche finds George Sand's Lettres d'un voyageur false and inflated, like everything that comes from Rousseau, and calls her a cold artist who wound herself up like a clock and wrote, \"as cold as Hugo and Balzac\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §6"
       }
     ],
     "added_by": "claude",
@@ -2510,6 +2766,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--fleurs-du-mal--references",
+    "from": "tolstoy-what-is-art",
+    "to": "baudelaire-fleurs-du-mal",
+    "type": "references",
+    "locator": "ch. 10",
+    "claim": "Tolstoy quotes poems from Les Fleurs du mal as examples of the new obscure poetry, and explains Baudelaire's and Verlaine's fame by art having become a mere amusement for the upper classes, which needs ever new novelties.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 10"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--grant-allen--references",
     "from": "tolstoy-what-is-art",
     "to": "grant-allen",
@@ -2542,6 +2814,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--les-miserables--references",
+    "from": "tolstoy-what-is-art",
+    "to": "hugo-les-miserables",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy names Hugo's Les Pauvres Gens and Les Misérables among his modern examples of the highest art, art flowing from love of God and man.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--malthus-essay--references",
     "from": "tolstoy-what-is-art",
     "to": "malthus-essay-population",
@@ -2552,6 +2840,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 7"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--moliere--references",
+    "from": "tolstoy-what-is-art",
+    "to": "moliere",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy says Molière's comedies, Don Quixote and Dickens come nearest to good universal art among modern works, but are mostly understood only by people of their own circle.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
       }
     ],
     "added_by": "claude",
@@ -2632,6 +2936,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 13"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--zola--references",
+    "from": "tolstoy-what-is-art",
+    "to": "zola",
+    "type": "references",
+    "locator": "ch. 12; ch. 14",
+    "claim": "Tolstoy lists Zola among the modern writers extolled by critics, and says he read Zola's celebrated novels \"with great effort\" and was not touched by them for a moment.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 12; ch. 14"
       }
     ],
     "added_by": "claude",

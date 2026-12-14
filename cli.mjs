@@ -77,12 +77,22 @@ async function checkUrls(db) {
   return out;
 }
 
+// Wikidata answers a burst of requests with 429 or an HTML "too many requests" page: back off and retry.
+async function wikidataJson(url) {
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const r = await fetch(url, { headers: { 'User-Agent': 'marginalia/1.0 (catalog validator)' } });
+    if (r.status !== 429 && (r.headers.get('content-type') || '').includes('json')) return r.json();
+    await new Promise((ok) => setTimeout(ok, 10000 * (attempt + 1)));
+  }
+  throw new Error('Wikidata is rate-limiting; try again in a few minutes');
+}
+
 async function wikidataEntities(ids) {
   const res = {};
   for (let i = 0; i < ids.length; i += 40) {
     const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids.slice(i, i + 40).join('|')}&props=claims|labels&languages=en&format=json`;
-    const r = await fetch(url, { headers: { 'User-Agent': 'marginalia/1.0 (catalog validator)' } });
-    Object.assign(res, (await r.json()).entities);
+    Object.assign(res, (await wikidataJson(url)).entities);
+    await new Promise((ok) => setTimeout(ok, 1000));
   }
   return res;
 }
@@ -147,7 +157,7 @@ async function wikidataFind() {
       // claims (P569, P570), matched within the precision Wikidata gives (year, decade or century).
       if (!hit && j.search?.length) {
         const ids = j.search.map((h) => h.id).join('|');
-        const ent = await (await fetch(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=claims&format=json`, { headers: { 'User-Agent': 'marginalia/1.0 (catalog validator)' } })).json();
+        const ent = await wikidataJson(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=claims&format=json`);
         const fits = (claims, want) => want == null || (claims || []).some((cl) => {
           const v = cl.mainsnak.datavalue?.value; if (!v) return false;
           const y = parseInt(v.time.slice(0, v.time.indexOf('-', 1)), 10);

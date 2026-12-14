@@ -14,6 +14,20 @@
     ]
   },
   {
+    "id": "baudelaire-fleurs-du-mal",
+    "title": "The Flowers of Evil",
+    "original_title": "Les Fleurs du mal",
+    "author": "baudelaire",
+    "year": 1857,
+    "form": "poem",
+    "overview": "A collection of poems on beauty, sin, boredom and the modern city, arranged as a journey from \"Spleen and Ideal\" through Paris, wine and evil to revolt and death.",
+    "key_points": [
+      "Beauty found in what is ugly, morbid or forbidden.",
+      "Ennui (spleen) as the vice of the modern soul.",
+      "Six poems were banned after the 1857 trial."
+    ]
+  },
+  {
     "id": "belinsky-letter-to-gogol",
     "title": "Letter to Gogol",
     "author": "belinsky",
@@ -652,6 +666,32 @@
       {
         "source": "sep-heidegger"
       }
+    ]
+  },
+  {
+    "id": "hugo-les-miserables",
+    "title": "Les Misérables",
+    "author": "victor-hugo",
+    "year": 1862,
+    "form": "novel",
+    "overview": "The convict Jean Valjean, turned to good by a bishop's mercy, spends his life redeeming himself while the policeman Javert pursues him, across France from 1815 to the Paris uprising of 1832 and after.",
+    "key_points": [
+      "Mercy against the letter of the law.",
+      "Poverty as the social cause of crime.",
+      "Redemption through self-sacrifice."
+    ]
+  },
+  {
+    "id": "hugo-notre-dame",
+    "title": "Notre-Dame de Paris",
+    "author": "victor-hugo",
+    "year": 1831,
+    "form": "novel",
+    "overview": "A historical novel of Paris under Louis XI, built around the cathedral: the archdeacon Frollo's obsession with the dancer Esmeralda, and the bell-ringer Quasimodo who loves her.",
+    "key_points": [
+      "Opens with a mystery play staged for the people at the Palais de Justice.",
+      "The cathedral itself as a book of stone, soon to be replaced by the printed book (\"this will kill that\").",
+      "Pity for the outcast and the deformed."
     ]
   },
   {

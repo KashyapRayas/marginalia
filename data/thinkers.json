@@ -36,6 +36,24 @@
     "wikidata": "Q185375"
   },
   {
+    "id": "balzac",
+    "name": "Honoré de Balzac",
+    "born": 1799,
+    "died": 1850,
+    "origin": "France",
+    "summary": "French novelist of La Comédie humaine, close to a hundred linked novels and stories of French society after Napoleon. Dostoevsky's first published work was a translation of his Eugénie Grandet (1844).",
+    "wikidata": "Q9711"
+  },
+  {
+    "id": "baudelaire",
+    "name": "Charles Baudelaire",
+    "born": 1821,
+    "died": 1867,
+    "origin": "France",
+    "summary": "French poet of Les Fleurs du mal (1857), which was prosecuted for offending public morals, and translator of Poe; a forerunner of the Symbolists and Decadents.",
+    "wikidata": "Q501"
+  },
+  {
     "id": "baumgarten",
     "name": "Alexander Gottlieb Baumgarten",
     "born": 1714,
@@ -314,6 +332,15 @@
     "wikidata": "Q360155"
   },
   {
+    "id": "george-sand",
+    "name": "George Sand",
+    "born": 1804,
+    "died": 1876,
+    "origin": "France",
+    "summary": "Pen name of Aurore Dupin, French novelist whose books on love, women's freedom and social reform made her one of the most widely read writers in Europe, not least in Russia in the 1840s.",
+    "wikidata": "Q3816"
+  },
+  {
     "id": "goethe",
     "name": "Johann Wolfgang von Goethe",
     "born": 1749,
@@ -567,6 +594,15 @@
     "wikidata": "Q9327"
   },
   {
+    "id": "moliere",
+    "name": "Molière",
+    "born": 1622,
+    "died": 1673,
+    "origin": "France",
+    "summary": "French comic playwright and actor, author of Tartuffe, The Misanthrope, George Dandin and The Imaginary Invalid, whose characters became bywords for types of folly.",
+    "wikidata": "Q687"
+  },
+  {
     "id": "napoleon-iii",
     "name": "Napoleon III",
     "born": 1808,
@@ -598,6 +634,15 @@
       "existentialism"
     ],
     "wikidata": "Q9358"
+  },
+  {
+    "id": "paul-de-kock",
+    "name": "Paul de Kock",
+    "born": 1793,
+    "died": 1871,
+    "origin": "France",
+    "summary": "French author of a great many comic novels of Parisian lower-middle-class life, widely read in Russia in the 1840s and thought somewhat risqué.",
+    "wikidata": "Q982058"
   },
   {
     "id": "paul-ree",
@@ -796,6 +841,15 @@
     "wikidata": "Q35802"
   },
   {
+    "id": "stendhal",
+    "name": "Stendhal",
+    "born": 1783,
+    "died": 1842,
+    "origin": "France",
+    "summary": "Pen name of Marie-Henri Beyle, French novelist of The Red and the Black and The Charterhouse of Parma, and author of the treatise On Love.",
+    "wikidata": "Q502"
+  },
+  {
     "id": "stirner",
     "name": "Max Stirner",
     "born": 1806,
@@ -826,6 +880,15 @@
     "wikidata": "Q42831"
   },
   {
+    "id": "victor-hugo",
+    "name": "Victor Hugo",
+    "born": 1802,
+    "died": 1885,
+    "origin": "France",
+    "summary": "French poet, playwright and novelist who led French Romanticism, spent nearly twenty years in exile under Napoleon III, and wrote Notre-Dame de Paris and Les Misérables.",
+    "wikidata": "Q535"
+  },
+  {
     "id": "voltaire",
     "name": "Voltaire",
     "born": 1694,
@@ -845,5 +908,14 @@
     "origin": "Germany (Saxony)",
     "summary": "German composer of the Ring cycle, Tristan and Parsifal, and author of essays on art and politics. Nietzsche's close friend in the early 1870s and, after their break, his chief target.",
     "wikidata": "Q1511"
+  },
+  {
+    "id": "zola",
+    "name": "Émile Zola",
+    "born": 1840,
+    "died": 1902,
+    "origin": "France",
+    "summary": "French novelist who led naturalism, wrote the twenty-novel Rougon-Macquart cycle, and in 1898 accused the army of a cover-up in the Dreyfus affair with \"J'accuse…!\".",
+    "wikidata": "Q504"
   }
 ]
