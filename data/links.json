@@ -16,6 +16,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "anna-karenina--krylov--references",
+    "from": "tolstoy-anna-karenina",
+    "to": "krylov",
+    "type": "references",
+    "locator": "Part VII, ch. 6",
+    "claim": "Levin quips that sending a man abroad is like punishing a fish by putting it into water, then remembers the idea came from a Krylov fable by way of an acquaintance and a newspaper.",
+    "sources": [
+      {
+        "source": "text-tolstoy-anna-karenina",
+        "locator": "Part VII, ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "anna-karenina--mill--references",
     "from": "tolstoy-anna-karenina",
     "to": "john-stuart-mill",
@@ -812,6 +828,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "demons--derzhavin--references",
+    "from": "dostoevsky-demons",
+    "to": "derzhavin",
+    "type": "references",
+    "locator": "Part II, ch. 2, §2",
+    "claim": "Captain Lebyadkin tells Stavrogin he is \"a slave, a worm, but not a God\", which is where he differs from Derzhavin, turning the line from Derzhavin's ode \"God\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 2, §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "demons--fathers-sons--alludes",
     "from": "dostoevsky-demons",
     "to": "turgenev-fathers-sons",
@@ -877,6 +909,54 @@
       },
       {
         "source": "wiki-demons"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--herzen--references",
+    "from": "dostoevsky-demons",
+    "to": "herzen",
+    "type": "references",
+    "locator": "Part II, ch. 6, §3; ch. 7, §2; ch. 9",
+    "claim": "Pyotr Verkhovensky tells Lembke the revolutionary poem passed around town is said to be Herzen's tribute to Shatov; the lame teacher says Herzen spent his whole life on the future organisation of society; and Herzen's works and a bound volume of The Bell are taken in the search of Stepan Trofimovitch's rooms.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 6, §3; ch. 7, §2; ch. 9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--krylov--references",
+    "from": "dostoevsky-demons",
+    "to": "krylov",
+    "type": "references",
+    "locator": "Part I, ch. 1, §9; ch. 5, §4",
+    "claim": "Shatov says Belinsky, like the Inquisitive Man in Krylov's fable, missed the elephant in the museum and stared at the French socialist beetles. Later Captain Lebyadkin offers to read \"a Krylov's fable\" called \"The Cockroach\", which turns out to be his own.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 1, §9; ch. 5, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--kukolnik--references",
+    "from": "dostoevsky-demons",
+    "to": "kukolnik",
+    "type": "references",
+    "locator": "Part I, ch. 1, §5; Part II, ch. 9",
+    "claim": "Stepan Trofimovitch looks like the engraved portrait of the poet Kukolnik that Varvara Petrovna fell for as a girl, and the narrator later calls him \"the Kukolnik\" who bore himself so loftily before them.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 1, §5; Part II, ch. 9"
       }
     ],
     "added_by": "claude",
@@ -1129,6 +1209,22 @@
       {
         "source": "text-chekhov-duel",
         "locator": "ch. 3; ch. 19"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "duel--leskov--references",
+    "from": "chekhov-duel",
+    "to": "leskov",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Von Koren cites Leskov's story of a conscientious Danila who fed and warmed a leper in Christ's name, and says real love of humanity would have thrown the leper in a pit.",
+    "sources": [
+      {
+        "source": "text-chekhov-duel",
+        "locator": "ch. 16"
       }
     ],
     "added_by": "claude",
@@ -1498,6 +1594,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "karamazov--bakunin--references",
+    "from": "dostoevsky-karamazov",
+    "to": "bakunin",
+    "type": "references",
+    "locator": "Part I, Book I, ch. 2",
+    "claim": "The liberal Miüsov had known Proudhon and Bakunin personally.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part I, Book I, ch. 2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "karamazov--diderot--references",
     "from": "dostoevsky-karamazov",
     "to": "diderot",
@@ -1533,6 +1645,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "karamazov--nekrasov--references",
+    "from": "dostoevsky-karamazov",
+    "to": "nekrasov",
+    "type": "references",
+    "locator": "Part II, Book V, ch. 4",
+    "claim": "In \"Rebellion\" Ivan cites Nekrasov's lines on a peasant who lashes his foundering horse \"on its meek eyes\", as an example of the Russian pleasure in inflicting pain.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part II, Book V, ch. 4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "karamazov--notre-dame--references",
     "from": "dostoevsky-karamazov",
     "to": "hugo-notre-dame",
@@ -1559,6 +1687,22 @@
       {
         "source": "text-dostoevsky-karamazov",
         "locator": "Book III, ch. 3 (\"The Confession of an Ardent Heart. In Verse\")"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--ostrovsky--references",
+    "from": "dostoevsky-karamazov",
+    "to": "ostrovsky",
+    "type": "references",
+    "locator": "Part IV, Book XII, ch. 13",
+    "claim": "In his closing speech the defence counsel Fetyukovitch asks the jury not to fear certain words and ideas, like the Moscow women in Ostrovsky's play who are scared at the sound of them.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part IV, Book XII, ch. 13"
       }
     ],
     "added_by": "claude",
@@ -1651,6 +1795,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "karamazov--tyutchev--references",
+    "from": "dostoevsky-karamazov",
+    "to": "tyutchev",
+    "type": "references",
+    "locator": "Part II, Book V, ch. 5",
+    "claim": "Introducing \"The Grand Inquisitor\", Ivan quotes Tyutchev's lines bearing witness that Christ, carrying the cross in a slave's dress, went wandering through Russia and blessed it.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part II, Book V, ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "kingdom-of-god--adin-ballou--references",
     "from": "tolstoy-kingdom-of-god",
     "to": "adin-ballou",
@@ -1715,6 +1875,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "kingdom-of-god--herzen--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "herzen",
+    "type": "references",
+    "locator": "ch. 8; ch. 12",
+    "claim": "Tolstoy borrows Herzen's phrase \"Genghis Khan with the telegraph\" for modern governments as organisations of violence, and says Herzen's prophecy has come true.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 8; ch. 12"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "kingdom-of-god--maistre--references",
     "from": "tolstoy-kingdom-of-god",
     "to": "joseph-de-maistre",
@@ -1725,6 +1901,22 @@
       {
         "source": "text-tolstoy-kingdom-of-god",
         "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--zhukovsky--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "zhukovsky",
+    "type": "references",
+    "locator": "ch. 12",
+    "claim": "Tolstoy calls an execution of the kind Zhukovsky proposed, meant to stir religious feeling in the spectators, one of the most perverting acts imaginable.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 12"
       }
     ],
     "added_by": "claude",
@@ -2582,6 +2774,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "seagull--nekrasov--references",
+    "from": "chekhov-seagull",
+    "to": "nekrasov",
+    "type": "references",
+    "locator": "Act I",
+    "claim": "Treplieff describes his mother Arkadina as able to recite all of Nekrasov's poetry by heart.",
+    "sources": [
+      {
+        "source": "text-chekhov-seagull",
+        "locator": "Act I"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "seagull--on-the-water--references",
     "from": "chekhov-seagull",
     "to": "maupassant-on-the-water",
@@ -3208,6 +3416,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 10; ch. 17"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--ostrovsky--references",
+    "from": "tolstoy-what-is-art",
+    "to": "ostrovsky",
+    "type": "references",
+    "locator": "ch. 12",
+    "claim": "Tolstoy names Ostrovsky's Minin among the imitations that followed Pushkin's Boris Godunov, itself written under the influence of criticism that extolled Shakespeare.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 12"
       }
     ],
     "added_by": "claude",

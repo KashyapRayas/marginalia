@@ -6202,5 +6202,513 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 236,
+    "link": "demons--herzen--references",
+    "kind": "text",
+    "patterns": [
+      "written by Herzen to Shatov"
+    ],
+    "expected": "Part II, ch. 6, §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 6, §3",
+        "excerpt": "… lots of things out there. And as for this poem, they say it was  written by Herzen to Shatov when he was still wandering abroad, in memory of their meeting, so they say, by way of praise and recommendation--damn …",
+        "where": {
+          "part": 2,
+          "chapter": 6,
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 237,
+    "link": "demons--herzen--references",
+    "kind": "text",
+    "patterns": [
+      "Herzen was occupied with nothing else"
+    ],
+    "expected": "Part II, ch. 7, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 7, §2",
+        "excerpt": "… future organisation of society are almost an actual necessity for all thinking people nowadays.  Herzen was occupied with nothing else all his life. Byelinsky, as I know on very good authority, used to spend whole evenings with his friends …",
+        "where": {
+          "part": 2,
+          "chapter": 7,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 238,
+    "link": "demons--herzen--references",
+    "kind": "text",
+    "patterns": [
+      "foreign edition of Herzen",
+      "The Bell"
+    ],
+    "expected": "Part II, ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 9",
+        "excerpt": "… I gave him all. _J'étais digne et calme._ From the books he took the  foreign edition of Herzen, the bound volume of _The Bell,_ four copies of my poem, _et enfin tout ça._ Then he took my letters and …",
+        "where": {
+          "part": 2,
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 239,
+    "link": "demons--krylov--references",
+    "kind": "text",
+    "patterns": [
+      "Inquisitive Man in Krylov.s fable",
+      "elephant"
+    ],
+    "expected": "Part I, ch. 1, §9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 1, §9",
+        "excerpt": "… especially: from that very letter to Gogol one can see it. Byelinsky, like the  Inquisitive Man in Krylov's fable, did not notice the elephant in the museum of curiosities, but concentrated his whole attention on the French Socialist beetles; …",
+        "where": {
+          "part": 1,
+          "chapter": 1,
+          "section": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 240,
+    "link": "demons--krylov--references",
+    "kind": "text",
+    "patterns": [
+      "Krylov.s fable, called .The Cockroach"
+    ],
+    "expected": "Part I, ch. 5, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 5, §4",
+        "excerpt": "… I'm not so yet. Madam, a friend of mine--a most honourable man--has written a  Krylov's fable, called 'The Cockroach.' May I read it?\"",
+        "where": {
+          "part": 1,
+          "chapter": 5,
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 241,
+    "link": "demons--derzhavin--references",
+    "kind": "text",
+    "patterns": [
+      "where I differ from Derzhavin"
+    ],
+    "expected": "Part II, ch. 2, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 2, §2",
+        "excerpt": "… I am a slave, I am a worm, but not a God, which is  where I differ from Derzhavin.* But I've no income, no income!\"",
+        "where": {
+          "part": 2,
+          "chapter": 2,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 242,
+    "link": "demons--kukolnik--references",
+    "kind": "text",
+    "patterns": [
+      "portrait of the poet Kukolnik"
+    ],
+    "expected": "Part I, ch. 1, §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 1, §5",
+        "excerpt": "… with flowing hair, he looked almost like a patriarch, or even more like the  portrait of the poet Kukolnik, engraved in the edition of his works published in 1830 or thereabouts. This resemblance was especially striking when he sat …",
+        "where": {
+          "part": 1,
+          "chapter": 1,
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 243,
+    "link": "demons--kukolnik--references",
+    "kind": "text",
+    "patterns": [
+      "the Kukolnik who had borne himself"
+    ],
+    "expected": "Part II, ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 9",
+        "excerpt": "… who had been a prophet among us for twenty years, a leader, a patriarch,  the Kukolnik who had borne himself so loftily and majestically before all of us, before whom we bowed down with genuine reverence, feeling proud of …",
+        "where": {
+          "part": 2,
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 244,
+    "link": "karamazov--nekrasov--references",
+    "kind": "text",
+    "patterns": [
+      "lines in Nekrassov",
+      "meek eyes"
+    ],
+    "expected": "Part II, Book V, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, Book V, ch. 4",
+        "excerpt": "… but worse. Our historical pastime is the direct satisfaction of inflicting pain. There are  lines in Nekrassov describing how a peasant lashes a horse on the eyes, ‘on its meek eyes,’ every one must have seen it. It’s peculiarly …",
+        "where": {
+          "part": 2,
+          "book": 5,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 245,
+    "link": "karamazov--tyutchev--references",
+    "kind": "text",
+    "patterns": [
+      "Among us, Tyutchev",
+      "bore witness"
+    ],
+    "expected": "Part II, Book V, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, Book V, ch. 5",
+        "excerpt": "… had visited some holy men, martyrs and hermits, as is written in their lives.  Among us, Tyutchev, with absolute faith in the truth of his words, bore witness that",
+        "where": {
+          "part": 2,
+          "book": 5,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 246,
+    "link": "karamazov--ostrovsky--references",
+    "kind": "text",
+    "patterns": [
+      "Moscow women in Ostrovsky.s play"
+    ],
+    "expected": "Part IV, Book XII, ch. 13",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, Book XII, ch. 13",
+        "excerpt": "… this moment and not to be afraid of certain words and ideas like the  Moscow women in Ostrovsky’s play, who are scared at the sound of certain words. No, let us prove that the progress of the last few …",
+        "where": {
+          "part": 4,
+          "book": 12,
+          "chapter": 13
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 247,
+    "link": "karamazov--bakunin--references",
+    "kind": "text",
+    "patterns": [
+      "known Proudhon and Bakunin personally"
+    ],
+    "expected": "Part I, Book I, ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, Book I, ch. 2",
+        "excerpt": "… the most Liberal men of his epoch, both in Russia and abroad. He had  known Proudhon and Bakunin personally, and in his declining years was very fond of describing the three days of the Paris Revolution of February 1848, …",
+        "where": {
+          "part": 1,
+          "book": 1,
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 248,
+    "link": "anna-karenina--krylov--references",
+    "kind": "text",
+    "patterns": [
+      "fable of Krilov",
+      "carp"
+    ],
+    "expected": "Part VII, ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VII, ch. 6",
+        "excerpt": "… he had heard from an acquaintance and uttered as his own, came from a  fable of Krilov’s, and that the acquaintance had picked it up from a newspaper article.",
+        "where": {
+          "part": 7,
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 249,
+    "link": "what-is-art--ostrovsky--references",
+    "kind": "text",
+    "patterns": [
+      "_Minin_ by Ostrovsky",
+      "Boris Godunoff"
+    ],
+    "expected": "ch. 12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 12",
+        "excerpt": "… lauded by the critics, set up as a model, and imitations of it appear:  _Minin_ by Ostrovsky, and _Tsar Boris_ by Alexée Tolstoy, and such imitations of imitations as crowd all literatures with insignificant productions. The chief harm done …",
+        "where": {
+          "chapter": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 250,
+    "link": "kingdom-of-god--herzen--references",
+    "kind": "text",
+    "patterns": [
+      "what Herzen so well called",
+      "Ghenghis Khan with the telegraph"
+    ],
+    "expected": "ch. 8",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8",
+        "excerpt": "… governments of our day--all of them, the most despotic and the liberal alike--have become  what Herzen so well called \"Ghenghis Khan with the telegraph;\" that is to say, organizations of violence based on no principle but the grossest tyranny, …",
+        "where": {
+          "chapter": 8
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 251,
+    "link": "kingdom-of-god--herzen--references",
+    "kind": "text",
+    "patterns": [
+      "Herzen.s prophecy",
+      "Ghenghis Khan"
+    ],
+    "expected": "ch. 12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 12",
+        "excerpt": "… doctor whose duty it was to insure the flogging being of an hygienic character.  Herzen's prophecy of the modern Ghenghis Khan with his telegrams is completely realized by this governor.",
+        "where": {
+          "chapter": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 252,
+    "link": "kingdom-of-god--zhukovsky--references",
+    "kind": "text",
+    "patterns": [
+      "proposed by Joukovsky",
+      "religious emotion"
+    ],
+    "expected": "ch. 12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 12",
+        "excerpt": "… by uneducated working people under the influence of passion. An execution such as was  proposed by Joukovsky, which would produce even a sentiment of religious emotion in the spectators, would be one of the most perverting actions imaginable. (SEE …",
+        "where": {
+          "chapter": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 253,
+    "link": "seagull--nekrasov--references",
+    "kind": "text",
+    "patterns": [
+      "Nekrasoff.s poetry by heart"
+    ],
+    "expected": "Act I",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1754",
+    "source_url": "https://www.gutenberg.org/ebooks/1754",
+    "edition": "The Sea-Gull, tr. an unnamed translator (Project Gutenberg #1754)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Act I",
+        "excerpt": "… Without doubt brilliant and talented, capable of sobbing over a novel, of reciting all  Nekrasoff’s poetry by heart, and of nursing the sick like an angel of heaven, you should see what happens if any one begins praising Duse …",
+        "where": {
+          "act": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 254,
+    "link": "duel--leskov--references",
+    "kind": "text",
+    "patterns": [
+      "Leskov has a story",
+      "leper"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… corrupt race, don't hinder it with your pilules and misunderstood quotations from the Gospel.  Leskov has a story of a conscientious Danila who found a leper outside the town, and fed and warmed him in the name of love …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

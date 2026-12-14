@@ -448,3 +448,37 @@
 {"at":"2026-12-14T13:22:15.296Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"saint-simon"}
 {"at":"2026-12-14T13:22:16.951Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"thiers"}
 {"at":"2026-12-14T13:24:05.158Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"tocqueville"}
+{"at":"2026-12-14T13:26:51.645Z","by":"claude","action":"create","collection":"thinkers","id":"derzhavin","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.654Z","by":"claude","action":"create","collection":"thinkers","id":"krylov","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.661Z","by":"claude","action":"create","collection":"thinkers","id":"zhukovsky","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.670Z","by":"claude","action":"create","collection":"thinkers","id":"tyutchev","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.678Z","by":"claude","action":"create","collection":"thinkers","id":"kukolnik","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.684Z","by":"claude","action":"create","collection":"thinkers","id":"herzen","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.691Z","by":"claude","action":"create","collection":"thinkers","id":"bakunin","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.697Z","by":"claude","action":"create","collection":"thinkers","id":"nekrasov","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.703Z","by":"claude","action":"create","collection":"thinkers","id":"ostrovsky","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.711Z","by":"claude","action":"create","collection":"thinkers","id":"leskov","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.719Z","by":"claude","action":"create","collection":"links","id":"demons--herzen--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.726Z","by":"claude","action":"create","collection":"links","id":"demons--krylov--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.734Z","by":"claude","action":"create","collection":"links","id":"demons--derzhavin--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.741Z","by":"claude","action":"create","collection":"links","id":"demons--kukolnik--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.748Z","by":"claude","action":"create","collection":"links","id":"karamazov--nekrasov--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.755Z","by":"claude","action":"create","collection":"links","id":"karamazov--tyutchev--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.761Z","by":"claude","action":"create","collection":"links","id":"karamazov--ostrovsky--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.768Z","by":"claude","action":"create","collection":"links","id":"karamazov--bakunin--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.774Z","by":"claude","action":"create","collection":"links","id":"anna-karenina--krylov--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.782Z","by":"claude","action":"create","collection":"links","id":"what-is-art--ostrovsky--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.789Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--herzen--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.795Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--zhukovsky--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.804Z","by":"claude","action":"create","collection":"links","id":"seagull--nekrasov--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:26:51.812Z","by":"claude","action":"create","collection":"links","id":"duel--leskov--references","note":"Ring 13 (the Russian contemporaries)"}
+{"at":"2026-12-14T13:27:01.831Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"bakunin"}
+{"at":"2026-12-14T13:27:03.445Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"derzhavin"}
+{"at":"2026-12-14T13:27:05.099Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"herzen"}
+{"at":"2026-12-14T13:27:06.765Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"krylov"}
+{"at":"2026-12-14T13:27:08.468Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"kukolnik"}
+{"at":"2026-12-14T13:27:10.147Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"leskov"}
+{"at":"2026-12-14T13:27:11.840Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"nekrasov"}
+{"at":"2026-12-14T13:27:13.550Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"ostrovsky"}
+{"at":"2026-12-14T13:27:15.227Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"tyutchev"}
+{"at":"2026-12-14T13:27:16.964Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"zhukovsky"}

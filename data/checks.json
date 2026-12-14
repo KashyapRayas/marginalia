@@ -2972,5 +2972,266 @@
    "section": 288
   },
   "expect_label": "Ch. IX, §288"
+ },
+ {
+  "link": "demons--herzen--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "written by Herzen to Shatov"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 6,
+   "section": 3
+  },
+  "expect_label": "Part II, ch. 6, §3"
+ },
+ {
+  "link": "demons--herzen--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Herzen was occupied with nothing else"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 7,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 7, §2"
+ },
+ {
+  "link": "demons--herzen--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "foreign edition of Herzen",
+   "The Bell"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 9
+  },
+  "expect_label": "Part II, ch. 9"
+ },
+ {
+  "link": "demons--krylov--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Inquisitive Man in Krylov.s fable",
+   "elephant"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 1,
+   "section": 9
+  },
+  "expect_label": "Part I, ch. 1, §9"
+ },
+ {
+  "link": "demons--krylov--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Krylov.s fable, called .The Cockroach"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 5,
+   "section": 4
+  },
+  "expect_label": "Part I, ch. 5, §4"
+ },
+ {
+  "link": "demons--derzhavin--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "where I differ from Derzhavin"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 2,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 2, §2"
+ },
+ {
+  "link": "demons--kukolnik--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "portrait of the poet Kukolnik"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 1,
+   "section": 5
+  },
+  "expect_label": "Part I, ch. 1, §5"
+ },
+ {
+  "link": "demons--kukolnik--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "the Kukolnik who had borne himself"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 9
+  },
+  "expect_label": "Part II, ch. 9"
+ },
+ {
+  "link": "karamazov--nekrasov--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "lines in Nekrassov",
+   "meek eyes"
+  ],
+  "expect": {
+   "part": 2,
+   "book": 5,
+   "chapter": 4
+  },
+  "expect_label": "Part II, Book V, ch. 4"
+ },
+ {
+  "link": "karamazov--tyutchev--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Among us, Tyutchev",
+   "bore witness"
+  ],
+  "expect": {
+   "part": 2,
+   "book": 5,
+   "chapter": 5
+  },
+  "expect_label": "Part II, Book V, ch. 5"
+ },
+ {
+  "link": "karamazov--ostrovsky--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Moscow women in Ostrovsky.s play"
+  ],
+  "expect": {
+   "part": 4,
+   "book": 12,
+   "chapter": 13
+  },
+  "expect_label": "Part IV, Book XII, ch. 13"
+ },
+ {
+  "link": "karamazov--bakunin--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "known Proudhon and Bakunin personally"
+  ],
+  "expect": {
+   "part": 1,
+   "book": 1,
+   "chapter": 2
+  },
+  "expect_label": "Part I, Book I, ch. 2"
+ },
+ {
+  "link": "anna-karenina--krylov--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "fable of Krilov",
+   "carp"
+  ],
+  "expect": {
+   "part": 7,
+   "chapter": 6
+  },
+  "expect_label": "Part VII, ch. 6"
+ },
+ {
+  "link": "what-is-art--ostrovsky--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "_Minin_ by Ostrovsky",
+   "Boris Godunoff"
+  ],
+  "expect": {
+   "chapter": 12
+  },
+  "expect_label": "ch. 12"
+ },
+ {
+  "link": "kingdom-of-god--herzen--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "what Herzen so well called",
+   "Ghenghis Khan with the telegraph"
+  ],
+  "expect": {
+   "chapter": 8
+  },
+  "expect_label": "ch. 8"
+ },
+ {
+  "link": "kingdom-of-god--herzen--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "Herzen.s prophecy",
+   "Ghenghis Khan"
+  ],
+  "expect": {
+   "chapter": 12
+  },
+  "expect_label": "ch. 12"
+ },
+ {
+  "link": "kingdom-of-god--zhukovsky--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "proposed by Joukovsky",
+   "religious emotion"
+  ],
+  "expect": {
+   "chapter": 12
+  },
+  "expect_label": "ch. 12"
+ },
+ {
+  "link": "seagull--nekrasov--references",
+  "kind": "text",
+  "text": "pg1754",
+  "all": [
+   "Nekrasoff.s poetry by heart"
+  ],
+  "expect": {
+   "act": 1
+  },
+  "expect_label": "Act I"
+ },
+ {
+  "link": "duel--leskov--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "Leskov has a story",
+   "leper"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
  }
 ]

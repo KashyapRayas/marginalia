@@ -188,9 +188,26 @@
     },
     {
       "label": "The Russian contemporaries",
+      "state": "done",
+      "thinkers": [
+        "derzhavin",
+        "krylov",
+        "zhukovsky",
+        "tyutchev",
+        "kukolnik",
+        "herzen",
+        "bakunin",
+        "nekrasov",
+        "ostrovsky",
+        "leskov"
+      ],
+      "note": "Added Derzhavin, Krylov, Zhukovsky, Tyutchev, Kukolnik, Herzen, Bakunin, Nekrasov, Ostrovsky and Leskov. They come from Demons (Herzen’s poem and The Bell; Shatov’s Krylov fable and Lebyadkin’s “Cockroach”; Lebyadkin’s Derzhavin; Stepan Trofimovitch as Kukolnik), The Brothers Karamazov (Nekrasov’s beaten horse in “Rebellion”; Tyutchev before “The Grand Inquisitor”; Ostrovsky in the defence speech; Bakunin), Anna Karenina, What Is Art?, The Kingdom of God Is Within You, The Seagull and The Duel. Every link is confirmed in a public-domain translation at the place it cites. Not added: names in passing lists (Chaadaev, Kraevsky’s house in Demons), and the Zhukovsky whose pulse Bazarov’s father felt in Fathers and Children, who may not be the poet."
+    },
+    {
+      "label": "Dostoevsky’s remaining references: scientists, poets and painters",
       "state": "next",
       "thinkers": [],
-      "note": "Queued: Russians named in the cached texts who are not yet in the catalog, such as Bakunin (The Brothers Karamazov), Herzen, Nekrasov, Griboyedov, Krylov, Karamzin and Ostrovsky. To be checked against Demons, The Brothers Karamazov, The Idiot, Crime and Punishment, Poor Folk, Notes from Underground, Anna Karenina, War and Peace, What Is Art? and Chekhov."
+      "note": "Queued: names in Dostoevsky’s registered novels not yet in the catalog: Kepler and Newton (Crime and Punishment, Raskolnikov’s article), Claude Bernard (The Brothers Karamazov), Moleschott and Vogt (Demons), Byron (Demons; The Brothers Karamazov), Raphael (Demons; Crime and Punishment), Luther (The Brothers Karamazov), Klopstock (Crime and Punishment). After that: Tolstoy’s and Chekhov’s remaining references (Beethoven and the Kreutzer Sonata, Mozart, Plutarch), Nietzsche’s Greeks (Homer, Aeschylus, Euripides, Thucydides) and Nietzsche’s Germans (Luther, Lessing, Hölderlin). The Book of Job, Revelation and the raising of Lazarus are referenced throughout Dostoevsky but have no single author, which the catalog’s schema cannot yet represent."
     }
   ]
 }

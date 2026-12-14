@@ -36,6 +36,15 @@
     "wikidata": "Q185375"
   },
   {
+    "id": "bakunin",
+    "name": "Mikhail Bakunin",
+    "born": 1814,
+    "died": 1876,
+    "origin": "Russia",
+    "summary": "Russian revolutionary and founder of collectivist anarchism, who fought on the barricades of 1848–49 and broke with Marx in the First International.",
+    "wikidata": "Q27645"
+  },
+  {
     "id": "balzac",
     "name": "Honoré de Balzac",
     "born": 1799,
@@ -227,6 +236,15 @@
     "origin": "England",
     "summary": "Novelist and journalist, author of Robinson Crusoe and A Journal of the Plague Year.",
     "wikidata": "Q40946"
+  },
+  {
+    "id": "derzhavin",
+    "name": "Gavrila Derzhavin",
+    "born": 1743,
+    "died": 1816,
+    "origin": "Russia",
+    "summary": "The leading Russian poet of Catherine the Great's reign. His ode \"God\" (1784) contains the famous line \"I am a tsar, I am a slave, I am a worm, I am a god\".",
+    "wikidata": "Q270275"
   },
   {
     "id": "dickens",
@@ -453,6 +471,15 @@
     "wikidata": "Q41155"
   },
   {
+    "id": "herzen",
+    "name": "Alexander Herzen",
+    "born": 1812,
+    "died": 1870,
+    "origin": "Russia",
+    "summary": "Writer and socialist who emigrated in 1847 and ran the free Russian press from London, including the newspaper The Bell (1857–67); author of the memoir My Past and Thoughts.",
+    "wikidata": "Q201221"
+  },
+  {
     "id": "hume",
     "name": "David Hume",
     "born": 1711,
@@ -543,6 +570,24 @@
     "wikidata": "Q6512"
   },
   {
+    "id": "krylov",
+    "name": "Ivan Krylov",
+    "born": 1769,
+    "died": 1844,
+    "origin": "Russia",
+    "summary": "Russia's great fabulist. Many of his fables, some adapted from La Fontaine, became proverbs.",
+    "wikidata": "Q191480"
+  },
+  {
+    "id": "kukolnik",
+    "name": "Nestor Kukolnik",
+    "born": 1809,
+    "died": 1868,
+    "origin": "Russia",
+    "summary": "Author of patriotic verse dramas such as The Hand of the Almighty Saved the Fatherland (1834), celebrated in the 1830s and soon forgotten.",
+    "wikidata": "Q740848"
+  },
+  {
     "id": "lautreamont",
     "name": "Comte de Lautréamont",
     "born": 1846,
@@ -559,6 +604,15 @@
     "origin": "Russia",
     "summary": "Romantic poet and novelist whose Pechorin defined the bored, cruel, self-aware hero.",
     "wikidata": "Q46599"
+  },
+  {
+    "id": "leskov",
+    "name": "Nikolai Leskov",
+    "born": 1831,
+    "died": 1895,
+    "origin": "Russia",
+    "summary": "Storyteller of provincial and religious Russia, author of Lady Macbeth of the Mtsensk District and The Enchanted Wanderer.",
+    "wikidata": "Q209004"
   },
   {
     "id": "littre",
@@ -669,6 +723,15 @@
     "wikidata": "Q430883"
   },
   {
+    "id": "nekrasov",
+    "name": "Nikolay Nekrasov",
+    "born": 1821,
+    "died": 1878,
+    "origin": "Russia",
+    "summary": "Poet of peasant suffering and editor of The Contemporary, who published Dostoevsky's Poor Folk in 1846.",
+    "wikidata": "Q208003"
+  },
+  {
     "id": "nietzsche",
     "name": "Friedrich Nietzsche",
     "born": 1844,
@@ -679,6 +742,15 @@
       "existentialism"
     ],
     "wikidata": "Q9358"
+  },
+  {
+    "id": "ostrovsky",
+    "name": "Alexander Ostrovsky",
+    "born": 1823,
+    "died": 1886,
+    "origin": "Russia",
+    "summary": "Playwright of Moscow merchant life, best known for The Storm (1859), who largely created the Russian repertory of plays.",
+    "wikidata": "Q171976"
   },
   {
     "id": "pascal",
@@ -979,6 +1051,15 @@
     "wikidata": "Q42831"
   },
   {
+    "id": "tyutchev",
+    "name": "Fyodor Tyutchev",
+    "born": 1803,
+    "died": 1873,
+    "origin": "Russia",
+    "summary": "Lyric poet and diplomat, a Slavophile in politics, whose short metaphysical poems were championed by Nekrasov and later by the Symbolists.",
+    "wikidata": "Q37217"
+  },
+  {
     "id": "victor-hugo",
     "name": "Victor Hugo",
     "born": 1802,
@@ -1007,6 +1088,15 @@
     "origin": "Germany (Saxony)",
     "summary": "German composer of the Ring cycle, Tristan and Parsifal, and author of essays on art and politics. Nietzsche's close friend in the early 1870s and, after their break, his chief target.",
     "wikidata": "Q1511"
+  },
+  {
+    "id": "zhukovsky",
+    "name": "Vasily Zhukovsky",
+    "born": 1783,
+    "died": 1852,
+    "origin": "Russia",
+    "summary": "Romantic poet and translator who brought Gray, Schiller and the Odyssey into Russian, and tutored the future Alexander II.",
+    "wikidata": "Q157623"
   },
   {
     "id": "zola",
