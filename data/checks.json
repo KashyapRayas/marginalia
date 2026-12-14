@@ -6227,5 +6227,363 @@
    "section": 58
   },
   "expect_label": "§58"
+ },
+ {
+  "link": "what-is-art--pushkin--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Pushkin.s death",
+   "monument",
+   "peasants"
+  ],
+  "expect": {
+   "chapter": 17
+  },
+  "expect_label": "ch. 17"
+ },
+ {
+  "link": "what-is-art--pushkin--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Pushkin was a man of more than easy morals",
+   "duel",
+   "verses about love"
+  ],
+  "expect": {
+   "chapter": 17
+  },
+  "expect_label": "ch. 17"
+ },
+ {
+  "link": "what-is-art--schopenhauer--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "According to Schopenhauer",
+   "Will objectivizes itself",
+   "genius of the artist"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--schopenhauer--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Another opponent of Hegel was Schopenhauer"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "fathers-sons--pushkin--references",
+  "kind": "text",
+  "text": "pg30723",
+  "all": [
+   "saw him reading Pushkin",
+   "no earthly use",
+   "romantic"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "fathers-sons--pushkin--references",
+  "kind": "text",
+  "text": "pg30723",
+  "all": [
+   "_?The Gipsies",
+   "German book",
+   "carrying Pushkin off"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "demons--shakespeare--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "youth of Prince Harry",
+   "Falstaff",
+   "Shakespeare"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 2,
+   "section": 1
+  },
+  "expect_label": "Part I, ch. 2, §1"
+ },
+ {
+  "link": "demons--shakespeare--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Shakespeare will be stoned",
+   "Shigalovism"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 8
+  },
+  "expect_label": "Part II, ch. 8"
+ },
+ {
+  "link": "demons--shakespeare--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Shakespeare or boots",
+   "Raphael or petroleum"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 1,
+   "section": 4
+  },
+  "expect_label": "Part III, ch. 1, §4"
+ },
+ {
+  "link": "karamazov--pushkin--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Pushkin, the poet of women.s feet"
+  ],
+  "expect": {
+   "part": 1,
+   "book": 2,
+   "chapter": 7
+  },
+  "expect_label": "Part I, Book II, ch. 7"
+ },
+ {
+  "link": "karamazov--pushkin--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Othello was not jealous, he was trustful",
+   "observed Pushkin"
+  ],
+  "expect": {
+   "part": 3,
+   "book": 8,
+   "chapter": 3
+  },
+  "expect_label": "Part III, Book VIII, ch. 3"
+ },
+ {
+  "link": "karamazov--pushkin--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "monument to your Pushkin for writing about women.s feet",
+   "moral purpose"
+  ],
+  "expect": {
+   "part": 4,
+   "book": 11,
+   "chapter": 2
+  },
+  "expect_label": "Part IV, Book XI, ch. 2"
+ },
+ {
+  "link": "crime-punishment--schiller--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "Schilleresque noble hearts",
+   "every goose is a swan"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 4
+  },
+  "expect_label": "Part I, ch. 4"
+ },
+ {
+  "link": "crime-punishment--schiller--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "You--a Schiller, you--an idealist",
+   "vice"
+  ],
+  "expect": {
+   "part": 6,
+   "chapter": 3
+  },
+  "expect_label": "Part VI, ch. 3"
+ },
+ {
+  "link": "crime-punishment--schiller--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "you are a regular Schiller"
+  ],
+  "expect": {
+   "part": 6,
+   "chapter": 4
+  },
+  "expect_label": "Part VI, ch. 4"
+ },
+ {
+  "link": "fear-trembling--descartes--references",
+  "kind": "text",
+  "text": "pg60333",
+  "all": [
+   "But did not Descartes proceed in this fashion",
+   "did what he said",
+   "concerning his faith"
+  ],
+  "expect": {
+   "chapter": "INTRODUCTION II"
+  },
+  "expect_label": "Preface"
+ },
+ {
+  "link": "fear-trembling--descartes--references",
+  "kind": "text",
+  "text": "pg60333",
+  "all": [
+   "doubting everything",
+   "go right on"
+  ],
+  "expect": {
+   "chapter": "INTRODUCTION II"
+  },
+  "expect_label": "Preface"
+ },
+ {
+  "link": "duel--tolstoy--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "how true Tolstoy is, how mercilessly true",
+   "degenerating"
+  ],
+  "expect": {
+   "chapter": 1
+  },
+  "expect_label": "ch. 1"
+ },
+ {
+  "link": "duel--tolstoy--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "Samoylenko, who had never read Tolstoy"
+  ],
+  "expect": {
+   "chapter": 1
+  },
+  "expect_label": "ch. 1"
+ },
+ {
+  "link": "duel--tolstoy--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "he is a Faust, do you see",
+   "a second Tolstoy",
+   "civilisation"
+  ],
+  "expect": {
+   "chapter": 4
+  },
+  "expect_label": "ch. 4"
+ },
+ {
+  "link": "fathers-sons--mozart--references",
+  "kind": "text",
+  "text": "pg30723",
+  "all": [
+   "Katya pulled out Mozart.s Sonata-Fantasia in C minor"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "fathers-sons--mozart--references",
+  "kind": "text",
+  "text": "pg30723",
+  "all": [
+   "ideas stirred in him by Mozart.s music",
+   "tragic suffering"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "bge--darwin--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "respectable but mediocre Englishmen",
+   "Darwin, John Stuart Mill, and Herbert Spencer"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 253
+  },
+  "expect_label": "Ch. VIII, §253"
+ },
+ {
+  "link": "bge--darwin--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "scientific discoveries like those of Darwin",
+   "narrowness, aridity"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 253
+  },
+  "expect_label": "Ch. VIII, §253"
+ },
+ {
+  "link": "anna-karenina--wagner--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "mistake of Wagner and all his followers",
+   "another art"
+  ],
+  "expect": {
+   "part": 7,
+   "chapter": 5
+  },
+  "expect_label": "Part VII, ch. 5"
+ },
+ {
+  "link": "anna-karenina--wagner--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "Pestsov maintained that art is one"
+  ],
+  "expect": {
+   "part": 7,
+   "chapter": 5
+  },
+  "expect_label": "Part VII, ch. 5"
  }
 ]

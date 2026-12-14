@@ -80,6 +80,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "anna-karenina--wagner--references",
+    "from": "tolstoy-anna-karenina",
+    "to": "wagner",
+    "type": "references",
+    "locator": "Part VII, ch. 5",
+    "claim": "At a concert Levin argues with Pestsov about the Wagner school: Wagner's mistake, he says, is to carry music into the domain of another art, as poetry errs when it tries to paint a face, while Pestsov holds that art is one and reaches its height only by joining all the arts.",
+    "sources": [
+      {
+        "source": "text-tolstoy-anna-karenina",
+        "locator": "Part VII, ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "anna-karenina--world-will--references",
     "from": "tolstoy-anna-karenina",
     "to": "schopenhauer-world-will",
@@ -526,6 +542,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. III, §48"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--darwin--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "darwin",
+    "type": "references",
+    "locator": "Ch. VIII, §253",
+    "claim": "Nietzsche names Darwin, with Mill and Spencer, among the respectable but mediocre Englishmen now gaining ascendancy in middle-class European taste, and grants that a certain English narrowness, aridity and industrious care may suit scientific discoveries like Darwin's, while the creator of new values may have to be ignorant.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §253"
       }
     ],
     "added_by": "claude",
@@ -1512,6 +1544,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "crime-punishment--schiller--references",
+    "from": "dostoevsky-crime-punishment",
+    "to": "schiller",
+    "type": "references",
+    "locator": "Part I, ch. 4; Part VI, ch. 3–4",
+    "claim": "Schiller stands for the lofty idealist: Raskolnikov mocks his mother's hopes of Luzhin's generosity as the way of \"Schilleresque noble hearts\", to whom every goose is a swan until the last moment, and Svidrigailov repeatedly calls Raskolnikov himself \"a Schiller\", an idealist who preaches to him about vice.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part I, ch. 4; Part VI, ch. 3–4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "crime-punishment--socialism--references",
     "from": "dostoevsky-crime-punishment",
     "to": "utopian-socialism",
@@ -1952,6 +2000,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "demons--shakespeare--references",
+    "from": "dostoevsky-demons",
+    "to": "shakespeare",
+    "type": "references",
+    "locator": "Part I, ch. 2, §1; Part II, ch. 8; Part III, ch. 1, §4",
+    "claim": "Stepan Trofimovitch likens young Stavrogin's debauchery to Prince Harry's youth with Falstaff in Henry IV, and Varvara Petrovna reads the chronicle without comfort. In Pyotr Stepanovitch's Shigalovism Shakespeare will be stoned, and at the fête Stepan Trofimovitch insists that Shakespeare and Raphael are worth more than the emancipation of the serfs, against those who ask which is more beautiful, Shakespeare or boots.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 2, §1; Part II, ch. 8; Part III, ch. 1, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "demons--socialism--embodies",
     "from": "dostoevsky-demons",
     "to": "utopian-socialism",
@@ -2117,6 +2181,22 @@
     "type": "references",
     "locator": "ch. 1; ch. 4",
     "claim": "Laevsky remembers his romance as \"kisses, and calm evenings, and vows, and Spencer\". Von Koren sneers that Laevsky has never read the Spencer he talks down to.",
+    "sources": [
+      {
+        "source": "text-chekhov-duel",
+        "locator": "ch. 1; ch. 4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "duel--tolstoy--references",
+    "from": "chekhov-duel",
+    "to": "tolstoy",
+    "type": "references",
+    "locator": "ch. 1; ch. 4",
+    "claim": "Laevsky, who justifies his idle life by literary types and theories of Russian degeneration, comforts himself by thinking how mercilessly true Tolstoy is, to Samoylenko's embarrassment, who has never read him. Von Koren later mocks Laevsky's pose of a man who once served civilisation, sounded it to its depths and was deceived by it: a Faust, a second Tolstoy.",
     "sources": [
       {
         "source": "text-chekhov-duel",
@@ -2511,6 +2591,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "fathers-sons--mozart--references",
+    "from": "turgenev-fathers-sons",
+    "to": "mozart",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "At Madame Odintsov's, Katya plays Mozart's Sonata-Fantasia in C minor for Arkady. He is struck by the last part, where tragic suffering breaks into the careless melody, though the feelings the music stirs in him have nothing to do with Katya; of her he thinks only that she plays well enough and is not bad-looking.",
+    "sources": [
+      {
+        "source": "text-turgenev-fathers-sons",
+        "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "fathers-sons--nihilism--embodies",
     "from": "turgenev-fathers-sons",
     "to": "russian-nihilism",
@@ -2540,6 +2636,38 @@
       {
         "source": "text-turgenev-fathers-sons",
         "locator": "ch. 13"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "fathers-sons--pushkin--references",
+    "from": "turgenev-fathers-sons",
+    "to": "pushkin",
+    "type": "references",
+    "locator": "ch. 10",
+    "claim": "Bazarov tells Arkady that his father reading Pushkin is no earthly use, romantic rubbish for a grown man, and Arkady quietly takes The Gipsies out of Nikolai Petrovitch's hands and leaves a German book in its place, which Nikolai takes as a sign that his day is over.",
+    "sources": [
+      {
+        "source": "text-turgenev-fathers-sons",
+        "locator": "ch. 10"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "fear-trembling--descartes--references",
+    "from": "kierkegaard-fear-trembling",
+    "to": "descartes",
+    "type": "references",
+    "locator": "Preface",
+    "claim": "Kierkegaard opens by mocking the age's clearance sale of ideas, in which every lecturer claims to have doubted everything and to \"go right on\". Against them he sets Descartes, the humble and honest thinker who did what he said and said what he did, and who never doubted in matters of faith.",
+    "sources": [
+      {
+        "source": "text-kierkegaard-fear-trembling",
+        "locator": "Preface"
       }
     ],
     "added_by": "claude",
@@ -3129,6 +3257,22 @@
       {
         "source": "text-dostoevsky-karamazov",
         "locator": "Part I, Book I, ch. 2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--pushkin--references",
+    "from": "dostoevsky-karamazov",
+    "to": "pushkin",
+    "type": "references",
+    "locator": "Part I, Book II, ch. 7; Part III, Book VIII, ch. 3; Part IV, Book XI, ch. 2",
+    "claim": "Rakitin dismisses Pushkin as the poet of women's feet, and later rates his own verses on Madame Hohlakov's little foot above the poet for whom a monument is planned. On Mitya's jealousy the narrator cites Pushkin's remark that Othello was not jealous but trustful, and builds on it his own account of the jealous man.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part I, Book II, ch. 7; Part III, Book VIII, ch. 3; Part IV, Book XI, ch. 2"
       }
     ],
     "added_by": "claude",
@@ -5568,6 +5712,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--pushkin--references",
+    "from": "tolstoy-what-is-art",
+    "to": "pushkin",
+    "type": "references",
+    "locator": "ch. 17",
+    "claim": "Tolstoy takes the Moscow monument to Pushkin as his example of how the art of the upper classes perverts the people: peasants wrote asking why Pushkin was so honoured, and a man of the people who expects a hero or a teacher of goodness learns instead of a man of easy morals, killed in a duel, whose service was verses about love, and cannot make out why that should make a man great.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 17"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--republic--references",
     "from": "tolstoy-what-is-art",
     "to": "plato-republic",
@@ -5622,6 +5782,22 @@
     "type": "references",
     "locator": "ch. 3",
     "claim": "In his survey of aesthetics Tolstoy summarises Schelling: beauty is the infinite perceived in the finite, and art unites the conscious with the unconscious.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--schopenhauer--references",
+    "from": "tolstoy-what-is-art",
+    "to": "schopenhauer",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "In his survey of aesthetic theories Tolstoy sets Schopenhauer beside Herbart as an opponent of Hegel and summarises his view: the Will objectifies itself on various planes, each with its own beauty, and beauty is perceived when one renounces one's individuality to contemplate one of them, a capacity the artist's genius has in a higher degree.",
     "sources": [
       {
         "source": "text-tolstoy-what-is-art",

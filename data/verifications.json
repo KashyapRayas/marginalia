@@ -12579,5 +12579,701 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 472,
+    "link": "what-is-art--pushkin--references",
+    "kind": "text",
+    "patterns": [
+      "Pushkin.s death",
+      "monument",
+      "peasants"
+    ],
+    "expected": "ch. 17",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 17",
+        "excerpt": "When 50 years had elapsed after  Pushkin’s death, and, simultaneously, the cheap edition of his works began to circulate among the people and a monument was erected to him in Moscow, I received more than a dozen letters from …",
+        "where": {
+          "chapter": 17
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 473,
+    "link": "what-is-art--pushkin--references",
+    "kind": "text",
+    "patterns": [
+      "Pushkin was a man of more than easy morals",
+      "duel",
+      "verses about love"
+    ],
+    "expected": "ch. 17",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 17",
+        "excerpt": "… his life and works. But what must be his perplexity when he learns that  Pushkin was a man of more than easy morals, who was killed in a duel, _i.e._ when attempting to murder another man, and that all …",
+        "where": {
+          "chapter": 17
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 474,
+    "link": "what-is-art--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "According to Schopenhauer",
+      "Will objectivizes itself",
+      "genius of the artist"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "According to Schopenhauer (1788-1860), Will objectivizes itself in the world on various planes; and although the higher the plane on which it is objectivized the more beautiful it is, yet each plane has its own beauty. Renunciation of one’s …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 475,
+    "link": "what-is-art--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "Another opponent of Hegel was Schopenhauer"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "Another opponent of Hegel was Schopenhauer, who denied Hegel’s whole system, his æsthetics included.",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 476,
+    "link": "fathers-sons--pushkin--references",
+    "kind": "text",
+    "patterns": [
+      "saw him reading Pushkin",
+      "no earthly use",
+      "romantic"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg30723",
+    "source_url": "https://www.gutenberg.org/ebooks/30723",
+    "edition": "Fathers and Children, tr. Constance Garnett (Project Gutenberg #30723)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "'The day before yesterday I  saw him reading Pushkin,' Bazarov was continuing meanwhile. 'Explain to him, please, that that's no earthly use. He's not a boy, you know; it's time to throw up that rubbish. And what an idea …",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 477,
+    "link": "fathers-sons--pushkin--references",
+    "kind": "text",
+    "patterns": [
+      "_?The Gipsies",
+      "German book",
+      "carrying Pushkin off"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg30723",
+    "source_url": "https://www.gutenberg.org/ebooks/30723",
+    "edition": "Fathers and Children, tr. Constance Garnett (Project Gutenberg #30723)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "… why. This morning I was sitting reading Pushkin.... I remember, it happened to be  _The Gipsies_ ... all of a sudden Arkady came up to me, and, without speaking, with such a kindly compassion on his face, as gently …",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 478,
+    "link": "demons--shakespeare--references",
+    "kind": "text",
+    "patterns": [
+      "youth of Prince Harry",
+      "Falstaff",
+      "Shakespeare"
+    ],
+    "expected": "Part I, ch. 2, §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 2, §1",
+        "excerpt": "… endowed nature, that the storm would subside and that this was only like the  youth of Prince Harry, who caroused with Falstaff, Poins, and Mrs. Quickly, as described by Shakespeare.",
+        "where": {
+          "part": 1,
+          "chapter": 2,
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 479,
+    "link": "demons--shakespeare--references",
+    "kind": "text",
+    "patterns": [
+      "Shakespeare will be stoned",
+      "Shigalovism"
+    ],
+    "expected": "Part II, ch. 8",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 8",
+        "excerpt": "… Cicero will have his tongue cut out, Copernicus will have his eyes put out,  Shakespeare will be stoned--that's Shigalovism. Slaves are bound to be equal. There has never been either freedom or equality without despotism, but in the herd …",
+        "where": {
+          "part": 2,
+          "chapter": 8
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 480,
+    "link": "demons--shakespeare--references",
+    "kind": "text",
+    "patterns": [
+      "Shakespeare or boots",
+      "Raphael or petroleum"
+    ],
+    "expected": "Part III, ch. 1, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 1, §4",
+        "excerpt": "… beauty by another! The whole difficulty lies in the question which is more beautiful,  Shakespeare or boots, Raphael or petroleum?\"",
+        "where": {
+          "part": 3,
+          "chapter": 1,
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 481,
+    "link": "karamazov--pushkin--references",
+    "kind": "text",
+    "patterns": [
+      "Pushkin, the poet of women.s feet"
+    ],
+    "expected": "Part I, Book II, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, Book II, ch. 7",
+        "excerpt": "… he’s honest, he’ll steal; if he’s humane, he’ll murder; if he’s faithful, he’ll deceive.  Pushkin, the poet of women’s feet, sung of their feet in his verse. Others don’t sing their praises, but they can’t look at their feet …",
+        "where": {
+          "part": 1,
+          "book": 2,
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 482,
+    "link": "karamazov--pushkin--references",
+    "kind": "text",
+    "patterns": [
+      "Othello was not jealous, he was trustful",
+      "observed Pushkin"
+    ],
+    "expected": "Part III, Book VIII, ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, Book VIII, ch. 3",
+        "excerpt": "Jealousy! “ Othello was not jealous, he was trustful,” observed Pushkin. And that remark alone is enough to show the deep insight of our great poet. Othello’s soul was shattered and his whole outlook clouded simply because _his ideal was …",
+        "where": {
+          "part": 3,
+          "book": 8,
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 483,
+    "link": "karamazov--pushkin--references",
+    "kind": "text",
+    "patterns": [
+      "monument to your Pushkin for writing about women.s feet",
+      "moral purpose"
+    ],
+    "expected": "Part IV, Book XI, ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, Book XI, ch. 2",
+        "excerpt": "… degrading to write verses.... But they are good poetry. They want to put a  monument to your Pushkin for writing about women’s feet, while I wrote with a moral purpose, and you,’ said he, ‘are an advocate of serfdom. …",
+        "where": {
+          "part": 4,
+          "book": 11,
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 484,
+    "link": "crime-punishment--schiller--references",
+    "kind": "text",
+    "patterns": [
+      "Schilleresque noble hearts",
+      "every goose is a swan"
+    ],
+    "expected": "Part I, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 4",
+        "excerpt": "… may wait a long time for that! That’s how it always is with these  Schilleresque noble hearts; till the last moment every goose is a swan with them, till the last moment, they hope for the best and will …",
+        "where": {
+          "part": 1,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 485,
+    "link": "crime-punishment--schiller--references",
+    "kind": "text",
+    "patterns": [
+      "You--a Schiller, you--an idealist",
+      "vice"
+    ],
+    "expected": "Part VI, ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VI, ch. 3",
+        "excerpt": "… knew beforehand it would be so. You preach to me about vice and æsthetics!  You--a Schiller, you--an idealist! Of course that’s all as it should be and it would be surprising if it were not so, yet it is …",
+        "where": {
+          "part": 6,
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 486,
+    "link": "crime-punishment--schiller--references",
+    "kind": "text",
+    "patterns": [
+      "you are a regular Schiller"
+    ],
+    "expected": "Part VI, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VI, ch. 4",
+        "excerpt": "“Schiller,  you are a regular Schiller! _O la vertu va-t-elle se nicher?_ But you know I shall tell you these things on purpose, for the pleasure of hearing your outcries!”",
+        "where": {
+          "part": 6,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 487,
+    "link": "fear-trembling--descartes--references",
+    "kind": "text",
+    "patterns": [
+      "But did not Descartes proceed in this fashion",
+      "did what he said",
+      "concerning his faith"
+    ],
+    "expected": "Preface",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg60333",
+    "source_url": "https://www.gutenberg.org/ebooks/60333",
+    "edition": "Selections from the Writings of Kierkegaard (Fear and Trembling, abridged), tr. Lee M. Hollander (Project Gutenberg #60333)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Preface (Hollander heads it “Introduction II”)",
+        "excerpt": "… any little dietetic prescription, as to how one is to accomplish this enormous task. \" But did not Descartes proceed in this fashion?\" Descartes, indeed! that venerable, humble, honest thinker whose writings surely no one can read without deep emotion--Descartes …",
+        "where": {
+          "chapter": "INTRODUCTION II"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 488,
+    "link": "fear-trembling--descartes--references",
+    "kind": "text",
+    "patterns": [
+      "doubting everything",
+      "go right on"
+    ],
+    "expected": "Preface",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg60333",
+    "source_url": "https://www.gutenberg.org/ebooks/60333",
+    "edition": "Selections from the Writings of Kierkegaard (Fear and Trembling, abridged), tr. Lee M. Hollander (Project Gutenberg #60333)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Preface (Hollander heads it “Introduction II”)",
+        "excerpt": "… lecturer in philosophy, every tutor, student, every sticker-and-quitter of philosophy--they are not content with  doubting everything, but \"go right on.\" It might, possibly, be ill-timed and inopportune to ask them whither they are bound; but it is no doubt …",
+        "where": {
+          "chapter": "INTRODUCTION II"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 489,
+    "link": "duel--tolstoy--references",
+    "kind": "text",
+    "patterns": [
+      "how true Tolstoy is, how mercilessly true",
+      "degenerating"
+    ],
+    "expected": "ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1",
+        "excerpt": "… on. Last night, for example, I comforted myself by thinking all the time: 'Ah,  how true Tolstoy is, how mercilessly true!' And that did me good. Yes, really, brother, he is a great writer, say what you like!\"",
+        "where": {
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 490,
+    "link": "duel--tolstoy--references",
+    "kind": "text",
+    "patterns": [
+      "Samoylenko, who had never read Tolstoy"
+    ],
+    "expected": "ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1",
+        "excerpt": "Samoylenko, who had never read Tolstoy and was intending to do so every day of his life, was a little embarrassed, and said:",
+        "where": {
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 491,
+    "link": "duel--tolstoy--references",
+    "kind": "text",
+    "patterns": [
+      "he is a Faust, do you see",
+      "a second Tolstoy",
+      "civilisation"
+    ],
+    "expected": "ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 4",
+        "excerpt": "… sounded it to its depths, but it has exhausted him, disillusioned him, deceived him;  he is a Faust, do you see?--a second Tolstoy. . . . As for Schopenhauer and Spencer, he treats them like small boys and slaps …",
+        "where": {
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 492,
+    "link": "fathers-sons--mozart--references",
+    "kind": "text",
+    "patterns": [
+      "Katya pulled out Mozart.s Sonata-Fantasia in C minor"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg30723",
+    "source_url": "https://www.gutenberg.org/ebooks/30723",
+    "edition": "Fathers and Children, tr. Constance Garnett (Project Gutenberg #30723)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "Katya pulled out Mozart's Sonata-Fantasia in C minor. She played very well, though rather over correctly and precisely. She sat upright and immovable, her eyes fixed on the notes, and her lips tightly compressed, only at the end of …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 493,
+    "link": "fathers-sons--mozart--references",
+    "kind": "text",
+    "patterns": [
+      "ideas stirred in him by Mozart.s music",
+      "tragic suffering"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg30723",
+    "source_url": "https://www.gutenberg.org/ebooks/30723",
+    "edition": "Fathers and Children, tr. Constance Garnett (Project Gutenberg #30723)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… melody, the pangs of such mournful, almost tragic suffering, suddenly break in.... But the  ideas stirred in him by Mozart's music had no reference to Katya. Looking at her, he simply thought, 'Well, that young lady doesn't play badly, …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 494,
+    "link": "bge--darwin--references",
+    "kind": "text",
+    "patterns": [
+      "respectable but mediocre Englishmen",
+      "Darwin, John Stuart Mill, and Herbert Spencer"
+    ],
+    "expected": "Ch. VIII, §253",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §253",
+        "excerpt": "… mediocre spirits:--one is pushed to this probably unpleasant conclusion, now that the influence of  respectable but mediocre Englishmen--I may mention Darwin, John Stuart Mill, and Herbert Spencer--begins to gain the ascendancy in the middle-class region of European taste. Indeed, …",
+        "where": {
+          "chapter": 8,
+          "section": 253
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 495,
+    "link": "bge--darwin--references",
+    "kind": "text",
+    "patterns": [
+      "scientific discoveries like those of Darwin",
+      "narrowness, aridity"
+    ],
+    "expected": "Ch. VIII, §253",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §253",
+        "excerpt": "… creator, will possibly have to be an ignorant person;--while on the other hand, for  scientific discoveries like those of Darwin, a certain narrowness, aridity, and industrious carefulness (in short, something English) may not be unfavourable for arriving at them.--Finally, …",
+        "where": {
+          "chapter": 8,
+          "section": 253
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 496,
+    "link": "anna-karenina--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "mistake of Wagner and all his followers",
+      "another art"
+    ],
+    "expected": "Part VII, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VII, ch. 5",
+        "excerpt": "… the merits and defects of music of the Wagner school. Levin maintained that the  mistake of Wagner and all his followers lay in their trying to take music into the sphere of another art, just as poetry goes wrong …",
+        "where": {
+          "part": 7,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 497,
+    "link": "anna-karenina--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "Pestsov maintained that art is one"
+    ],
+    "expected": "Part VII, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VII, ch. 5",
+        "excerpt": "Pestsov maintained that art is one, and that it can attain its highest manifestations only by conjunction with all kinds of art.",
+        "where": {
+          "part": 7,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

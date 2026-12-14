@@ -4,7 +4,7 @@ A checked reading map of philosophy and literature. For any book in it, Marginal
 
 The site is **static and read-only**: no forms, no editing. Claude adds records and checks them, and the site shows exactly how each reference was checked. To add something, ask Claude in chat.
 
-As of the last build: 174 thinkers, 101 works, 13 movements and 353 references. 300 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
+As of the last build: 174 thinkers, 101 works, 13 movements and 364 references. 311 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
 
 ```bash
 npm run build         # writes dist/index.html: one self-contained file that opens from disk
@@ -82,8 +82,10 @@ The catalog grows breadth-first, one ring at a time, as recorded in `data/fronti
 | 19 | Stirner's and Feuerbach's interlocutors: Jakob Böhme, Descartes, Bettina von Arnim, Wilhelm Weitling, Bruno Bauer |
 | 20 | Nietzsche's moderns in the books that did not yet link them: no new thinkers; references to Goethe, Schopenhauer, Wagner, Kant, Rousseau, Descartes, Plato, Socrates, Epicurus, Spinoza, Luther, Hegel, Renan, George Eliot |
 | 21 | The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist: Paul the Apostle; references to Socrates, Sophocles, Plato, Schiller, Goethe, Kant and Hamlet |
+| 22 | The novelists' remaining references: no new thinkers; Pushkin in What Is Art?, Fathers and Children and The Brothers Karamazov, Schopenhauer in What Is Art?, Shakespeare in Demons, Schiller in Crime and Punishment |
+| 23 | The last names the registered texts discuss: no new thinkers; Descartes in Fear and Trembling, Tolstoy in The Duel, Mozart in Fathers and Children, Darwin in Beyond Good and Evil, Wagner in Anna Karenina |
 
-Next: the novelists' remaining references (What Is Art?, Fathers and Children, War and Peace, and Dostoevsky's novels), where the text discusses them.
+Next: new public-domain texts for works the catalog already holds (Dead Souls, A Hero of Our Time, The House of the Dead, The World as Will and Idea, The Joyful Wisdom). Every registered text has now been read for the names it discusses.
 
 ## Adding to it
 

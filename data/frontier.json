@@ -342,9 +342,32 @@
     },
     {
       "label": "The novelists’ remaining references: Tolstoy, Turgenev and Dostoevsky",
+      "state": "done",
+      "thinkers": [
+        "pushkin",
+        "schopenhauer",
+        "shakespeare",
+        "schiller"
+      ],
+      "note": "No new thinkers: six references. What Is Art?: Pushkin’s Moscow monument as Tolstoy’s example of how upper-class art bewilders the people (ch. 17), and Schopenhauer’s aesthetics in the survey of theories (ch. 3). Fathers and Children: Bazarov’s scorn for Nikolai Petrovitch reading Pushkin, and Arkady taking The Gipsies from him (ch. 10). Demons: Shakespeare, from Stepan Trofimovitch’s Prince Harry comparison (Part I, ch. 2, §1) through Shigalovism’s stoning of Shakespeare (Part II, ch. 8) to “Shakespeare or boots” at the fête (Part III, ch. 1, §4). The Brothers Karamazov: Rakitin’s “poet of women’s feet” (Part I, Book II, ch. 7; Part IV, Book XI, ch. 2) and the narrator’s use of Pushkin’s remark that Othello was not jealous but trustful (Part III, Book VIII, ch. 3). Crime and Punishment: Schiller as the byword for the lofty idealist (Part I, ch. 4; Part VI, ch. 3–4). Every link is confirmed in a public-domain translation at the place it cites. Not added: in What Is Art?, Goethe, Raphael, Milton, Musset, Chopin and Bach, who appear in lists of praised or fashionable names (ch. 10, ch. 12, ch. 16), and Richard Strauss (lists of the new school); in War and Peace, Chateaubriand and Metternich (named in the Second Epilogue’s lists and in one sentence of Book IX, ch. 1)."
+    },
+    {
+      "label": "The last names the registered texts discuss",
+      "state": "done",
+      "thinkers": [
+        "descartes",
+        "tolstoy",
+        "mozart",
+        "darwin",
+        "wagner"
+      ],
+      "note": "No new thinkers: five references, after a last pass over every registered text for catalog names it discusses rather than lists. Fear and Trembling: Descartes, the honest thinker who did what he said and never doubted his faith, against an age that claims to have doubted everything and “go right on” (Preface). The Duel: Laevsky comforting himself with how mercilessly true Tolstoy is, and Von Koren’s mockery of him as “a second Tolstoy” (ch. 1, ch. 4). Fathers and Children: Katya playing Mozart’s Sonata-Fantasia in C minor for Arkady (ch. 16). Beyond Good and Evil: Darwin among the respectable but mediocre Englishmen (Ch. VIII, §253, which already linked Mill). Anna Karenina: Levin’s argument with Pestsov about the Wagner school (Part VII, ch. 5). Every link is confirmed in a public-domain translation at the place it cites. Not added, as single sentences or lists: Eduard von Hartmann in What Is Art? (two sentences in ch. 3); Montesquieu in The Kingdom of God (quoted second-hand from Moneta in ch. 5, one sentence in ch. 7); Feuerbach in the Genealogy (two sentences on Wagner in Third Essay, §3); Kant in Tolstoy’s Confession (two sentences in ch. 12); Raphael and Heine in Fathers and Children (ch. 10, ch. 25); Shakespeare in Notes from Underground and Poor Folk; Voltaire in Demons and The Idiot; Plato and Aristotle in The Kingdom of God; Fichte and Aristotle in Feuerbach; Bacon and Horace in Stirner; Socrates and Heraclitus in the Untimely Meditations; Epicurus, Socrates and Shakespeare in the Genealogy. With this ring the registered texts have no checkable candidates left."
+    },
+    {
+      "label": "New public-domain texts for works the catalog already holds",
       "state": "next",
       "thinkers": [],
-      "note": "Queued: names the novels and What Is Art? discuss and do not yet link. What Is Art?: Schopenhauer, Goethe, Pushkin and Raphael where Tolstoy argues with them, and Milton, Musset, Chopin and Bach. Fathers and Children: Pushkin and Büchner’s Stoff und Kraft, which Arkady gives his father in place of Pushkin. War and Peace: Chateaubriand and Metternich. Dostoevsky: Pushkin in The Brothers Karamazov, Schiller in Crime and Punishment, Shakespeare in Demons. Only where the text discusses them, not where it lists them."
+      "note": "Every registered text has been read for the names it discusses, so the next ring needs new texts. Candidates, each a work already in the catalog whose own references could then be checked: Gogol’s Dead Souls, Lermontov’s A Hero of Our Time, Dostoevsky’s The House of the Dead, Schopenhauer’s The World as Will and Idea (Haldane and Kemp), Rousseau’s The Social Contract, Machiavelli’s The Prince, Cervantes’s Don Quixote and Nietzsche’s The Joyful Wisdom (The Gay Science). After those, books not yet in the catalog, such as Nietzsche’s Thus Spoke Zarathustra and Ecce Homo. Register each in data/texts.json with its heading structure before adding links from it."
     }
   ]
 }
