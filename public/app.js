@@ -97,9 +97,9 @@ function trail(l) {
 const tipEl = Object.assign(document.createElement('div'), { className: 'tip', id: 'tip' });
 tipEl.setAttribute('role', 'tooltip');
 document.body.append(tipEl);
-let tipFor = null, tipTimer = 0;
+let tipFor = null, tipTimer = 0, tipShownAt = 0;
 function showTip(el) {
-  tipFor = el; tipEl.textContent = el.dataset.tip; tipEl.classList.add('on');
+  tipFor = el; tipEl.textContent = el.dataset.tip; tipEl.classList.add('on'); tipShownAt = performance.now();
   const r = el.getBoundingClientRect(), t = tipEl.getBoundingClientRect();
   let top = r.top - t.height - 8; if (top < 8) top = r.bottom + 8;
   const left = Math.min(Math.max(8, r.left + r.width / 2 - t.width / 2), innerWidth - t.width - 8);
@@ -110,7 +110,12 @@ document.addEventListener('pointerover', (e) => {
   if (e.pointerType === 'touch') return;
   const el = e.target.closest?.('[data-tip]');
   if (el === tipFor) return;
-  hideTip(); if (el?.dataset.tip) tipTimer = setTimeout(() => showTip(el), 350);
+  hideTip();
+  if (el?.dataset.tip) {
+    // Once one tooltip has shown, adjacent tooltips open instantly.
+    const delay = performance.now() - tipShownAt < 500 ? 0 : 300;
+    tipTimer = setTimeout(() => showTip(el), delay);
+  }
 });
 document.addEventListener('pointerout', (e) => { if (tipFor && !tipFor.contains(e.relatedTarget)) hideTip(); else if (!tipFor) clearTimeout(tipTimer); });
 document.addEventListener('focusin', (e) => { const el = e.target.closest?.('[data-tip]'); hideTip(); if (el?.dataset.tip && el.matches(':focus-visible')) showTip(el); });
@@ -877,6 +882,13 @@ palIn.addEventListener('keydown', (e) => {
   }
   if (e.key === 'Enter' && palItems[palSel]) { location.hash = palItems[palSel].href; pal.close(); }
 });
+palRes.addEventListener('pointermove', (e) => {
+  const li = e.target.closest('[data-i]'); if (!li) return;
+  const i = Number(li.dataset.i); if (i === palSel) return;
+  palSel = i;
+  palRes.querySelectorAll('li').forEach((el, k) => el.setAttribute('aria-selected', String(k === palSel)));
+  palIn.setAttribute('aria-activedescendant', `po-${palSel}`);
+});
 palRes.addEventListener('click', (e) => { const li = e.target.closest('[data-i]'); if (li) { location.hash = palItems[li.dataset.i].href; pal.close(); } });
 pal.addEventListener('click', (e) => { if (e.target === pal) pal.close(); });
 
@@ -888,10 +900,20 @@ document.addEventListener('click', (e) => { if (e.target.closest('[data-action="
 // Mobile navigation sheet (Kumo renders the sidebar as a modal sheet below 768px).
 const side = $('.side'), menuBtn = $('#menu-btn');
 $('#tabs').addEventListener('click', (e) => { const b = e.target.closest('[data-theme-set]'); if (b) setTheme(b.dataset.themeSet); });
-const setMenu = (open) => { side.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', open); menuBtn.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation'); if (open) $('#tabs a[aria-current]')?.focus(); };
+const mobileNav = matchMedia('(max-width: 767px)');
+const setMenu = (open) => {
+  if (open && !mobileNav.matches) return;
+  side.classList.toggle('open', open);
+  document.body.classList.toggle('nav-open', open);
+  main.inert = open;
+  menuBtn.setAttribute('aria-expanded', open);
+  menuBtn.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+  if (open) $('#tabs a[aria-current]')?.focus();
+};
 menuBtn.addEventListener('click', () => setMenu(!side.classList.contains('open')));
 $('#side-backdrop').addEventListener('click', () => setMenu(false));
 $('#tabs').addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+mobileNav.addEventListener('change', (e) => { if (!e.matches) setMenu(false); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && side.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
 
 load();
