@@ -28,6 +28,32 @@
     ]
   },
   {
+    "id": "beethoven-kreutzer-sonata",
+    "title": "Kreutzer Sonata",
+    "original_title": "Violinsonate Nr. 9 A-Dur, op. 47",
+    "author": "beethoven",
+    "year": 1803,
+    "form": "music",
+    "overview": "A sonata for violin and piano in three movements, first played in Vienna in 1803 by Beethoven and the violinist George Bridgetower. On publication in 1805 Beethoven dedicated it to the French violinist Rodolphe Kreutzer, who is said never to have played it.",
+    "key_points": [
+      "A slow introduction gives way to a stormy, fast first movement.",
+      "Tolstoy took the title of his 1889 novella from it."
+    ]
+  },
+  {
+    "id": "beethoven-ninth-symphony",
+    "title": "Symphony No. 9",
+    "original_title": "Sinfonie Nr. 9 d-Moll, op. 125",
+    "author": "beethoven",
+    "year": 1824,
+    "form": "music",
+    "overview": "Beethoven's last symphony, first performed in Vienna in 1824, when he was almost completely deaf. In the finale, voices sing Schiller's Ode to Joy and its call for all people to become brothers.",
+    "key_points": [
+      "Voices enter only in the last movement.",
+      "The finale sets lines from Schiller's Ode to Joy (1785)."
+    ]
+  },
+  {
     "id": "belinsky-letter-to-gogol",
     "title": "Letter to Gogol",
     "author": "belinsky",
@@ -810,6 +836,20 @@
       "The author refuses to moralize."
     ],
     "original_title": "Герой нашего времени"
+  },
+  {
+    "id": "machiavelli-prince",
+    "title": "The Prince",
+    "original_title": "Il Principe",
+    "author": "machiavelli",
+    "year": 1532,
+    "form": "treatise",
+    "overview": "A short handbook for a new ruler on how to win and hold a state, by force and cunning where needed, since a prince who always acts virtuously will come to ruin among so many who are not.",
+    "key_points": [
+      "Written in 1513, after Machiavelli lost his post in Florence; printed in 1532, five years after his death.",
+      "It is safer to be feared than loved, if one cannot be both.",
+      "A prince must know how to be both the fox and the lion."
+    ]
   },
   {
     "id": "malthus-essay-population",

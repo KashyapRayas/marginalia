@@ -241,9 +241,25 @@
     },
     {
       "label": "Composers, and Nietzsche’s remaining moderns",
+      "state": "done",
+      "thinkers": [
+        "machiavelli",
+        "bacon",
+        "hobbes",
+        "lessing",
+        "mozart",
+        "beethoven",
+        "holderlin",
+        "mendelssohn",
+        "schumann"
+      ],
+      "note": "Added Machiavelli, Bacon, Hobbes, Lessing, Mozart, Beethoven, Hölderlin, Mendelssohn and Schumann, and three works: The Prince, Beethoven’s Kreutzer Sonata and his Ninth Symphony (a new “music” form). They come from The Kreutzer Sonata (the performance in ch. 23), What Is Art? (the Ninth as Tolstoy’s test case for bad art; Schiller’s poem in its finale; Beethoven’s late works and the Sonata Op. 101), The Birth of Tragedy (Beethoven’s “jubilee-song”), Beyond Good and Evil (Mozart, Beethoven, Mendelssohn and Schumann in §245; the tempo of Machiavelli’s Principe; Bacon and Hobbes in §252; Hobbes on laughter; Lessing), Twilight of the Idols (Machiavelli’s principe) and the Untimely Meditations (Strauss’s Lessing and “sweetmeat” Beethoven; Hölderlin). Every link is confirmed in a public-domain translation at the place it cites. Not added: Haydn, who appears only in Strauss’s comparison of Haydn to soup, which Nietzsche quotes to mock Strauss; the art canon lists in What Is Art? (ch. 4, ch. 10)."
+    },
+    {
+      "label": "Tolstoy’s and Chekhov’s remaining references",
       "state": "next",
       "thinkers": [],
-      "note": "Queued: Beethoven (The Kreutzer Sonata; What Is Art?; The Birth of Tragedy), Mozart, Haydn, Schumann and Mendelssohn (Beyond Good and Evil §245 and the Untimely Meditations), and the moderns Nietzsche names that the catalog lacks: Machiavelli (Twilight, “What I Owe to the Ancients” §2), Bacon and Hobbes (Beyond Good and Evil §252, now readable since heading-line text is kept), Lessing and Hölderlin (the Untimely Meditations)."
+      "note": "Queued: names in the registered Tolstoy and Chekhov texts not yet in the catalog, starting with The Kingdom of God Is Within You, What Is Art?, War and Peace, Anna Karenina, The Seagull, Ward No. 6 and The Duel."
     }
   ]
 }

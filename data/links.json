@@ -324,6 +324,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--bacon--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "bacon",
+    "type": "references",
+    "locator": "Ch. VIII, §252",
+    "claim": "The English are \"not a philosophical race\", Nietzsche says: Bacon stands for an attack on the philosophical spirit itself.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §252"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--balzac--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "balzac",
@@ -334,6 +350,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. VI, §204; Ch. VIII, §256"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--beethoven--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "beethoven",
+    "type": "references",
+    "locator": "Ch. VIII, §245",
+    "claim": "Beethoven, for Nietzsche, is the event between an old soul breaking down and a future one always coming: the music in which the Europe of Rousseau and Napoleon learned to sing.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §245"
       }
     ],
     "added_by": "claude",
@@ -420,6 +452,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--hobbes--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "hobbes",
+    "type": "references",
+    "locator": "Ch. VIII, §252; Ch. IX, §294",
+    "claim": "Nietzsche names Hobbes with Hume and Locke among those who lowered the idea of a philosopher, and later quotes his remark that laughing is an infirmity of human nature, before ranking philosophers by their laughter.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §252; Ch. IX, §294"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--homer--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "homer",
@@ -484,6 +532,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--lessing--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "lessing",
+    "type": "references",
+    "locator": "Ch. II, §28",
+    "claim": "Lessing is the exception to German heaviness, Nietzsche says, owing to his histrionic nature: the translator of Bayle who took refuge with Diderot and Voltaire.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. II, §28"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--locke--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "locke",
@@ -494,6 +558,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. I, §20; Ch. VIII, §252"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--mendelssohn--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "mendelssohn",
+    "type": "references",
+    "locator": "Ch. VIII, §245",
+    "claim": "Nietzsche calls Mendelssohn \"that halcyon master\", quickly admired and as quickly forgotten: \"the beautiful episode of German music\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §245"
       }
     ],
     "added_by": "claude",
@@ -548,6 +628,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--mozart--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "mozart",
+    "type": "references",
+    "locator": "Ch. VIII, §245",
+    "claim": "Nietzsche says the \"good old\" time sang itself out in Mozart, whose rococo can still speak to something left in us.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §245"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--pascal--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "pascal",
@@ -580,6 +676,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--prince--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "machiavelli-prince",
+    "type": "references",
+    "locator": "Ch. II, §28",
+    "claim": "German prose, Nietzsche says, even Lessing's, cannot imitate the tempo of Machiavelli, who in his Principe sets out long, dangerous thoughts at a gallop.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. II, §28"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--schelling--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "schelling",
@@ -590,6 +702,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. I, §11"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--schumann--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "schumann",
+    "type": "references",
+    "locator": "Ch. VIII, §245",
+    "claim": "Nietzsche calls it a relief that Schumann's Romanticism has been surmounted, finds his taste a petty one, and calls his Manfred music \"a mistake and a misunderstanding\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §245"
       }
     ],
     "added_by": "claude",
@@ -702,6 +830,22 @@
       {
         "source": "text-nietzsche-birth-tragedy",
         "locator": "§5; §12"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--beethoven--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "beethoven",
+    "type": "references",
+    "locator": "§1",
+    "claim": "To approach the Dionysian, Nietzsche asks the reader to turn Beethoven's \"jubilee-song\" into a painting.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§1"
       }
     ],
     "added_by": "claude",
@@ -2483,6 +2627,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "kreutzer--kreutzer-sonata--references",
+    "from": "tolstoy-kreutzer-sonata",
+    "to": "beethoven-kreutzer-sonata",
+    "type": "references",
+    "locator": "ch. 23",
+    "claim": "Pozdnyshev's wife and the violinist play Beethoven's Kreutzer Sonata. He says its first presto carries him into the composer's state of soul, and that such music stirs up an excitement it never brings to a conclusion.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kreutzer-sonata",
+        "locator": "ch. 23"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "kreutzer-sonata--hartmann--references",
     "from": "tolstoy-kreutzer-sonata",
     "to": "eduard-von-hartmann",
@@ -3611,6 +3771,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "twilight--prince--references",
+    "from": "nietzsche-twilight",
+    "to": "machiavelli-prince",
+    "type": "references",
+    "locator": "\"What I Owe to the Ancients\", §2",
+    "claim": "Thucydides, \"and perhaps Machiavelli's principe\", are the nearest to Nietzsche in their resolve not to deceive themselves.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"What I Owe to the Ancients\", §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--sallust--references",
     "from": "nietzsche-twilight",
     "to": "sallust",
@@ -3659,6 +3835,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "untimely--beethoven--references",
+    "from": "nietzsche-untimely",
+    "to": "beethoven",
+    "type": "references",
+    "locator": "\"David Strauss, the Confessor and the Writer\", §5; \"Schopenhauer as Educator\", §3",
+    "claim": "Nietzsche ridicules Strauss for likening Beethoven to \"sweetmeats\", and counts Beethoven among the iron natures that could hold out against German culture.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"David Strauss, the Confessor and the Writer\", §5; \"Schopenhauer as Educator\", §3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "untimely--darwin--references",
     "from": "nietzsche-untimely",
     "to": "darwin",
@@ -3691,6 +3883,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "untimely--holderlin--references",
+    "from": "nietzsche-untimely",
+    "to": "holderlin",
+    "type": "references",
+    "locator": "\"David Strauss, the Confessor and the Writer\", §2; \"Schopenhauer as Educator\", §3",
+    "claim": "Nietzsche recalls Philistines feasting in memory of Hölderlin, an anti-Philistine \"wrecked by Philistinism\", and says Germany's Hölderlins were undone by its culture.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"David Strauss, the Confessor and the Writer\", §2; \"Schopenhauer as Educator\", §3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "untimely--hume--references",
     "from": "nietzsche-untimely",
     "to": "hume",
@@ -3701,6 +3909,22 @@
       {
         "source": "text-nietzsche-untimely",
         "locator": "\"On the Use and Abuse of History\", §1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--lessing--references",
+    "from": "nietzsche-untimely",
+    "to": "lessing",
+    "type": "references",
+    "locator": "\"David Strauss, the Confessor and the Writer\", §4; \"Schopenhauer as Educator\", §2",
+    "claim": "Nietzsche mocks Strauss's reverence for Lessing in the first meditation, and in the third calls Lessing \"the most tempting of all models for prose style\", whose manner Schopenhauer avoided.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"David Strauss, the Confessor and the Writer\", §4; \"Schopenhauer as Educator\", §2"
       }
     ],
     "added_by": "claude",
@@ -3886,6 +4110,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--beethoven--references",
+    "from": "tolstoy-what-is-art",
+    "to": "beethoven",
+    "type": "references",
+    "locator": "ch. 12; ch. 14",
+    "claim": "Tolstoy blames criticism for praising the works Beethoven wrote after he went deaf, which he calls unfinished and unintelligible, and tells of hearing the late Sonata Op. 101 as an example of such music.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 12; ch. 14"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--descent-of-man--references",
     "from": "tolstoy-what-is-art",
     "to": "darwin-descent-of-man",
@@ -4040,6 +4280,38 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 10; ch. 17"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--ninth-symphony--references",
+    "from": "tolstoy-what-is-art",
+    "to": "beethoven-ninth-symphony",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy's test case for bad art: the Ninth Symphony neither transmits the highest religious feeling nor unites ordinary people in one feeling, so he ranks it as bad art.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--ode-to-joy--references",
+    "from": "tolstoy-what-is-art",
+    "to": "schiller-ode-to-joy",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy notes that the Ninth Symphony ends with Schiller's poem on feeling that unites people, but says the music does not accord with it: it unites only a few.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
       }
     ],
     "added_by": "claude",

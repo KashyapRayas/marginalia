@@ -54,6 +54,15 @@
     "wikidata": "Q8018"
   },
   {
+    "id": "bacon",
+    "name": "Francis Bacon",
+    "born": 1561,
+    "died": 1626,
+    "origin": "England",
+    "summary": "English statesman and philosopher who called for a new, experimental method in natural science, set out in his Novum Organum (1620).",
+    "wikidata": "Q37388"
+  },
+  {
     "id": "bakhtin",
     "name": "Mikhail Bakhtin",
     "born": 1895,
@@ -97,6 +106,15 @@
     "origin": "Prussia",
     "summary": "German philosopher of the Leibniz–Wolff school who coined \"aesthetics\" for the science of sensuous knowledge, with beauty as its object.",
     "wikidata": "Q76517"
+  },
+  {
+    "id": "beethoven",
+    "name": "Ludwig van Beethoven",
+    "born": 1770,
+    "died": 1827,
+    "origin": "Bonn",
+    "summary": "German composer whose symphonies, piano sonatas and string quartets carry music from Classicism into Romanticism. He wrote his last works after he had gone deaf.",
+    "wikidata": "Q255"
   },
   {
     "id": "belinsky",
@@ -534,6 +552,24 @@
     "wikidata": "Q201221"
   },
   {
+    "id": "hobbes",
+    "name": "Thomas Hobbes",
+    "born": 1588,
+    "died": 1679,
+    "origin": "England",
+    "summary": "English philosopher. His Leviathan (1651) argues that people give up their natural liberty to an absolute sovereign to escape a war of all against all.",
+    "wikidata": "Q37621"
+  },
+  {
+    "id": "holderlin",
+    "name": "Friedrich Hölderlin",
+    "born": 1770,
+    "died": 1843,
+    "origin": "Württemberg",
+    "summary": "German poet of hymns and odes to the gods of Greece, and of the novel Hyperion. He spent the last thirty-six years of his life mentally ill, in a tower room in Tübingen.",
+    "wikidata": "Q75889"
+  },
+  {
     "id": "homer",
     "name": "Homer",
     "born": -850,
@@ -696,6 +732,15 @@
     "wikidata": "Q209004"
   },
   {
+    "id": "lessing",
+    "name": "Gotthold Ephraim Lessing",
+    "born": 1729,
+    "died": 1781,
+    "origin": "Saxony",
+    "summary": "German dramatist and critic of the Enlightenment, author of Nathan the Wise and Laocoön, and a model of clear German prose.",
+    "wikidata": "Q34628"
+  },
+  {
     "id": "littre",
     "name": "Émile Littré",
     "born": 1801,
@@ -730,6 +775,15 @@
     "origin": "Saxony",
     "summary": "German monk whose Ninety-five Theses (1517) began the Protestant Reformation, and who translated the Bible into German. Legend has him throw his inkstand at the devil.",
     "wikidata": "Q9554"
+  },
+  {
+    "id": "machiavelli",
+    "name": "Niccolò Machiavelli",
+    "born": 1469,
+    "died": 1527,
+    "origin": "Florence",
+    "summary": "Florentine diplomat and political writer. The Prince advises a ruler on winning and keeping power without the moral pieties of earlier advice books.",
+    "wikidata": "Q1399"
   },
   {
     "id": "malthus",
@@ -774,6 +828,15 @@
     "wikidata": "Q9327"
   },
   {
+    "id": "mendelssohn",
+    "name": "Felix Mendelssohn",
+    "born": 1809,
+    "died": 1847,
+    "origin": "Hamburg",
+    "summary": "German composer, pianist and conductor of the early Romantic period, whose 1829 Berlin performance of Bach's St Matthew Passion began the Bach revival.",
+    "wikidata": "Q46096"
+  },
+  {
     "id": "moleschott",
     "name": "Jacob Moleschott",
     "born": 1822,
@@ -799,6 +862,15 @@
     "origin": "France",
     "summary": "French writer who invented the essay as a form. His Essais test every question against his own experience, under the motto \"Que sais-je?\" (\"What do I know?\").",
     "wikidata": "Q41568"
+  },
+  {
+    "id": "mozart",
+    "name": "Wolfgang Amadeus Mozart",
+    "born": 1756,
+    "died": 1791,
+    "origin": "Salzburg",
+    "summary": "Austrian composer of operas (The Marriage of Figaro, Don Giovanni, The Magic Flute), symphonies and concertos, and for later ages the model of Classical grace.",
+    "wikidata": "Q254"
   },
   {
     "id": "napoleon",
@@ -1106,6 +1178,15 @@
     "origin": "Germany",
     "summary": "Pessimist who saw the world as blind striving Will. Shaped Nietzsche, Tolstoy and much of late-19th-century literature.",
     "wikidata": "Q38193"
+  },
+  {
+    "id": "schumann",
+    "name": "Robert Schumann",
+    "born": 1810,
+    "died": 1856,
+    "origin": "Saxony",
+    "summary": "German Romantic composer and music critic, known for his piano cycles and songs. He wrote incidental music for Byron's Manfred.",
+    "wikidata": "Q7351"
   },
   {
     "id": "shakespeare",

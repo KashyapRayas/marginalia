@@ -8098,5 +8098,613 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 307,
+    "link": "kreutzer--kreutzer-sonata--references",
+    "kind": "text",
+    "patterns": [
+      "They played Beethoven.s .Kreutzer Sonata",
+      "presto"
+    ],
+    "expected": "ch. 23",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg689",
+    "source_url": "https://www.gutenberg.org/ebooks/689",
+    "edition": "The Kreutzer Sonata (in The Kreutzer Sonata and Other Stories), tr. Benjamin R. Tucker (Project Gutenberg #689)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 23",
+        "excerpt": "… their seats. They said a few words to each other, and the music began.  They played Beethoven’s ‘Kreutzer Sonata.’ Do you know the first _presto?_ Do you know it? Ah!” . . .",
+        "where": {
+          "chapter": 23
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 308,
+    "link": "kreutzer--kreutzer-sonata--references",
+    "kind": "text",
+    "patterns": [
+      "provokes an excitement which it does not bring to a conclusion"
+    ],
+    "expected": "ch. 23",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg689",
+    "source_url": "https://www.gutenberg.org/ebooks/689",
+    "edition": "The Kreutzer Sonata (in The Kreutzer Sonata and Other Stories), tr. Benjamin R. Tucker (Project Gutenberg #689)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 23",
+        "excerpt": "… had a meaning, but to me none, none whatever. And that is why music  provokes an excitement which it does not bring to a conclusion. For instance, a military march is played; the soldier passes to the sound of …",
+        "where": {
+          "chapter": 23
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 309,
+    "link": "what-is-art--ninth-symphony--references",
+    "kind": "text",
+    "patterns": [
+      "Ninth Symphony_ is considered a great work",
+      "bad art"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "Beethoven’s _ Ninth Symphony_ is considered a great work of art. To verify its claim to be such, I must first ask myself whether this work transmits the highest religious feeling? I reply in the negative, for music in itself …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 310,
+    "link": "what-is-art--ode-to-joy--references",
+    "kind": "text",
+    "patterns": [
+      "poem of Schiller",
+      "does not unite all men"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… in this connection, that attached to the end of this very symphony is a  poem of Schiller’s which (though somewhat obscurely) expresses this very thought, namely, that feeling (Schiller speaks only of the feeling of gladness) unites people and …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 311,
+    "link": "what-is-art--beethoven--references",
+    "kind": "text",
+    "patterns": [
+      "harmful influence of criticism",
+      "grows deaf"
+    ],
+    "expected": "ch. 12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 12",
+        "excerpt": "As a good illustration of the  harmful influence of criticism, take its relation to Beethoven. Among his innumerable hasty productions written to order, there are, notwithstanding their artificiality of form, works of true art. But he grows deaf, cannot …",
+        "where": {
+          "chapter": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 312,
+    "link": "what-is-art--beethoven--references",
+    "kind": "text",
+    "patterns": [
+      "sonata, Opus 101"
+    ],
+    "expected": "ch. 14",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 14",
+        "excerpt": "… famed for his execution of classical music, and particularly of Beethoven, played us Beethoven’s  sonata, Opus 101. For the benefit of those who might otherwise attribute my judgment of that sonata of Beethoven to non-comprehension of it, I should …",
+        "where": {
+          "chapter": 14
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 313,
+    "link": "birth-tragedy--beethoven--references",
+    "kind": "text",
+    "patterns": [
+      "Beethoven.s .jubilee-song",
+      "Dionysian"
+    ],
+    "expected": "§1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§1",
+        "excerpt": "… is bedecked with flowers and garlands: panthers and tigers pass beneath his yoke. Change  Beethoven's \"jubilee-song\" into a painting, and, if your imagination be equal to the occasion when the awestruck millions sink into the dust, you will then …",
+        "where": {
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 314,
+    "link": "bge--mozart--references",
+    "kind": "text",
+    "patterns": [
+      "sang itself out in Mozart",
+      "ROCOCO"
+    ],
+    "expected": "Ch. VIII, §245",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §245",
+        "excerpt": "The \"good old\" time is past, it  sang itself out in Mozart--how happy are WE that his ROCOCO still speaks to us, that his \"good company,\" his tender enthusiasm, his childish delight in the Chinese and its flourishes, his …",
+        "where": {
+          "chapter": 8,
+          "section": 245
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 315,
+    "link": "bge--beethoven--references",
+    "kind": "text",
+    "patterns": [
+      "taste for Beethoven",
+      "SING in Beethoven"
+    ],
+    "expected": "Ch. VIII, §245",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §245",
+        "excerpt": "… who can doubt that it will be over still sooner with the intelligence and  taste for Beethoven! For he was only the last echo of a break and transition in style, and NOT, like Mozart, the last echo of …",
+        "where": {
+          "chapter": 8,
+          "section": 245
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 316,
+    "link": "bge--mendelssohn--references",
+    "kind": "text",
+    "patterns": [
+      "Felix Mendelssohn, that halcyon master",
+      "EPISODE of German music"
+    ],
+    "expected": "Ch. VIII, §245",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §245",
+        "excerpt": "… second-rate music, which was little thought of by genuine musicians. It was different with  Felix Mendelssohn, that halcyon master, who, on account of his lighter, purer, happier soul, quickly acquired admiration, and was equally quickly forgotten: as the beautiful …",
+        "where": {
+          "chapter": 8,
+          "section": 245
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 317,
+    "link": "bge--schumann--references",
+    "kind": "text",
+    "patterns": [
+      "Romanticism of Schumann.s has been surmounted",
+      "MANFRED"
+    ],
+    "expected": "Ch. VIII, §245",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §245",
+        "excerpt": "… not now regard it as a satisfaction, a relief, a deliverance, that this very  Romanticism of Schumann's has been surmounted? Schumann, fleeing into the \"Saxon Switzerland\" of his soul, with a half Werther-like, half Jean-Paul-like nature (assuredly not like …",
+        "where": {
+          "chapter": 8,
+          "section": 245
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 318,
+    "link": "bge--prince--references",
+    "kind": "text",
+    "patterns": [
+      "TEMPO of Machiavelli",
+      "Principe"
+    ],
+    "expected": "Ch. II, §28",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2, §28",
+        "excerpt": "… But how could the German language, even in the prose of Lessing, imitate the  TEMPO of Machiavelli, who in his \"Principe\" makes us breathe the dry, fine air of Florence, and cannot help presenting the most serious events in …",
+        "where": {
+          "chapter": 2,
+          "section": 28
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 319,
+    "link": "twilight--prince--references",
+    "kind": "text",
+    "patterns": [
+      "Machiavelli.s _?principe",
+      "deceive themselves"
+    ],
+    "expected": "\"What I Owe to the Ancients\", §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Things I Owe to the Ancients\", §2",
+        "excerpt": "… my predilection, my cure, after all Platonism, has always been Thucydides. Thucydides and perhaps  Machiavelli’s _principe_ are most closely related to me owing to the absolute determination which they show of refusing to deceive themselves and of seeing reason …",
+        "where": {
+          "chapter": "THINGS I OWE TO THE ANCIENTS",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 320,
+    "link": "bge--bacon--references",
+    "kind": "text",
+    "patterns": [
+      "Bacon represents an ATTACK on the philosophical spirit"
+    ],
+    "expected": "Ch. VIII, §252",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §252",
+        "excerpt": "They are not a philosophical race--the English:  Bacon represents an ATTACK on the philosophical spirit generally, Hobbes, Hume, and Locke, an abasement, and a depreciation of the idea of a \"philosopher\" for more than a century. It was AGAINST …",
+        "where": {
+          "chapter": 8,
+          "section": 252
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 321,
+    "link": "bge--hobbes--references",
+    "kind": "text",
+    "patterns": [
+      "Hobbes, Hume, and Locke",
+      "abasement"
+    ],
+    "expected": "Ch. VIII, §252",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §252",
+        "excerpt": "… not a philosophical race--the English: Bacon represents an ATTACK on the philosophical spirit generally,  Hobbes, Hume, and Locke, an abasement, and a depreciation of the idea of a \"philosopher\" for more than a century. It was AGAINST Hume that …",
+        "where": {
+          "chapter": 8,
+          "section": 252
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 322,
+    "link": "bge--hobbes--references",
+    "kind": "text",
+    "patterns": [
+      "Laughing is a bad infirmity",
+      "Hobbes"
+    ],
+    "expected": "Ch. IX, §294",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 9, §294",
+        "excerpt": "… as a genuine Englishman, tried to bring laughter into bad repute in all thinking minds--\" Laughing is a bad infirmity of human nature, which every thinking mind will strive to overcome\" (Hobbes),--I would even allow myself to rank philosophers according …",
+        "where": {
+          "chapter": 9,
+          "section": 294
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 323,
+    "link": "bge--lessing--references",
+    "kind": "text",
+    "patterns": [
+      "Lessing is an exception",
+      "histrionic",
+      "Bayle"
+    ],
+    "expected": "Ch. II, §28",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2, §28",
+        "excerpt": "… there was still a \"German taste,\" which was a rococo-taste in moribus et artibus.  Lessing is an exception, owing to his histrionic nature, which understood much, and was versed in many things; he who was not the translator of …",
+        "where": {
+          "chapter": 2,
+          "section": 28
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 324,
+    "link": "untimely--lessing--references",
+    "kind": "text",
+    "patterns": [
+      "reverence for Lessing",
+      "Strauss"
+    ],
+    "expected": "\"David Strauss, the Confessor and the Writer\", §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg5652",
+    "source_url": "https://www.gutenberg.org/ebooks/5652",
+    "edition": "Thoughts out of Season, Part I, tr. Anthony M. Ludovici (Project Gutenberg #5652)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"David Strauss\", §4",
+        "excerpt": "… resented the action of one of his opponents who happened to refer to his  reverence for Lessing. The unfortunate man had misunderstood;--true, Strauss did declare that one must be of a very obtuse mind not to recognise that the …",
+        "where": {
+          "chapter": "DAVID STRAUSS",
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 325,
+    "link": "untimely--lessing--references",
+    "kind": "text",
+    "patterns": [
+      "Lessing is the most tempting of all models for prose style"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §2",
+        "excerpt": "… (with all respect) rather un-German manner of Lessing: no small merit in him, for  Lessing is the most tempting of all models for prose style. The highest praise I can give his manner of presentation is to apply his …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 326,
+    "link": "untimely--holderlin--references",
+    "kind": "text",
+    "patterns": [
+      "This man was Holderlin",
+      "wrecked by Philistinism"
+    ],
+    "expected": "\"David Strauss, the Confessor and the Writer\", §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg5652",
+    "source_url": "https://www.gutenberg.org/ebooks/5652",
+    "edition": "Thoughts out of Season, Part I, tr. Anthony M. Ludovici (Project Gutenberg #5652)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"David Strauss\", §2",
+        "excerpt": "… who, moreover, had been, in the strictest sense of the words, wrecked by Philistinism.  This man was Holderlin, and the afore-mentioned aesthete was therefore justified, under the circumstances, in speaking of the tragic souls who had foundered on \"reality\"--reality …",
+        "where": {
+          "chapter": "DAVID STRAUSS",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 327,
+    "link": "untimely--holderlin--references",
+    "kind": "text",
+    "patterns": [
+      "Our Hölderlins and Kleists were undone"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §3",
+        "excerpt": "… could never have lived in England: a race of Shelleys would have been impossible.\"  Our Hölderlins and Kleists were undone by their unconventionality, and were not strong enough for the climate of the so-called German culture; and only iron …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 328,
+    "link": "untimely--beethoven--references",
+    "kind": "text",
+    "patterns": [
+      "Beethoven to .sweetmeats"
+    ],
+    "expected": "\"David Strauss, the Confessor and the Writer\", §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg5652",
+    "source_url": "https://www.gutenberg.org/ebooks/5652",
+    "edition": "Thoughts out of Season, Part I, tr. Anthony M. Ludovici (Project Gutenberg #5652)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"David Strauss\", §5",
+        "excerpt": "… quartette-music, if you please, he even likened Haydn to a \"good unpretending soup\" and  Beethoven to \"sweetmeats\" (p. 432); then, to our minds, one thing, and one thing alone, became certain--namely, that his Sweetmeat-Beethoven is not our Beethoven, and …",
+        "where": {
+          "chapter": "DAVID STRAUSS",
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 329,
+    "link": "untimely--beethoven--references",
+    "kind": "text",
+    "patterns": [
+      "iron natures like Beethoven"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §3",
+        "excerpt": "… were not strong enough for the climate of the so-called German culture; and only  iron natures like Beethoven, Goethe, Schopenhauer and Wagner could hold out against it. Even in them the effect of this weary toiling and moiling is …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

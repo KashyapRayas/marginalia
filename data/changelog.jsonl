@@ -567,3 +567,41 @@
 {"at":"2026-12-14T13:50:28.694Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"theognis"}
 {"at":"2026-12-14T13:51:02.532Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"thucydides"}
 {"at":"2026-12-14T13:51:35.249Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"horace"}
+{"at":"2026-12-14T13:56:38.631Z","by":"claude","action":"create","collection":"thinkers","id":"machiavelli","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.642Z","by":"claude","action":"create","collection":"thinkers","id":"bacon","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.651Z","by":"claude","action":"create","collection":"thinkers","id":"hobbes","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.662Z","by":"claude","action":"create","collection":"thinkers","id":"lessing","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.670Z","by":"claude","action":"create","collection":"thinkers","id":"mozart","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.678Z","by":"claude","action":"create","collection":"thinkers","id":"beethoven","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.686Z","by":"claude","action":"create","collection":"thinkers","id":"holderlin","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.693Z","by":"claude","action":"create","collection":"thinkers","id":"mendelssohn","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.700Z","by":"claude","action":"create","collection":"thinkers","id":"schumann","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.709Z","by":"claude","action":"create","collection":"works","id":"machiavelli-prince","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.717Z","by":"claude","action":"create","collection":"works","id":"beethoven-kreutzer-sonata","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.728Z","by":"claude","action":"create","collection":"works","id":"beethoven-ninth-symphony","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.735Z","by":"claude","action":"create","collection":"links","id":"kreutzer--kreutzer-sonata--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.743Z","by":"claude","action":"create","collection":"links","id":"what-is-art--ninth-symphony--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.751Z","by":"claude","action":"create","collection":"links","id":"what-is-art--ode-to-joy--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.759Z","by":"claude","action":"create","collection":"links","id":"what-is-art--beethoven--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.766Z","by":"claude","action":"create","collection":"links","id":"birth-tragedy--beethoven--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.773Z","by":"claude","action":"create","collection":"links","id":"bge--mozart--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.780Z","by":"claude","action":"create","collection":"links","id":"bge--beethoven--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.789Z","by":"claude","action":"create","collection":"links","id":"bge--mendelssohn--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.796Z","by":"claude","action":"create","collection":"links","id":"bge--schumann--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.804Z","by":"claude","action":"create","collection":"links","id":"bge--prince--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.811Z","by":"claude","action":"create","collection":"links","id":"twilight--prince--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.820Z","by":"claude","action":"create","collection":"links","id":"bge--bacon--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.833Z","by":"claude","action":"create","collection":"links","id":"bge--hobbes--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.840Z","by":"claude","action":"create","collection":"links","id":"bge--lessing--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.847Z","by":"claude","action":"create","collection":"links","id":"untimely--lessing--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.855Z","by":"claude","action":"create","collection":"links","id":"untimely--holderlin--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:38.866Z","by":"claude","action":"create","collection":"links","id":"untimely--beethoven--references","note":"Ring 16 (composers, and Nietzsche's remaining moderns)"}
+{"at":"2026-12-14T13:56:47.390Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"bacon"}
+{"at":"2026-12-14T13:56:49.055Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"beethoven"}
+{"at":"2026-12-14T13:56:50.727Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"hobbes"}
+{"at":"2026-12-14T13:56:53.902Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"holderlin"}
+{"at":"2026-12-14T13:56:55.656Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"lessing"}
+{"at":"2026-12-14T13:56:57.405Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"machiavelli"}
+{"at":"2026-12-14T13:56:59.084Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"mendelssohn"}
+{"at":"2026-12-14T13:57:00.780Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"mozart"}
+{"at":"2026-12-14T13:57:02.471Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"schumann"}

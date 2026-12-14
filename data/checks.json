@@ -3938,5 +3938,314 @@
    "section": 6
   },
   "expect_label": "\"On the Use and Abuse of History\", §6"
+ },
+ {
+  "link": "kreutzer--kreutzer-sonata--references",
+  "kind": "text",
+  "text": "pg689",
+  "all": [
+   "They played Beethoven.s .Kreutzer Sonata",
+   "presto"
+  ],
+  "expect": {
+   "chapter": 23
+  },
+  "expect_label": "ch. 23"
+ },
+ {
+  "link": "kreutzer--kreutzer-sonata--references",
+  "kind": "text",
+  "text": "pg689",
+  "all": [
+   "provokes an excitement which it does not bring to a conclusion"
+  ],
+  "expect": {
+   "chapter": 23
+  },
+  "expect_label": "ch. 23"
+ },
+ {
+  "link": "what-is-art--ninth-symphony--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Ninth Symphony_ is considered a great work",
+   "bad art"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--ode-to-joy--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "poem of Schiller",
+   "does not unite all men"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--beethoven--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "harmful influence of criticism",
+   "grows deaf"
+  ],
+  "expect": {
+   "chapter": 12
+  },
+  "expect_label": "ch. 12"
+ },
+ {
+  "link": "what-is-art--beethoven--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "sonata, Opus 101"
+  ],
+  "expect": {
+   "chapter": 14
+  },
+  "expect_label": "ch. 14"
+ },
+ {
+  "link": "birth-tragedy--beethoven--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Beethoven.s .jubilee-song",
+   "Dionysian"
+  ],
+  "expect": {
+   "section": 1
+  },
+  "expect_label": "§1"
+ },
+ {
+  "link": "bge--mozart--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "sang itself out in Mozart",
+   "ROCOCO"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 245
+  },
+  "expect_label": "Ch. VIII, §245"
+ },
+ {
+  "link": "bge--beethoven--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "taste for Beethoven",
+   "SING in Beethoven"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 245
+  },
+  "expect_label": "Ch. VIII, §245"
+ },
+ {
+  "link": "bge--mendelssohn--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Felix Mendelssohn, that halcyon master",
+   "EPISODE of German music"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 245
+  },
+  "expect_label": "Ch. VIII, §245"
+ },
+ {
+  "link": "bge--schumann--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Romanticism of Schumann.s has been surmounted",
+   "MANFRED"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 245
+  },
+  "expect_label": "Ch. VIII, §245"
+ },
+ {
+  "link": "bge--prince--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "TEMPO of Machiavelli",
+   "Principe"
+  ],
+  "expect": {
+   "chapter": 2,
+   "section": 28
+  },
+  "expect_label": "Ch. II, §28"
+ },
+ {
+  "link": "twilight--prince--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Machiavelli.s _?principe",
+   "deceive themselves"
+  ],
+  "expect": {
+   "chapter": "THINGS I OWE TO THE ANCIENTS",
+   "section": 2
+  },
+  "expect_label": "\"What I Owe to the Ancients\", §2"
+ },
+ {
+  "link": "bge--bacon--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Bacon represents an ATTACK on the philosophical spirit"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 252
+  },
+  "expect_label": "Ch. VIII, §252"
+ },
+ {
+  "link": "bge--hobbes--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Hobbes, Hume, and Locke",
+   "abasement"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 252
+  },
+  "expect_label": "Ch. VIII, §252"
+ },
+ {
+  "link": "bge--hobbes--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Laughing is a bad infirmity",
+   "Hobbes"
+  ],
+  "expect": {
+   "chapter": 9,
+   "section": 294
+  },
+  "expect_label": "Ch. IX, §294"
+ },
+ {
+  "link": "bge--lessing--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Lessing is an exception",
+   "histrionic",
+   "Bayle"
+  ],
+  "expect": {
+   "chapter": 2,
+   "section": 28
+  },
+  "expect_label": "Ch. II, §28"
+ },
+ {
+  "link": "untimely--lessing--references",
+  "kind": "text",
+  "text": "pg5652",
+  "all": [
+   "reverence for Lessing",
+   "Strauss"
+  ],
+  "expect": {
+   "chapter": "DAVID STRAUSS",
+   "section": 4
+  },
+  "expect_label": "\"David Strauss, the Confessor and the Writer\", §4"
+ },
+ {
+  "link": "untimely--lessing--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "Lessing is the most tempting of all models for prose style"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 2
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §2"
+ },
+ {
+  "link": "untimely--holderlin--references",
+  "kind": "text",
+  "text": "pg5652",
+  "all": [
+   "This man was Holderlin",
+   "wrecked by Philistinism"
+  ],
+  "expect": {
+   "chapter": "DAVID STRAUSS",
+   "section": 2
+  },
+  "expect_label": "\"David Strauss, the Confessor and the Writer\", §2"
+ },
+ {
+  "link": "untimely--holderlin--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "Our Hölderlins and Kleists were undone"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 3
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §3"
+ },
+ {
+  "link": "untimely--beethoven--references",
+  "kind": "text",
+  "text": "pg5652",
+  "all": [
+   "Beethoven to .sweetmeats"
+  ],
+  "expect": {
+   "chapter": "DAVID STRAUSS",
+   "section": 5
+  },
+  "expect_label": "\"David Strauss, the Confessor and the Writer\", §5"
+ },
+ {
+  "link": "untimely--beethoven--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "iron natures like Beethoven"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 3
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §3"
  }
 ]
