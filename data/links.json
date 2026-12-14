@@ -212,6 +212,22 @@
     ]
   },
   {
+    "id": "bge--carlyle--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "carlyle",
+    "type": "references",
+    "locator": "Ch. VIII, §252",
+    "claim": "Nietzsche calls Carlyle a half-actor and rhetorician who hid under passionate grimaces what England lacked: real power of intellect.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §252"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--kant--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "kant",
@@ -254,6 +270,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. I, §5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--aristotle--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "aristotle",
+    "type": "references",
+    "locator": "§22",
+    "claim": "Nietzsche complains that since Aristotle no account of the tragic effect has started from the hearer's aesthetic response. The usual ones, such as fear and pity forced to a discharge, treat the audience only as moral beings.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§22"
       }
     ],
     "added_by": "claude",
@@ -380,6 +412,38 @@
       {
         "source": "text-tolstoy-confession",
         "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "crime-punishment--darwin--references",
+    "from": "dostoevsky-crime-punishment",
+    "to": "darwin",
+    "type": "references",
+    "locator": "Part V, ch. 1",
+    "claim": "Lebeziatnikov, the novel's earnest progressive, has tried expounding \"the Darwinian theory\" to Luzhin, who has begun to listen sarcastically.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part V, ch. 1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "crime-punishment--fourier--references",
+    "from": "dostoevsky-crime-punishment",
+    "to": "fourier",
+    "type": "references",
+    "locator": "Part V, ch. 1",
+    "claim": "In the same passage Lebeziatnikov has also tried expounding \"the system of Fourier\" to Luzhin.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part V, ch. 1"
       }
     ],
     "added_by": "claude",
@@ -1862,6 +1926,54 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "twilight--aristotle--references",
+    "from": "nietzsche-twilight",
+    "to": "aristotle",
+    "type": "references",
+    "locator": "\"What I Owe to the Ancients\", §5",
+    "claim": "Nietzsche says the tragic feeling has been misunderstood \"not only by Aristotle\" but by the pessimists. Tragedy says yes to life; it is not, as Aristotle had it, a purging of terror and pity.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"What I Owe to the Ancients\", §5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--carlyle--references",
+    "from": "nietzsche-twilight",
+    "to": "carlyle",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §12; §44",
+    "claim": "Nietzsche calls Carlyle's life an \"unconscious and involuntary farce\" of heroic moralising, and later names Carlyle's religious cult of the great man as one way of misunderstanding genius.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §12; §44"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--darwin--references",
+    "from": "nietzsche-twilight",
+    "to": "darwin",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §14",
+    "claim": "In \"Anti-Darwin\" Nietzsche calls the struggle for existence more assumption than fact: life is usually abundance, any struggle is for power, and where it happens the weak prevail because they are many and more cunning.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §14"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--dostoevsky--references",
     "from": "nietzsche-twilight",
     "to": "dostoevsky",
@@ -1957,6 +2069,22 @@
       {
         "source": "text-nietzsche-twilight",
         "locator": "The Problem of Socrates"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--darwin--references",
+    "from": "nietzsche-untimely",
+    "to": "darwin",
+    "type": "references",
+    "locator": "\"David Strauss, the Confessor and the Writer\", §7",
+    "claim": "Nietzsche mocks Strauss for extolling Darwin as one of mankind's greatest benefactors and then building an ethics that ignores Darwin entirely.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"David Strauss, the Confessor and the Writer\", §7"
       }
     ],
     "added_by": "claude",
@@ -2072,6 +2200,54 @@
       },
       {
         "source": "sep-stoicism"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--baumgarten--references",
+    "from": "tolstoy-what-is-art",
+    "to": "baumgarten",
+    "type": "references",
+    "locator": "ch. 2; ch. 3",
+    "claim": "Tolstoy dates aesthetics from Baumgarten, who \"founded\" it in 1750, and opens his survey of theories of beauty with Baumgarten's: truth is the object of logical knowledge, beauty of sensuous knowledge.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 2; ch. 3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--descent-of-man--references",
+    "from": "tolstoy-what-is-art",
+    "to": "darwin-descent-of-man",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "Tolstoy cites the Descent of Man for Darwin's view that the feeling for beauty is natural to animals as well as to man.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--fichte--references",
+    "from": "tolstoy-what-is-art",
+    "to": "fichte",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "Tolstoy summarises Fichte's aesthetics: the world has two sides, the sum of our limits and the sum of our free activity, and beauty is seen from the second.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
       }
     ],
     "added_by": "claude",

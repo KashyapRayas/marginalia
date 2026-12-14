@@ -306,3 +306,25 @@
 {"at":"2026-12-14T12:18:47.455Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"schelling"}
 {"at":"2026-12-14T12:18:49.088Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"spencer"}
 {"at":"2026-12-14T12:19:52.376Z","by":"claude","action":"update","collection":"thinkers","id":"plato","note":"Ring 8: Plato born 428/427 BCE; use 428 so the year sits within a year of Wikidata (429 BCE)"}
+{"at":"2026-12-14T12:43:39.350Z","by":"claude","action":"create","collection":"thinkers","id":"aristotle","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.358Z","by":"claude","action":"create","collection":"thinkers","id":"baumgarten","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.364Z","by":"claude","action":"create","collection":"thinkers","id":"fichte","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.370Z","by":"claude","action":"create","collection":"thinkers","id":"carlyle","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.378Z","by":"claude","action":"create","collection":"thinkers","id":"darwin","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.383Z","by":"claude","action":"create","collection":"works","id":"darwin-descent-of-man","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.389Z","by":"claude","action":"create","collection":"links","id":"what-is-art--baumgarten--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.395Z","by":"claude","action":"create","collection":"links","id":"what-is-art--fichte--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.402Z","by":"claude","action":"create","collection":"links","id":"what-is-art--descent-of-man--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.408Z","by":"claude","action":"create","collection":"links","id":"twilight--carlyle--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.413Z","by":"claude","action":"create","collection":"links","id":"bge--carlyle--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.420Z","by":"claude","action":"create","collection":"links","id":"twilight--darwin--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.427Z","by":"claude","action":"create","collection":"links","id":"untimely--darwin--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.432Z","by":"claude","action":"create","collection":"links","id":"crime-punishment--darwin--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.437Z","by":"claude","action":"create","collection":"links","id":"crime-punishment--fourier--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.443Z","by":"claude","action":"create","collection":"links","id":"birth-tragedy--aristotle--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:39.449Z","by":"claude","action":"create","collection":"links","id":"twilight--aristotle--references","note":"Ring 9 (the aestheticians, Carlyle and Darwin)"}
+{"at":"2026-12-14T12:43:49.278Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"aristotle"}
+{"at":"2026-12-14T12:43:52.135Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"baumgarten"}
+{"at":"2026-12-14T12:43:53.774Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"carlyle"}
+{"at":"2026-12-14T12:43:55.379Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"darwin"}
+{"at":"2026-12-14T12:43:57.017Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"fichte"}

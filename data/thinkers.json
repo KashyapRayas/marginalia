@@ -9,6 +9,15 @@
     "wikidata": "Q1104729"
   },
   {
+    "id": "aristotle",
+    "name": "Aristotle",
+    "born": -384,
+    "died": -322,
+    "origin": "Stagira (Macedonia)",
+    "summary": "Plato's student and Alexander the Great's tutor, who wrote on nearly every field of knowledge. His Poetics explains tragedy as arousing pity and fear to bring about their catharsis.",
+    "wikidata": "Q868"
+  },
+  {
     "id": "augustine",
     "name": "Augustine of Hippo",
     "born": 354,
@@ -25,6 +34,15 @@
     "origin": "Russia",
     "summary": "Literary theorist who argued that Dostoevsky invented the polyphonic novel: many independent voices, none overruled by the author.",
     "wikidata": "Q185375"
+  },
+  {
+    "id": "baumgarten",
+    "name": "Alexander Gottlieb Baumgarten",
+    "born": 1714,
+    "died": 1762,
+    "origin": "Prussia",
+    "summary": "German philosopher of the Leibniz–Wolff school who coined \"aesthetics\" for the science of sensuous knowledge, with beauty as its object.",
+    "wikidata": "Q76517"
   },
   {
     "id": "belinsky",
@@ -70,6 +88,15 @@
       "absurdism"
     ],
     "wikidata": "Q34670"
+  },
+  {
+    "id": "carlyle",
+    "name": "Thomas Carlyle",
+    "born": 1795,
+    "died": 1881,
+    "origin": "Scotland",
+    "summary": "Scottish essayist and historian of the French Revolution. In On Heroes, Hero-Worship and the Heroic in History he argued that history is the work of great men.",
+    "wikidata": "Q151403"
   },
   {
     "id": "cervantes",
@@ -119,6 +146,15 @@
     "origin": "Italy (Florence)",
     "summary": "Florentine poet, exiled from his city, whose Divine Comedy maps the afterlife as a journey down through Hell and up to Paradise.",
     "wikidata": "Q1067"
+  },
+  {
+    "id": "darwin",
+    "name": "Charles Darwin",
+    "born": 1809,
+    "died": 1882,
+    "origin": "England",
+    "summary": "English naturalist whose On the Origin of Species (1859) explained the evolution of life by natural selection, and whose Descent of Man (1871) extended it to humans.",
+    "wikidata": "Q1035"
   },
   {
     "id": "david-strauss",
@@ -210,6 +246,15 @@
       "left-hegelianism"
     ],
     "wikidata": "Q76422"
+  },
+  {
+    "id": "fichte",
+    "name": "Johann Gottlieb Fichte",
+    "born": 1762,
+    "died": 1814,
+    "origin": "Saxony",
+    "summary": "German idealist who built Kant's philosophy into a system grounded in the self-positing I. His Addresses to the German Nation (1808) made him a voice of German nationalism.",
+    "wikidata": "Q102585"
   },
   {
     "id": "fourier",

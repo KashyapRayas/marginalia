@@ -3709,5 +3709,375 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 143,
+    "link": "what-is-art--baumgarten--references",
+    "kind": "text",
+    "patterns": [
+      "Baumgarten founded"
+    ],
+    "expected": "ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2",
+        "excerpt": "… the most learned and profound thinkers during one hundred and fifty years (ever since  Baumgarten founded æsthetics in the year 1750), the question, What is beauty? remains to this day quite unsolved, and in each new work on æsthetics …",
+        "where": {
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 144,
+    "link": "what-is-art--baumgarten--references",
+    "kind": "text",
+    "patterns": [
+      "founder of .sthetics, Baumgarten"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "I begin with the  founder of æsthetics, Baumgarten (1714-1762).",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 145,
+    "link": "what-is-art--fichte--references",
+    "kind": "text",
+    "patterns": [
+      "Fichte \\(1762",
+      "beautiful"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "… the second-rate philosophers, the writers on æsthetics were Fichte, Schelling, Hegel, and their followers.  Fichte (1762-1814) says that perception of the beautiful proceeds from this: the world—_i.e._ nature—has two sides: it is the sum of our limitations, and it …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 146,
+    "link": "what-is-art--descent-of-man--references",
+    "kind": "text",
+    "patterns": [
+      "According to Charles Darwin",
+      "Descent of Man"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "According to Charles Darwin (1809-1882—_Descent of Man_, 1871), beauty is a feeling natural not only to man but also to animals, and consequently to the ancestors of man. Birds adorn their nests and esteem beauty in their mates. Beauty …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 147,
+    "link": "twilight--carlyle--references",
+    "kind": "text",
+    "patterns": [
+      "life of Thomas Carlyle",
+      "farce"
+    ],
+    "expected": "Skirmishes, §12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §12",
+        "excerpt": "I have been reading the  life of Thomas Carlyle, that unconscious and involuntary farce, that heroico-moral interpretation of dyspeptic moods.—Carlyle, a man of strong words and attitudes, a rhetorician by necessity, who seems ever to be tormented by the …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 148,
+    "link": "twilight--carlyle--references",
+    "kind": "text",
+    "patterns": [
+      "after the manner of Carlyle",
+      "great man"
+    ],
+    "expected": "Skirmishes, §44",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §44",
+        "excerpt": "… genius and the “great man”: either _democratically_ in the style of Buckle, or religiously  after the manner of Carlyle.—The danger which great men and great ages represent, is simply extraordinary; every kind of exhaustion and of sterility follows in …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 44
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 149,
+    "link": "bge--carlyle--references",
+    "kind": "text",
+    "patterns": [
+      "Carlyle",
+      "muddle-head"
+    ],
+    "expected": "Ch. VIII, §252",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §252",
+        "excerpt": "… has always been lacking, that half-actor and rhetorician knew well enough, the absurd muddle-head,  Carlyle, who sought to conceal under passionate grimaces what he knew about himself: namely, what was LACKING in Carlyle--real POWER of intellect, real DEPTH of …",
+        "where": {
+          "chapter": 8,
+          "section": 252
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 150,
+    "link": "twilight--darwin--references",
+    "kind": "text",
+    "patterns": [
+      "Anti-Darwin",
+      "struggle for existence"
+    ],
+    "expected": "Skirmishes, §14",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §14",
+        "excerpt": "_ Anti-Darwin._—As to the famous “struggle for existence,” it seems to me, for the present, to be more of an assumption than a fact. It does occur, but as an exception. The general condition of life is not one of …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 14
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 151,
+    "link": "untimely--darwin--references",
+    "kind": "text",
+    "patterns": [
+      "extols Darwin",
+      "benefactors"
+    ],
+    "expected": "\"David Strauss\", §7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg5652",
+    "source_url": "https://www.gutenberg.org/ebooks/5652",
+    "edition": "Thoughts out of Season, Part I, tr. Anthony M. Ludovici (Project Gutenberg #5652)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"David Strauss\", §7",
+        "excerpt": "… rude self-satisfaction, he swathes himself in the hirsute garment of our Simian genealogists, and  extols Darwin as one of mankind's greatest benefactors; but our perplexity is great when we find him constructing his ethics quite independently of the question, …",
+        "where": {
+          "chapter": "DAVID STRAUSS",
+          "section": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 152,
+    "link": "crime-punishment--darwin--references",
+    "kind": "text",
+    "patterns": [
+      "Darwinian theory",
+      "Lebeziatnikov|Pyotr Petrovitch"
+    ],
+    "expected": "Part V, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part V, ch. 1",
+        "excerpt": "… of man.” He had tried expounding to him the system of Fourier and the  Darwinian theory, but of late Pyotr Petrovitch began to listen too sarcastically and even to be rude. The fact was he had begun instinctively to …",
+        "where": {
+          "part": 5,
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 153,
+    "link": "crime-punishment--fourier--references",
+    "kind": "text",
+    "patterns": [
+      "system of Fourier",
+      "Pyotr Petrovitch"
+    ],
+    "expected": "Part V, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part V, ch. 1",
+        "excerpt": "… was not the right sort of man.” He had tried expounding to him the  system of Fourier and the Darwinian theory, but of late Pyotr Petrovitch began to listen too sarcastically and even to be rude. The fact was …",
+        "where": {
+          "part": 5,
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 154,
+    "link": "birth-tragedy--aristotle--references",
+    "kind": "text",
+    "patterns": [
+      "Never since Aristotle",
+      "tragic effect"
+    ],
+    "expected": "§22",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§22",
+        "excerpt": "… men at all, but only to be regarded as moral beings when hearing tragedy.  Never since Aristotle has an explanation of the tragic effect been proposed, by which an æsthetic activity of the hearer could be inferred from artistic …",
+        "where": {
+          "section": 22
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 155,
+    "link": "twilight--aristotle--references",
+    "kind": "text",
+    "patterns": [
+      "misunderstood not only by Aristotle"
+    ],
+    "expected": "\"Things I Owe to the Ancients\", §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Things I Owe to the Ancients\", §5",
+        "excerpt": "… a stimulus,_ gave me the key to the concept _tragic_ feeling, which has been  misunderstood not only by Aristotle, but also even more by our pessimists. Tragedy is so far from proving anything in regard to the pessimism of …",
+        "where": {
+          "chapter": "THINGS I OWE TO THE ANCIENTS",
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 156,
+    "link": "twilight--aristotle--references",
+    "kind": "text",
+    "patterns": [
+      "this is how Aristotle understood it",
+      "terror and pity"
+    ],
+    "expected": "\"Things I Owe to the Ancients\", §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Things I Owe to the Ancients\", §5",
+        "excerpt": "… pity, not to purify one’s self of a dangerous passion by discharging it with vehemence— this is how Aristotle understood it—but to be far beyond terror and pity and to be the eternal lust of Becoming itself—that lust which also …",
+        "where": {
+          "chapter": "THINGS I OWE TO THE ANCIENTS",
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

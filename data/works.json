@@ -304,6 +304,19 @@
     ]
   },
   {
+    "id": "darwin-descent-of-man",
+    "title": "The Descent of Man, and Selection in Relation to Sex",
+    "author": "darwin",
+    "year": 1871,
+    "form": "treatise",
+    "overview": "Darwin applies evolution to human beings, arguing that they descend from earlier primates, and sets out sexual selection: traits such as birds' plumage spread because mates prefer them.",
+    "key_points": [
+      "Humans share descent with other animals; the differences are of degree, not kind.",
+      "Sexual selection: some traits spread because the other sex finds them attractive.",
+      "The moral sense has natural origins in social instincts."
+    ]
+  },
+  {
     "id": "defoe-serious-reflections",
     "title": "Serious Reflections of Robinson Crusoe",
     "author": "defoe",

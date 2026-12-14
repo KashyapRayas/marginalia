@@ -46,8 +46,8 @@ const ICON = {
   chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 3.5 4.5 4.5L6 12.5"/></svg>',
   ext: '<svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 3h4v4M13 3 7 9M11 9.5V13H3V5h3.5"/></svg>',
 };
-const badge = (status) => `<span class="status ${status}" title="${esc(STATUSES[status].desc)}">${ICON[status]}${STATUSES[status].label}</span>`;
-const tierBadge = (tier) => `<span class="tier ${tier}" title="${esc(`${SOURCE_TIERS[tier].label}: ${SOURCE_TIERS[tier].desc}`)}">${tier}</span>`;
+const badge = (status) => `<span class="status ${status}" data-tip="${esc(STATUSES[status].desc)}">${ICON[status]}${STATUSES[status].label}</span>`;
+const tierBadge = (tier) => `<span class="tier ${tier}" data-tip="${esc(`${SOURCE_TIERS[tier].label}: ${SOURCE_TIERS[tier].desc}`)}">${tier}</span>`;
 const typeLabel = (t) => LINK_TYPES[t]?.label ?? t;
 
 function citeList(cites = []) {
@@ -55,7 +55,7 @@ function citeList(cites = []) {
     const s = idx.sources.get(c.source);
     if (!s) return `<span class="cite">${esc(c.source)}</span>`;
     const inner = `${tierBadge(s.tier)}<span>${s.author ? esc(`${s.author}, `) : ''}<em>${esc(s.title)}</em>${c.locator ? ` · ${esc(c.locator)}` : ''}</span>`;
-    return s.url ? `<a class="cite lnk" href="${esc(s.url)}" target="_blank" rel="noopener">${inner}${ICON.ext}</a>` : `<span class="cite" title="${esc(s.note || '')}">${inner}</span>`;
+    return s.url ? `<a class="cite lnk" href="${esc(s.url)}" target="_blank" rel="noopener">${inner}${ICON.ext}</a>` : `<span class="cite"${s.note ? ` data-tip="${esc(s.note)}"` : ''}>${inner}</span>`;
   }).join('<span aria-hidden="true">·</span>');
 }
 
@@ -91,6 +91,135 @@ function trail(l) {
   </details>`;
 }
 
+// ---------- components ----------
+// Tooltip: one styled bubble for every [data-tip], in place of the browser's native title tooltips.
+// Hover shows it after a short delay; keyboard focus shows it at once; touch never shows it.
+const tipEl = Object.assign(document.createElement('div'), { className: 'tip', id: 'tip' });
+tipEl.setAttribute('role', 'tooltip');
+document.body.append(tipEl);
+let tipFor = null, tipTimer = 0;
+function showTip(el) {
+  tipFor = el; tipEl.textContent = el.dataset.tip; tipEl.classList.add('on');
+  const r = el.getBoundingClientRect(), t = tipEl.getBoundingClientRect();
+  let top = r.top - t.height - 8; if (top < 8) top = r.bottom + 8;
+  const left = Math.min(Math.max(8, r.left + r.width / 2 - t.width / 2), innerWidth - t.width - 8);
+  tipEl.style.transform = `translate(${Math.round(left)}px, ${Math.round(top)}px)`;
+}
+function hideTip() { clearTimeout(tipTimer); tipFor = null; tipEl.classList.remove('on'); }
+document.addEventListener('pointerover', (e) => {
+  if (e.pointerType === 'touch') return;
+  const el = e.target.closest?.('[data-tip]');
+  if (el === tipFor) return;
+  hideTip(); if (el?.dataset.tip) tipTimer = setTimeout(() => showTip(el), 350);
+});
+document.addEventListener('pointerout', (e) => { if (tipFor && !tipFor.contains(e.relatedTarget)) hideTip(); else if (!tipFor) clearTimeout(tipTimer); });
+document.addEventListener('focusin', (e) => { const el = e.target.closest?.('[data-tip]'); hideTip(); if (el?.dataset.tip && el.matches(':focus-visible')) showTip(el); });
+document.addEventListener('focusout', hideTip);
+document.addEventListener('pointerdown', hideTip);
+addEventListener('scroll', hideTip, true);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hideTip(); });
+
+const ICON_SEARCH = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>';
+const ICON_X = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 4 8 8m0-8-8 8"/></svg>';
+const ICON_DOWN = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>';
+const ICON_CHECK = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg>';
+
+// Search field: a text input with a search icon and its own clear button (the native one is hidden).
+const searchBox = (id, label, placeholder, value = '', cls = '') => `<div class="search-box ${cls}"><label class="sr-only" for="${id}">${esc(label)}</label>${ICON_SEARCH}
+  <input class="input" id="${id}" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="${esc(placeholder)}" value="${esc(value)}">
+  <button type="button" class="search-clear" data-clear="${id}" aria-label="Clear ${esc(label.toLowerCase())}" ${value ? '' : 'hidden'}>${ICON_X}</button></div>`;
+// Call after the field is in the page; onInput gets the new value.
+function wireSearch(id, onInput) {
+  const input = $(`#${id}`), clear = $(`[data-clear="${id}"]`);
+  const set = (v) => { input.value = v; clear.hidden = !v; onInput(v); };
+  input.addEventListener('input', () => { clear.hidden = !input.value; onInput(input.value); });
+  input.addEventListener('keydown', (e) => { if (e.key === 'Escape' && input.value) { e.preventDefault(); e.stopPropagation(); set(''); } });
+  clear.addEventListener('click', () => { set(''); input.focus(); });
+}
+
+// Thinker picker: a select-style trigger that opens a searchable, filterable list (Kumo's Combobox
+// pattern). Search matches a thinker's name, origin and the titles of their books. Filters narrow by
+// when they were born. Keyboard: arrows move, Enter picks, Escape closes.
+const ERAS = [
+  ['all', 'All', () => true],
+  ['early', 'Before 1700', (t) => t.born < 1700],
+  ['c18', '1700s', (t) => t.born >= 1700 && t.born < 1800],
+  ['c19', '1800s', (t) => t.born >= 1800 && t.born < 1900],
+  ['c20', '1900s', (t) => t.born >= 1900],
+];
+const pickerState = { era: 'all' };
+function thinkerPicker(id, current, label) {
+  const t = idx.thinkers.get(current);
+  return `<div class="picker" id="${id}">
+    <span class="picker-label" id="${id}-label">${esc(label)}</span>
+    <button type="button" class="picker-btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="${id}-label ${id}-val">
+      <span class="picker-val" id="${id}-val"><span class="picker-name">${esc(t.name)}</span><span class="muted">${yrs(t.born, t.died)}</span></span>${ICON_DOWN}
+    </button>
+    <div class="picker-pop" hidden>
+      <div class="search-box picker-search">${ICON_SEARCH}<input class="input" type="text" role="combobox" aria-expanded="true" aria-autocomplete="list" aria-controls="${id}-list" aria-label="Search thinkers or their books" placeholder="Search thinkers or their books" autocomplete="off" spellcheck="false"></div>
+      <div class="picker-filters" role="group" aria-label="Born"></div>
+      <ul class="picker-list" role="listbox" id="${id}-list" aria-label="${esc(label)}"></ul>
+      <div class="picker-foot" aria-hidden="true"><span><span class="kbd">↑</span><span class="kbd">↓</span> move</span><span><span class="kbd">↵</span> choose</span><span><span class="kbd">esc</span> close</span></div>
+    </div>
+  </div>`;
+}
+function wirePicker(id, current, onPick) {
+  const root = $(`#${id}`), btn = $('.picker-btn', root), pop = $('.picker-pop', root), q = $('input', pop), list = $('.picker-list', pop), filters = $('.picker-filters', pop);
+  const all = db.thinkers.slice().sort((a, b) => a.born - b.born).map((t) => {
+    const ws = worksBy(t.id);
+    return { t, ws, name: t.name.toLowerCase(), hay: `${t.name} ${t.origin || ''} ${ws.map((w) => `${w.title} ${w.original_title || ''}`).join(' ')}`.toLowerCase() };
+  });
+  let shown = [], active = 0;
+  const mark = (s, needle) => { if (!needle) return esc(s); const i = s.toLowerCase().indexOf(needle); return i < 0 ? esc(s) : `${esc(s.slice(0, i))}<mark>${esc(s.slice(i, i + needle.length))}</mark>${esc(s.slice(i + needle.length))}`; };
+  const draw = () => {
+    const needle = q.value.trim().toLowerCase();
+    const bySearch = all.filter((x) => !needle || x.hay.includes(needle));
+    filters.innerHTML = ERAS.map(([k, l, f]) => `<button type="button" class="fchip" data-era="${k}" aria-pressed="${pickerState.era === k}">${l}<span class="n">${bySearch.filter((x) => f(x.t)).length}</span></button>`).join('');
+    const f = ERAS.find(([k]) => k === pickerState.era)[2];
+    shown = bySearch.filter((x) => f(x.t));
+    // Name matches first, then matches on a book title.
+    if (needle) shown.sort((a, b) => (b.name.includes(needle) - a.name.includes(needle)) || a.t.born - b.t.born);
+    active = Math.max(0, Math.min(active, shown.length - 1));
+    list.innerHTML = shown.map((x, i) => {
+      const viaBook = needle && !x.name.includes(needle) && x.ws.find((w) => `${w.title} ${w.original_title || ''}`.toLowerCase().includes(needle));
+      const sub = viaBook ? `Wrote ${mark(viaBook.title, needle)}` : `${yrs(x.t.born, x.t.died)}${x.t.origin ? ` · ${esc(x.t.origin)}` : ''}`;
+      return `<li role="option" id="${id}-o-${i}" data-id="${x.t.id}" aria-selected="${x.t.id === current}" class="${i === active ? 'active' : ''}">
+        <span class="opt-main"><span class="opt-name">${mark(x.t.name, needle)}</span><span class="opt-sub">${sub}</span></span>
+        <span class="opt-meta">${x.ws.length ? plural(x.ws.length, 'work') : 'No works yet'}</span><span class="opt-check">${x.t.id === current ? ICON_CHECK : ''}</span></li>`;
+    }).join('') || `<li class="picker-empty" aria-disabled="true"><strong>No thinker matches${needle ? ` “${esc(q.value.trim())}”` : ''}</strong><button type="button" class="btn sm" data-reset>Clear search and filters</button></li>`;
+    q.setAttribute('aria-activedescendant', shown.length ? `${id}-o-${active}` : '');
+  };
+  const move = (i) => { active = i; list.querySelectorAll('[role=option]').forEach((li, k) => li.classList.toggle('active', k === active)); q.setAttribute('aria-activedescendant', `${id}-o-${active}`); $(`#${id}-o-${active}`)?.scrollIntoView({ block: 'nearest' }); };
+  const open = () => {
+    pop.style.left = `${btn.offsetLeft}px`; pop.hidden = false; btn.setAttribute('aria-expanded', 'true'); q.value = ''; draw();
+    move(Math.max(0, shown.findIndex((x) => x.t.id === current)));
+    q.focus();
+    document.addEventListener('pointerdown', outside, true);
+  };
+  const close = (refocus = true) => { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); document.removeEventListener('pointerdown', outside, true); if (refocus) btn.focus(); };
+  const outside = (e) => { if (!root.contains(e.target)) close(false); };
+  // onPick either changes the hash (focus returns in the hashchange handler) or re-renders in place and clears pendingFocus itself.
+  const pick = (tid) => { close(); if (tid && tid !== current) { pendingFocus = `#${id} .picker-btn`; onPick(tid); } };
+  btn.addEventListener('click', () => (pop.hidden ? open() : close()));
+  btn.addEventListener('keydown', (e) => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); open(); } });
+  q.addEventListener('input', () => { active = 0; draw(); });
+  q.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); if (shown.length) move((active + 1) % shown.length); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); if (shown.length) move((active - 1 + shown.length) % shown.length); }
+    else if (e.key === 'PageDown') { e.preventDefault(); if (shown.length) move(Math.min(shown.length - 1, active + 8)); }
+    else if (e.key === 'PageUp') { e.preventDefault(); if (shown.length) move(Math.max(0, active - 8)); }
+    else if (e.key === 'Enter') { e.preventDefault(); if (shown[active]) pick(shown[active].t.id); }
+    else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); if (q.value) { q.value = ''; draw(); } else close(); }
+    else if (e.key === 'Tab') close(false);
+  });
+  filters.addEventListener('click', (e) => { const b = e.target.closest('[data-era]'); if (!b) return; pickerState.era = b.dataset.era; active = 0; draw(); q.focus(); });
+  list.addEventListener('pointermove', (e) => { const li = e.target.closest('[role=option]'); if (li) { const i = [...list.children].indexOf(li); if (i !== active) move(i); } });
+  list.addEventListener('click', (e) => {
+    if (e.target.closest('[data-reset]')) { q.value = ''; pickerState.era = 'all'; draw(); q.focus(); return; }
+    const li = e.target.closest('[role=option]'); if (li) pick(li.dataset.id);
+  });
+}
+
 // ---------- data ----------
 // The snapshot is inlined by build.mjs as JSON in <script id="data">.
 function load() {
@@ -109,13 +238,13 @@ const NI = {
   checks: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1.8 13.5 4v4c0 3-2.4 5.3-5.5 6.2C4.9 13.3 2.5 11 2.5 8V4z"/><path d="m5.5 8 1.8 1.8L10.8 6"/></svg>',
 };
 const NAV = [
-  ['Read', [['start', 'Start here', '#/start'], ['lineage', 'Lineage', '#/lineage/dostoevsky'], ['timeline', 'Timeline', '#/timeline']]],
+  ['Read', [['start', 'Start here', '#/start'], ['lineage', 'Lineage', '#/lineage/dostoevsky'], ['timeline', 'Timeline', '#/timeline/dostoevsky']]],
   ['Browse', [['catalog', 'Catalog', '#/catalog/works']]],
   ['Evidence', [['sources', 'Sources & method', '#/sources'], ['checks', 'Verification', '#/checks']]],
 ];
 function renderTabs(active) {
   const th = getTheme();
-  $('#tabs').innerHTML = NAV.map(([g, items]) => `<div class="nav-group">${g}</div>${items.map(([k, label, href]) => `<a class="tab" href="${href}" ${k === active ? 'aria-current="page"' : ''}>${NI[k]}<span>${label}</span></a>`).join('')}`).join('') + `<div class="theme" role="group" aria-label="Colour theme"><span>Theme</span><div class="seg">${[['system', 'Match system'], ['light', 'Light'], ['dark', 'Dark']].map(([v, l]) => `<button type="button" data-theme-set="${v}" aria-pressed="${th === v}" aria-label="${l}" title="${l}">${ICON[v]}</button>`).join('')}</div></div>`;
+  $('#tabs').innerHTML = NAV.map(([g, items]) => `<div class="nav-group">${g}</div>${items.map(([k, label, href]) => `<a class="tab" href="${href}" ${k === active ? 'aria-current="page"' : ''}>${NI[k]}<span>${label}</span></a>`).join('')}`).join('') + `<div class="theme" role="group" aria-label="Colour theme"><span>Theme</span><div class="seg">${[['system', 'Match system'], ['light', 'Light'], ['dark', 'Dark']].map(([v, l]) => `<button type="button" data-theme-set="${v}" aria-pressed="${th === v}" aria-label="${l}" data-tip="${l}">${ICON[v]}</button>`).join('')}</div></div>`;
 }
 
 function route() {
@@ -127,7 +256,9 @@ function route() {
   (views[view] || views.start)(b);
   document.title = view === 'start' ? 'Marginalia — what to read before you read' : `${$('h1', main)?.textContent || 'Marginalia'} — Marginalia`;
 }
-window.addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); window.scrollTo(0, 0); });
+// A control that navigates (the thinker picker) asks for focus to come back to it after the re-render.
+let pendingFocus = null;
+window.addEventListener('hashchange', () => { route(); const f = pendingFocus && $(pendingFocus); pendingFocus = null; window.scrollTo(0, 0); (f || main).focus({ preventScroll: true }); });
 
 // ---------- Lineage ----------
 let lineageFilter = 'all';
@@ -192,7 +323,6 @@ function viewLineage(tid) {
     </details>`;
   };
 
-  const thinkerOptions = db.thinkers.slice().sort((a, b) => a.born - b.born).map((x) => `<option value="${x.id}" ${x.id === tid ? 'selected' : ''}>${esc(x.name)} (${yrs(x.born, x.died)})</option>`).join('');
   main.innerHTML = `
     <div class="page-head">
       <div>
@@ -202,8 +332,7 @@ function viewLineage(tid) {
       </div>
     </div>
     <div class="lineage-bar">
-      <label class="sr-only" for="center-sel">Center on thinker</label>
-      <select class="input" id="center-sel">${thinkerOptions}</select>
+      ${thinkerPicker('center-pick', tid, 'Center on')}
       <div class="seg" role="group" aria-label="Evidence filter">
         <button data-lf="all" aria-pressed="${lineageFilter === 'all'}">All links</button>
         <button data-lf="strong" aria-pressed="${lineageFilter === 'strong'}">Checked only</button>
@@ -231,7 +360,7 @@ function viewLineage(tid) {
         ${down.map((g) => node(g, 'down')).join('') || `<div class="card empty"><strong>No later responses yet</strong>Later readers of this thinker have not been catalogued yet.</div>`}
       </section>
     </div>`;
-  $('#center-sel').onchange = (e) => { location.hash = `#/lineage/${e.target.value}`; };
+  wirePicker('center-pick', tid, (id) => { location.hash = `#/lineage/${id}`; });
   main.querySelectorAll('[data-lf]').forEach((b) => (b.onclick = () => { lineageFilter = b.dataset.lf; viewLineage(tid); }));
 }
 
@@ -248,12 +377,20 @@ function makeX(x0, x1) {
     return x1;
   };
 }
-let tlSelected = 'dostoevsky-demons';
-function viewTimeline(sel) {
-  if (sel) tlSelected = sel;
+// The timeline opens on a thinker (Dostoevsky by default) and draws the references of all their
+// works; picking a dot narrows it to one work. URL: #/timeline/<thinker-id> or #/timeline/<work-id>.
+let tlFocus = 'dostoevsky', tlSelected = null;
+function viewTimeline(arg) {
+  if (arg && idx.works.get(arg)) { tlSelected = arg; tlFocus = idx.works.get(arg).author; }
+  else { tlFocus = arg && idx.thinkers.get(arg) ? arg : 'dostoevsky'; tlSelected = null; }
+  const t = idx.thinkers.get(tlFocus), ws = worksBy(tlFocus);
   main.innerHTML = `
     <div class="page-head"><div><div class="eyebrow">Timeline</div><h1>Who wrote what, when</h1>
-    <p>Each row is a life; dots are works. Select a work to draw its references. Green lines go to what it references, grey lines come from later works that reference it. Dashed lines have weaker evidence. Years before 1760 are compressed.</p></div></div>
+    <p>Each row is a life; dots are works. The map opens on one thinker and draws the references of all their works: green lines go to what they reference, grey lines come from later works that reference them. Pick a work to narrow it down. Dashed lines have weaker evidence. Years before 1760 are compressed.</p></div></div>
+    <div class="tl-bar">
+      ${thinkerPicker('tl-pick', tlFocus, 'Focus on')}
+      <div class="tl-works" role="group" aria-label="Works by ${esc(t.name)}">${ws.length ? `<button type="button" class="fchip" data-tl-work="" aria-pressed="${!tlSelected}">All works<span class="n">${ws.length}</span></button>${ws.map((w) => `<button type="button" class="fchip" data-tl-work="${w.id}" aria-pressed="${w.id === tlSelected}">${esc(w.title)}<span class="n">${fmtYear(w.year)}</span></button>`).join('')}` : `<span class="muted">No works by ${esc(t.name)} in the catalog yet; the lines show where they are named.</span>`}</div>
+    </div>
     <div class="tl-wrap">
       <div>
         <div class="tl-scroll tl" id="tl"></div>
@@ -261,11 +398,22 @@ function viewTimeline(sel) {
           <span><svg width="24" height="8"><path d="M0 4h24" stroke="var(--accent)" stroke-width="1.5"/></svg>References (checked)</span>
           <span><svg width="24" height="8"><path d="M0 4h24" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4 3"/></svg>Not machine-checked</span>
           <span><svg width="24" height="8"><path d="M0 4h24" stroke="var(--fg-2)" stroke-width="1.5"/></svg>Referenced by a later work</span>
+          <span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--accent)"/></svg>In focus</span>
           <span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--bg)" stroke="var(--fg-2)" stroke-width="1.5"/></svg>Work</span>
         </div>
       </div>
       <aside class="card tl-side" id="tl-side" aria-live="polite"></aside>
     </div>`;
+  wirePicker('tl-pick', tlFocus, (id) => { history.replaceState(null, '', `#/timeline/${id}`); viewTimeline(id); pendingFocus = null; $('#tl-pick .picker-btn').focus(); });
+  main.querySelectorAll('[data-tl-work]').forEach((b) => (b.onclick = () => tlPick(b.dataset.tlWork)));
+  drawTimeline();
+}
+// Select one work (or '' for all of the focused thinker's works) without rebuilding the page.
+function tlPick(workId) {
+  tlSelected = workId || null;
+  history.replaceState(null, '', `#/timeline/${tlSelected || tlFocus}`);
+  main.querySelectorAll('[data-tl-work]').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.tlWork || null) === tlSelected)));
+  const host = $('#tl'); delete host.dataset.scrolled;
   drawTimeline();
 }
 function drawTimeline() {
@@ -294,11 +442,14 @@ function drawTimeline() {
     const ws = worksBy(t.id); const seen = {};
     for (const w of ws) { const k = Math.round(x(w.year)); seen[k] = (seen[k] || 0) + 1; pos.set(w.id, [x(w.year) + (seen[k] - 1) * 7, rowY.get(t.id)]); }
   }
+  // In focus: one selected work, or every work by the focused thinker.
   const sel = idx.works.get(tlSelected) ? tlSelected : null;
-  const outL = sel ? db.links.filter((l) => l.from === sel) : [];
-  const inL = sel ? db.links.filter((l) => l.to === sel || l.to === idx.works.get(sel)?.author) : [];
-  const hit = new Set([sel, ...outL.map((l) => l.to), ...inL.map((l) => l.from)]);
-  const hitRows = new Set([...hit].map((id) => (kindOf(id) === 'works' ? idx.works.get(id).author : kindOf(id) === 'thinkers' ? id : null)).filter(Boolean));
+  const focus = new Set(sel ? [sel] : worksBy(tlFocus).map((w) => w.id));
+  const outL = db.links.filter((l) => focus.has(l.from));
+  const inL = db.links.filter((l) => !focus.has(l.from) && (focus.has(l.to) || (!sel && l.to === tlFocus)));
+  const hit = new Set([...focus, ...outL.map((l) => l.to), ...inL.map((l) => l.from)]);
+  const hitRows = new Set([tlFocus, ...[...hit].map((id) => (kindOf(id) === 'works' ? idx.works.get(id).author : kindOf(id) === 'thinkers' ? id : null)).filter(Boolean)]);
+  const on = true; // something is always in focus, so unrelated rows always dim
 
   const pointFor = (id, refYear) => {
     const k = kindOf(id);
@@ -313,45 +464,77 @@ function drawTimeline() {
     return `<path class="arc ${cls}" d="M${x1},${y1} C${cx},${y1} ${cx},${y2} ${x2},${y2}"/>`;
   };
   const ticks = [100, 1550, 1700, 1760, 1780, 1800, 1820, 1840, 1860, 1880, 1900, 1920, 1940, 1960, 1980];
-  const selW = sel && idx.works.get(sel);
   const axis = `<div class="tl-axis tl-body"><svg width="${W}" height="26" aria-hidden="true"><g class="axis">
     <rect class="compressed" x="${labelW + 10}" y="0" width="${x(1760) - labelW - 10}" height="26"/>
         ${ticks.map((y) => `<text x="${x(y)}" y="17" text-anchor="middle">${y === 100 ? 'c. 100' : y}</text>`).join('')}</g></svg><div class="tl-labels tl-year" style="width:${labelW + 10}px">Year</div></div>`;
-  const names = `<svg class="tl-labels" width="${labelW + 10}" height="${H}"><rect class="tl-label-bg" width="${labelW + 10}" height="${H}"/>${thinkers.map((t) => { const y = rowY.get(t.id); const dim = sel && !hitRows.has(t.id) ? 'dim' : ''; return `<g class="${dim}"><a href="#/lineage/${t.id}" aria-label="${esc(t.name)}, lineage"><text class="row-label ${hitRows.has(t.id) ? 'on' : ''}" x="12" y="${y + 4}">${esc(rowName(t))}</text></a></g>`; }).join('')}</svg>`;
+  const names = `<svg class="tl-labels" width="${labelW + 10}" height="${H}"><rect class="tl-label-bg" width="${labelW + 10}" height="${H}"/>${thinkers.map((t) => { const y = rowY.get(t.id); const dim = on && !hitRows.has(t.id) ? 'dim' : ''; return `<g class="${dim}"><a href="#/lineage/${t.id}" aria-label="${esc(t.name)}, lineage"><text class="row-label ${hitRows.has(t.id) ? 'on' : ''}" x="12" y="${y + 4}">${esc(rowName(t))}</text></a></g>`; }).join('')}</svg>`;
   const svg = `${axis}<div class="tl-body"><svg width="${W}" height="${H}" role="img" aria-label="Timeline of ${thinkers.length} thinkers and ${db.works.length} works. The catalog lists the same data as a table.">
     <rect class="compressed" x="${labelW + 10}" y="0" width="${x(1760) - labelW - 10}" height="${H}"/>
     <text x="${(labelW + 10 + x(1760)) / 2}" y="${H - 6}" text-anchor="middle" fill="var(--muted)" font-size="10">compressed</text>
     <g class="axis">${ticks.map((y) => `<line class="grid" x1="${x(y)}" x2="${x(y)}" y1="0" y2="${H}"/>`).join('')}</g>
     ${bands.map((b) => `<g class="band ${hit.has(b.m.id) ? 'hit' : ''}"><a href="#/movement/${b.m.id}"><rect x="${b.x1}" y="${bandTop + b.lane * (bandH + 4)}" width="${b.x2 - b.x1}" height="${bandH}" rx="4"/><text x="${b.x1 + 8}" y="${bandTop + b.lane * (bandH + 4) + 14}">${esc(b.m.name)}</text></a></g>`).join('')}
-    ${thinkers.map((t) => { const y = rowY.get(t.id); const dim = sel && !hitRows.has(t.id) ? 'dim' : ''; return `<g class="${dim}">
+    ${thinkers.map((t) => { const y = rowY.get(t.id); const dim = on && !hitRows.has(t.id) ? 'dim' : ''; return `<g class="${dim}">
       <line class="life" x1="${x(t.born)}" x2="${x(t.died ?? 2000)}" y1="${y}" y2="${y}"/></g>`; }).join('')}
-    ${outL.map((l) => { const p = pointFor(l.to, selW.year); return p ? arc(pos.get(sel), p, `out ${statusOf(l)}`) : ''; }).join('')}
-    ${inL.map((l) => { const p = pos.get(l.from); return p ? arc(p, pos.get(sel), `in ${statusOf(l)}`) : ''; }).join('')}
-    ${db.works.map((w) => { const [cx, cy] = pos.get(w.id); const cls = w.id === sel ? 'sel' : hit.has(w.id) ? 'hit' : ''; const dim = sel && !hit.has(w.id) && !hitRows.has(w.author) ? 'dim' : '';
-      return `<g data-work="${w.id}" tabindex="0" role="button" aria-pressed="${w.id === sel}" aria-label="${esc(`${w.title}, ${authorName(w)}, ${fmtYear(w.year)}`)}" class="${dim}"><title>${esc(`${w.title} (${fmtYear(w.year)}) — ${authorName(w)}`)}</title><circle class="dot ${cls}" cx="${cx}" cy="${cy}" r="${w.id === sel ? 6 : 4.5}"/><circle cx="${cx}" cy="${cy}" r="12" fill="transparent"/></g>`; }).join('')}
+    ${outL.map((l) => { const p = pointFor(l.to, idx.works.get(l.from).year); return p ? arc(pos.get(l.from), p, `out ${statusOf(l)}`) : ''; }).join('')}
+    ${inL.map((l) => { const p = pos.get(l.from), q = pointFor(l.to, idx.works.get(l.from).year); return p && q ? arc(p, q, `in ${statusOf(l)}`) : ''; }).join('')}
+    ${db.works.map((w) => { const [cx, cy] = pos.get(w.id); const cls = focus.has(w.id) ? 'sel' : hit.has(w.id) ? 'hit' : ''; const dim = !hit.has(w.id) && !hitRows.has(w.author) ? 'dim' : '';
+      return `<g data-work="${w.id}" tabindex="0" role="button" aria-pressed="${w.id === sel}" aria-label="${esc(`${w.title}, ${authorName(w)}, ${fmtYear(w.year)}`)}" class="${dim}" data-tip="${esc(`${w.title} (${fmtYear(w.year)}) · ${authorName(w)}`)}"><circle class="dot ${cls}" cx="${cx}" cy="${cy}" r="${focus.has(w.id) ? 6 : 4.5}"/><circle cx="${cx}" cy="${cy}" r="12" fill="transparent"/></g>`; }).join('')}
   </svg>${names}</div>`;
   host.innerHTML = svg;
   host.querySelectorAll('[data-work]').forEach((g) => {
-    const pick = () => { tlSelected = g.dataset.work; history.replaceState(null, '', `#/timeline/${tlSelected}`); drawTimeline(); $(`[data-work="${tlSelected}"]`, host)?.focus(); };
+    // Picking a work by another thinker moves the focus to that thinker; picking the selected work again clears it.
+    const pick = () => {
+      const id = g.dataset.work, w = idx.works.get(id);
+      if (w.author !== tlFocus) { history.replaceState(null, '', `#/timeline/${id}`); const y = host.scrollTop, xx = host.scrollLeft; viewTimeline(id); const h = $('#tl'); h.dataset.scrolled = '1'; h.scrollTop = y; h.scrollLeft = xx; }
+      else tlPick(id === tlSelected ? '' : id);
+      $(`[data-work="${id}"]`, $('#tl'))?.focus({ preventScroll: true });
+    };
     g.addEventListener('click', pick);
     g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
   });
-  // Scroll the selected work into view horizontally/vertically once.
-  if (sel && !host.dataset.scrolled) { const p = pos.get(sel); host.scrollTop = Math.max(0, p[1] - 200); host.scrollLeft = Math.max(0, p[0] - labelW - 10 - (host.clientWidth - labelW - 10) / 2); host.dataset.scrolled = '1'; }
+  // Bring the focus into view once: the focused row vertically, the middle of its works horizontally.
+  if (!host.dataset.scrolled) {
+    const ps = [...focus].map((id) => pos.get(id)).filter(Boolean);
+    const t = idx.thinkers.get(tlFocus);
+    const cx = ps.length ? (Math.min(...ps.map((p) => p[0])) + Math.max(...ps.map((p) => p[0]))) / 2 : x(Math.min(t.died ?? 1990, t.born + 40));
+    host.scrollTop = Math.max(0, rowY.get(tlFocus) - host.clientHeight / 2);
+    host.scrollLeft = Math.max(0, cx - labelW - 10 - (host.clientWidth - labelW - 10) / 2);
+    host.dataset.scrolled = '1';
+  }
   renderTlSide(sel, outL, inL);
 }
 function renderTlSide(sel, outL, inL) {
   const side = $('#tl-side');
-  if (!sel) { side.innerHTML = '<div class="empty"><strong>Select a work</strong>Click any dot to see what it references.</div>'; return; }
+  const t = idx.thinkers.get(tlFocus);
+  const item = (l, dir) => {
+    const other = dir === 'out' ? l.to : l.from;
+    const where = dir === 'out' && !sel ? `in ${esc(titleOf(l.from))}${l.locator ? ` · ${esc(l.locator)}` : ''}` : `${esc(typeLabel(l.type))}${l.locator && l.locator !== typeLabel(l.type) ? ` · ${esc(l.locator)}` : ''}`;
+    return `<li><div class="tl-item-head"><a class="lnk" href="${hrefOf(other)}">${esc(titleOf(other))}</a>${badge(statusOf(l))}</div><div class="muted">${dir === 'in' ? `${fmtYear(yearOfId(other))} · ` : ''}${where}</div></li>`;
+  };
+  const lists = `
+    <div><h3>References <span class="count">${outL.length}</span></h3><ul class="tl-list">${outL.slice().sort((a, b) => (yearOfId(a.to) ?? 0) - (yearOfId(b.to) ?? 0)).map((l) => item(l, 'out')).join('') || '<li class="muted">None recorded.</li>'}</ul></div>
+    <div><h3>Referenced by <span class="count">${inL.length}</span></h3><ul class="tl-list">${inL.slice().sort((a, b) => (yearOfId(a.from) ?? 0) - (yearOfId(b.from) ?? 0)).map((l) => item(l, 'in')).join('') || '<li class="muted">None recorded.</li>'}</ul></div>`;
+  if (!sel) {
+    const ws = worksBy(tlFocus);
+    side.innerHTML = `<div class="card-body tl-side-body">
+      <div><div class="kind">${esc(t.origin || '')} · ${yrs(t.born, t.died)}</div><h2>${esc(t.name)}</h2></div>
+      <p class="muted">${esc(t.summary)}</p>
+      ${ws.length ? `<div><h3>Works <span class="count">${ws.length}</span></h3><ul class="tl-list">${ws.map((w) => { const o = db.links.filter((l) => l.from === w.id).length, c = db.links.filter((l) => l.to === w.id).length; return `<li><button type="button" class="tl-work" data-tl-side="${w.id}"><span>${esc(w.title)}</span><span class="muted">${fmtYear(w.year)} · ${plural(o, 'reference')}${c ? ` · cited by ${c}` : ''}</span></button></li>`; }).join('')}</ul></div>` : ''}
+      ${lists}
+      <div class="tl-actions"><a class="btn" href="#/lineage/${t.id}">Open lineage</a><a class="btn ghost" href="#/thinker/${t.id}">Thinker page</a></div>
+    </div>`;
+    side.querySelectorAll('[data-tl-side]').forEach((b) => (b.onclick = () => tlPick(b.dataset.tlSide)));
+    return;
+  }
   const w = idx.works.get(sel);
-  const item = (l, dir) => `<li style="padding:8px 0;border-bottom:1px solid var(--border)"><div style="display:flex;gap:8px;justify-content:space-between"><a class="lnk" href="${hrefOf(dir === 'out' ? l.to : l.from)}">${esc(titleOf(dir === 'out' ? l.to : l.from))}</a>${badge(statusOf(l))}</div><div class="muted" style="font-size:12px">${esc(typeLabel(l.type))}${l.locator && l.locator !== typeLabel(l.type) ? ` · ${esc(l.locator)}` : ''}</div></li>`;
-  side.innerHTML = `<div class="card-body" style="display:grid;gap:12px">
-    <div><div class="kind">${esc(w.form)} · ${span(w.year, w.year_end)}</div><h2 style="margin:2px 0 0">${esc(w.title)}</h2><a class="muted lnk" href="#/lineage/${w.author}">${esc(authorName(w))}</a></div>
-    <p class="muted" style="margin:0">${esc(w.overview)}</p>
-    <div><h3>References (${outL.length})</h3><ul style="list-style:none;margin:0;padding:0">${outL.map((l) => item(l, 'out')).join('') || '<li class="muted" style="padding:8px 0">None recorded.</li>'}</ul></div>
-    <div><h3>Referenced by (${inL.length})</h3><ul style="list-style:none;margin:0;padding:0">${inL.map((l) => item(l, 'in')).join('') || '<li class="muted" style="padding:8px 0">None recorded.</li>'}</ul></div>
-    <a class="btn" href="#/work/${w.id}">Open full page</a>
+  side.innerHTML = `<div class="card-body tl-side-body">
+    <button type="button" class="btn sm ghost tl-back" data-tl-back><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg>All of ${esc(t.name.split(' ').pop())}</button>
+    <div><div class="kind">${esc(w.form)} · ${span(w.year, w.year_end)}</div><h2>${esc(w.title)}</h2><a class="muted lnk" href="#/lineage/${w.author}">${esc(authorName(w))}</a></div>
+    <p class="muted">${esc(w.overview)}</p>
+    ${lists}
+    <div class="tl-actions"><a class="btn" href="#/work/${w.id}">Open full page</a></div>
   </div>`;
+  $('[data-tl-back]', side).onclick = () => tlPick('');
 }
 let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if ($('#tl')) drawTimeline(); }, 150); });
 
@@ -365,8 +548,7 @@ function viewCatalog(kind) {
     <div class="card">
       <div class="toolbar">
         <div class="seg" role="group" aria-label="Record type">${['works', 'thinkers', 'movements'].map((x) => `<button onclick="location.hash='#/catalog/${x}'" aria-pressed="${x === k}">${x[0].toUpperCase() + x.slice(1)}</button>`).join('')}</div>
-        <label class="sr-only" for="cat-q">Filter</label>
-        <input class="input" id="cat-q" type="search" placeholder="Filter by title, name or form" value="${esc(catQuery)}">
+        ${searchBox('cat-q', 'Filter', 'Filter by title, name or form', catQuery)}
         <span class="muted" id="cat-n" aria-live="polite"></span>
       </div>
       <div style="overflow-x:auto"><table id="cat-t"></table></div>
@@ -394,7 +576,7 @@ function viewCatalog(kind) {
       const c = {}; ls.forEach((l) => { const s = statusOf(l); c[s] = (c[s] || 0) + 1; });
       const color = { verified: 'var(--ok)', corroborated: 'var(--cor)', sourced: 'var(--fg-2)', weak: 'var(--warn)', unverified: 'var(--lead)', failed: 'var(--bad)' };
       const label = Object.entries(c).map(([s, n]) => `${n} ${s}`).join(', ');
-      return `<div class="bar" role="img" aria-label="${label}" title="${label}">${Object.entries(c).map(([s, n]) => `<span style="width:${(n / ls.length) * 100}%;background:${color[s]}"></span>`).join('')}</div>`;
+      return `<div class="bar" role="img" aria-label="${label}" data-tip="${label}">${Object.entries(c).map(([s, n]) => `<span style="width:${(n / ls.length) * 100}%;background:${color[s]}"></span>`).join('')}</div>`;
     };
     $('#cat-t').innerHTML = `<thead><tr>${cols.map(([key, label, cls]) => `<th class="${cls || ''}" ${catSort.key === key ? `aria-sort="${catSort.dir > 0 ? 'ascending' : 'descending'}"` : ''}><button data-sort="${key}">${label}${catSort.key === key ? (catSort.dir > 0 ? ' ↑' : ' ↓') : ''}</button></th>`).join('')}</tr></thead>
       <tbody>${rows.map((r) => `<tr data-href="${r.href}">${cols.map(([key, , cls]) => {
@@ -405,7 +587,7 @@ function viewCatalog(kind) {
     main.querySelectorAll('[data-sort]').forEach((b) => (b.onclick = () => { catSort = { key: b.dataset.sort, dir: catSort.key === b.dataset.sort ? -catSort.dir : 1 }; draw(); }));
     main.querySelectorAll('tr[data-href]').forEach((tr) => (tr.onclick = (e) => { if (!e.target.closest('a')) location.hash = tr.dataset.href; }));
   };
-  $('#cat-q').oninput = (e) => { catQuery = e.target.value; draw(); };
+  wireSearch('cat-q', (v) => { catQuery = v; draw(); });
   draw();
 }
 
@@ -453,7 +635,7 @@ function chapterMap(w, out) {
   const unitLabel = (i) => { const u = o.units[i]; const g = o.group ? `${(GROUP_LABEL[o.group] || String)(u.g)}, ` : ''; return o.unit === 'letter' ? `Letter of ${u.n}` : o.unit === 'section' ? `${g}§${u.n}` : `${g}ch. ${u.n}`; };
   const svg = `<svg viewBox="-4 0 ${W + 8} ${top + h + 44}" role="img" aria-label="Map of ${esc(w.title)} by ${o.group || o.unit}, with ${placed.length} references marked. The same references are listed below in reading order.">
     ${o.group ? groups.map((g, i) => { const avail = (groups[i + 1]?.x ?? W + 40) - g.x; const full = (GROUP_LABEL[o.group] || String)(g.g); const short = typeof g.g === 'number' ? toRoman(g.g) : ''; const t = full.length * 6.2 + 6 < avail ? full : short.length * 6.2 + 4 < avail ? short : ''; return t ? `<text x="${g.x}" y="12">${esc(t)}</text>` : ''; }).join('') : `<text x="0" y="12">Start</text><text x="${W}" y="12" text-anchor="end">End</text>`}
-    ${xs.map(([ux, uw], i) => `<rect class="unit ${hitSet.has(i) ? 'hit' : ''}" x="${ux * scale}" y="${top}" width="${Math.max(uw * scale, 1)}" height="${h}" rx="2"><title>${esc(unitLabel(i))}</title></rect>`).join('')}
+    ${xs.map(([ux, uw], i) => `<rect class="unit ${hitSet.has(i) ? 'hit' : ''}" x="${ux * scale}" y="${top}" width="${Math.max(uw * scale, 1)}" height="${h}" rx="2" data-tip="${esc(unitLabel(i))}"/>`).join('')}
     ${pins.map((p) => `<line class="pin-line" x1="${p.cx}" x2="${p.cx}" y1="${top + h}" y2="${top + h + 10 + p.lift * 16}"/><circle class="pin" cx="${p.cx}" cy="${top + h + 18 + p.lift * 16}" r="8"/><text x="${p.cx}" y="${top + h + 22 + p.lift * 16}" text-anchor="middle" style="fill:#fff;font-weight:600;font-size:10px">${p.k + 1}</text>`).join('')}
   </svg>`;
   const list = placed.map((p, k) => `<li><span class="where"><span class="pin-n" aria-hidden="true">${k + 1}</span>${esc(unitLabel(p.i))}</span><span><a class="lnk" href="${hrefOf(p.l.to)}">${esc(titleOf(p.l.to))}</a> <span class="muted">· ${esc(typeLabel(p.l.type))}</span><br><span class="muted">${esc(p.l.claim)}</span></span></li>`).join('');
@@ -497,7 +679,7 @@ function pathChronology(w, path) {
     ${ticks.map((d) => `<g class="axis"><line class="base" x1="${x(w.year - d)}" x2="${x(w.year - d)}" y1="${base}" y2="${base + 5}"/><text x="${x(w.year - d)}" y="${base + 18}" text-anchor="middle">${d} yrs</text></g>`).join('')}
     <text x="${W - 40}" y="${base + 18}" text-anchor="middle" style="fill:var(--accent);font-weight:600">${fmtYear(w.year)}</text>
     ${lab.map(({ px, lane, name, p, flip }) => `<line class="base" x1="${px}" x2="${px}" y1="${base - 8}" y2="${16 + lane * 22 + 4}" stroke-dasharray="2 2"/><text class="lbl ${p.tier === 'essential' ? 'e' : ''}" x="${flip ? px - 4 : px + 4}" text-anchor="${flip ? 'end' : 'start'}" y="${16 + lane * 22}">${esc(name)}</text>`).join('')}
-    ${items.map((p) => `<circle class="${p.tier === 'essential' ? 'dot-e' : p.tier === 'helpful' ? 'dot-h' : 'dot-b'}" cx="${x(p.year)}" cy="${base}" r="${p.tier === 'essential' ? 6 : 5}"><title>${esc(`${p.kind === 'works' ? p.rec.title : p.rec.name} (${fmtYear(p.year)}), ${p.tier}`)}</title></circle>`).join('')}
+    ${items.map((p) => `<circle class="${p.tier === 'essential' ? 'dot-e' : p.tier === 'helpful' ? 'dot-h' : 'dot-b'}" cx="${x(p.year)}" cy="${base}" r="${p.tier === 'essential' ? 6 : 5}" data-tip="${esc(`${p.kind === 'works' ? p.rec.title : p.rec.name} (${fmtYear(p.year)}), ${p.tier}`)}"/>`).join('')}
     <path class="book-mark" d="M${W - 46} ${base - 9}h12v18l-6-4-6 4z"/>
   </svg><div class="legend" aria-hidden="true"><span><svg width="12" height="12"><circle cx="6" cy="6" r="5" class="dot-e" fill="var(--fg)"/></svg>Essential</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--bg)" stroke="var(--fg-2)" stroke-width="1.5"/></svg>Helpful</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--bg)" stroke="var(--border-2)" stroke-width="1.5"/></svg>Background</span><span>Distance back in time is on a log scale.</span></div></div>`;
 }
@@ -567,11 +749,11 @@ function viewStart() {
   main.innerHTML = `
     <div class="page-head"><div><div class="eyebrow">Start here</div><h1>What are you about to read?</h1>
       <p>Pick the book. You get what to read first, in order, and where in the book each reference comes up. Every reference was checked; open one to see how.</p></div></div>
-    <div class="start-search"><label class="sr-only" for="start-q">Filter books</label><input class="input" id="start-q" type="search" placeholder="Filter by title or author" value="${esc(startQuery)}"></div>
+    <div class="start-search">${searchBox('start-q', 'Filter books', 'Filter by title or author', startQuery)}</div>
     <div id="shelves">${authors.map(({ t, ws }) => `<section class="shelf"><div class="shelf-head"><h2>${esc(t.name)}</h2><span class="muted" style="font-size:12px">${yrs(t.born, t.died)}</span><span class="spacer"></span><a class="lnk" style="font-size:13px" href="#/lineage/${t.id}">Lineage</a></div><div class="books">${ws.map(card).join('')}</div></section>`).join('')}</div>
     <p class="muted" id="start-none" hidden>No book matches. Try the search (⌘K) for thinkers and movements.</p>`;
   const filter = () => { const q = startQuery.toLowerCase().trim(); let any = false; main.querySelectorAll('.shelf').forEach((sh) => { let n = 0; sh.querySelectorAll('.book').forEach((b) => { const on = !q || b.dataset.q.includes(q); b.hidden = !on; n += on; }); sh.hidden = !n; any ||= n > 0; }); $('#start-none').hidden = any; };
-  $('#start-q').oninput = (e) => { startQuery = e.target.value; filter(); };
+  wireSearch('start-q', (v) => { startQuery = v; filter(); });
   filter();
 }
 

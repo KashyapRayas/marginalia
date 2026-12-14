@@ -1711,5 +1711,193 @@
    "chapter": 4
   },
   "expect_label": "ch. 4"
+ },
+ {
+  "link": "what-is-art--baumgarten--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Baumgarten founded"
+  ],
+  "expect": {
+   "chapter": 2
+  },
+  "expect_label": "ch. 2"
+ },
+ {
+  "link": "what-is-art--baumgarten--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "founder of .sthetics, Baumgarten"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--fichte--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Fichte \\(1762",
+   "beautiful"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--descent-of-man--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "According to Charles Darwin",
+   "Descent of Man"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "twilight--carlyle--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "life of Thomas Carlyle",
+   "farce"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 12
+  },
+  "expect_label": "Skirmishes, §12"
+ },
+ {
+  "link": "twilight--carlyle--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "after the manner of Carlyle",
+   "great man"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 44
+  },
+  "expect_label": "Skirmishes, §44"
+ },
+ {
+  "link": "bge--carlyle--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Carlyle",
+   "muddle-head"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 252
+  },
+  "expect_label": "Ch. VIII, §252"
+ },
+ {
+  "link": "twilight--darwin--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Anti-Darwin",
+   "struggle for existence"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 14
+  },
+  "expect_label": "Skirmishes, §14"
+ },
+ {
+  "link": "untimely--darwin--references",
+  "kind": "text",
+  "text": "pg5652",
+  "all": [
+   "extols Darwin",
+   "benefactors"
+  ],
+  "expect": {
+   "chapter": "DAVID STRAUSS",
+   "section": 7
+  },
+  "expect_label": "\"David Strauss\", §7"
+ },
+ {
+  "link": "crime-punishment--darwin--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "Darwinian theory",
+   "Lebeziatnikov|Pyotr Petrovitch"
+  ],
+  "expect": {
+   "part": 5,
+   "chapter": 1
+  },
+  "expect_label": "Part V, ch. 1"
+ },
+ {
+  "link": "crime-punishment--fourier--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "system of Fourier",
+   "Pyotr Petrovitch"
+  ],
+  "expect": {
+   "part": 5,
+   "chapter": 1
+  },
+  "expect_label": "Part V, ch. 1"
+ },
+ {
+  "link": "birth-tragedy--aristotle--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Never since Aristotle",
+   "tragic effect"
+  ],
+  "expect": {
+   "section": 22
+  },
+  "expect_label": "§22"
+ },
+ {
+  "link": "twilight--aristotle--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "misunderstood not only by Aristotle"
+  ],
+  "expect": {
+   "chapter": "THINGS I OWE",
+   "section": 5
+  },
+  "expect_label": "\"Things I Owe to the Ancients\", §5"
+ },
+ {
+  "link": "twilight--aristotle--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "this is how Aristotle understood it",
+   "terror and pity"
+  ],
+  "expect": {
+   "chapter": "THINGS I OWE",
+   "section": 5
+  },
+  "expect_label": "\"Things I Owe to the Ancients\", §5"
  }
 ]

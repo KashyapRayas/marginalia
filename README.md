@@ -4,7 +4,7 @@ A checked reading map of philosophy and literature. For any book in it, Marginal
 
 The site is **static and read-only**: no forms, no editing. Claude adds records and checks them, and the site shows exactly how each reference was checked. To add something, ask Claude in chat.
 
-As of the last build: 71 thinkers, 85 works, 13 movements and 126 references. 73 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
+As of the last build: 76 thinkers, 86 works, 13 movements and 137 references. 84 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
 
 ```bash
 npm run build         # writes dist/index.html: one self-contained file that opens from disk
@@ -20,8 +20,8 @@ No dependencies. Node 20 or later.
 ## Views
 
 - **Start here**: one shelf per thinker, the quickest way into a book.
-- **Lineage**: a thinker in the centre. *Read before* lists what their books reference; *Read after* lists later works that answer them.
-- **Timeline**: lifespans and works on a time axis. Select a work to draw its references. Names stay pinned while the chart scrolls.
+- **Lineage**: a thinker in the centre (Dostoevsky by default). *Read before* lists what their books reference; *Read after* lists later works that answer them. Switch thinkers with the searchable picker, which also finds a thinker by the title of one of their books and filters by century of birth.
+- **Timeline**: lifespans and works on a time axis. It opens on Dostoevsky and draws the references of all his works; pick another thinker, or narrow to one work with the chips above the chart or by clicking a dot. Names stay pinned while the chart scrolls.
 - **Catalog**: sortable, filterable tables of works, thinkers and movements.
 - **Work page**: overview, key points, a ranked **Read before this** list, a chapter map of where each reference comes up, and every reference with its evidence.
 - **Sources & method**: every source, its reliability tier, and the rules behind each status.
@@ -69,8 +69,9 @@ The catalog grows breadth-first, one ring at a time, as recorded in `data/fronti
 | 6 | Kierkegaard and Hegel: Sophocles |
 | 7 | Tolstoy and Chekhov: Khomyakov, Garrison, Adin Ballou, Chelčický, Shakespeare, Maupassant |
 | 8 | Plato and the idealists: Plato, Schelling, Emerson, Herbert Spencer, Eduard von Hartmann |
+| 9 | The aestheticians, Carlyle and Darwin: Aristotle, Baumgarten, Fichte, Carlyle, Darwin |
 
-Next: Fichte and the Romantics (Fichte, Baumgarten, Carlyle, Darwin, Aristotle).
+Next: Hume, Mill and the English evolutionists (Malthus, John Stuart Mill, Hume, Locke, Grant Allen, Joseph de Maistre).
 
 ## Adding to it
 
