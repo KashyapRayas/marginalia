@@ -97,11 +97,11 @@ The catalog grows breadth-first, one ring at a time, as recorded in `data/fronti
 
 Next: new public-domain texts for works the catalog already holds (Dead Souls, A Hero of Our Time, The House of the Dead, The World as Will and Idea, The Joyful Wisdom). Every registered text has now been read for the names it discusses.
 
-## Contributing
+## Forking and contributing
 
-Issues and pull requests are welcome. Additions can be proposed in a PR or filed as an issue with the work, the reference, where you think it appears, and a source.
+This is a personal project, open-sourced under the MIT license so you can fork it, adapt it, or build your own reading map from it. You do not need to contribute back, and pull requests aren't expected. The owner maintains this catalog directly and handles any incoming PRs personally.
 
-Contributions follow `CLAUDE.md` and the same evidence rules the site enforces:
+If you do want to understand or reuse the catalog's rules, they follow `CLAUDE.md` and the same evidence rules the site enforces:
 
 1. Add records through `lib/store.mjs` (or `node cli.mjs add`), so `data/changelog.jsonl` logs every change with a note.
 2. Give every reference a locator and at least one check or source.
