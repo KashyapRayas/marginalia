@@ -1,0 +1,27 @@
+// Ring 21 of the expansion: the figures The Birth of Tragedy (pg51356) discusses at length but did
+// not yet link (Socrates, Sophocles, Plato, Schiller, Goethe, Kant, and Shakespeare's Hamlet), and Paul,
+// whom The Antichrist (pg19322) makes the inventor of Christianity as a church. Paul is the one new
+// thinker. Every link gets a text check in data/checks.json.
+import { loadDb, upsert } from '../lib/store.mjs';
+const NOTE = 'Ring 21 (The Birth of Tragedy\'s Greeks and Germans, and Paul in The Antichrist)';
+const on = '2026-12-14';
+const thinkers = [
+  { id: 'paul-the-apostle', name: 'Paul the Apostle', born: 5, died: 64, origin: 'Tarsus (Cilicia)', summary: 'Jew of Tarsus and Pharisee who persecuted the first Christians, then after a vision of the risen Jesus became the leading missionary to the gentiles. His letters, the oldest writings in the New Testament, shaped Christian teaching on sin, grace, faith and resurrection. Dates approximate.' },
+];
+const link = (id, from, to, locator, claim, src) => ({ id, from, to, type: 'references', locator, claim, sources: [{ source: `text-${src}`, locator }], added_by: 'claude', added_at: on });
+const BT = 'nietzsche-birth-tragedy', AC = 'nietzsche-antichrist';
+const links = [
+  link('birth-tragedy--socrates--references', BT, 'socrates', '§§12–15; §18', 'Nietzsche makes Socrates the new demon who spoke through Euripides, and the clash of the Dionysian and the Socratic the rock on which Greek tragedy was wrecked. Euripides was the poet of "aesthetic Socratism", the parallel to the Socratic "to be good everything must be known". Socrates found that the famous men of Athens worked only by instinct; in him, whose daimonion only dissuades, instinct becomes the critic and consciousness the creator. The dying Socrates became the new ideal of Greek youth, and he is the type of the theoretical man, the archetype of modern Alexandrine culture.', BT),
+  link('birth-tragedy--sophocles--references', BT, 'sophocles', '§9', 'Nietzsche reads Sophocles\' Oedipus as the noble man who, for all his wisdom, is destined to error and misery, yet whose suffering works a healing magic on those around him: the noble man does not sin, and his acts found a new world on the ruins of the old. He sets this glory of passivity against the glory of activity in Aeschylus\' Prometheus.', BT),
+  link('birth-tragedy--plato--references', BT, 'plato', '§§13–14', 'Nietzsche has the young tragic poet Plato burn his poems to follow Socrates, after whose death he fell at the feet of the new ideal. Plato condemned tragedy as the imitation of a phantom, yet his dialogue, a mixture of every form and style, became the boat in which the shipwrecked older poetry saved itself and the prototype of the novel, with poetry now serving dialectic as its handmaid.', BT),
+  link('birth-tragedy--schiller--references', BT, 'schiller', '§5; §7', 'Nietzsche cites Schiller\'s report that a musical mood came before the poetical idea when he wrote, as evidence for the lyrist\'s tie to music, and takes from the preface to The Bride of Messina the view of the chorus as a living wall that guards tragedy\'s ideal domain from reality and declares war on naturalism in art.', BT),
+  link('birth-tragedy--goethe--references', BT, 'goethe', '§9; §20', 'Nietzsche says the young Goethe, in the defiant words of his Prometheus, spelled out what Aeschylus as a poet only let us guess, and quotes the stanza. Later he grants Goethe, Schiller and Winckelmann the noblest German effort to learn from the Greeks, though even they could not force the enchanted gate to the Hellenic magic mountain.', BT),
+  link('birth-tragedy--hamlet--references', BT, 'shakespeare-hamlet', '§7; §17', 'Nietzsche likens the Dionysian man to Hamlet: both have looked into the true nature of things and are loath to act, since action can change nothing in the eternal nature of things. Knowledge kills action, which needs the veil of illusion, and that, he says, is Hamlet\'s lesson. In §17 he notes that Hamlet talks more superficially than he acts.', BT),
+  link('birth-tragedy--kant--references', BT, 'kant', '§18', 'Nietzsche credits Kant and Schopenhauer with the hardest victory, over the optimism hidden in logic on which modern culture rests: where it treated space, time and causality as unconditioned laws, Kant showed that they only raise appearance to the highest reality and so make knowledge of the essence of things impossible. With this, Nietzsche says, a tragic culture begins, in which wisdom takes the place of science.', BT),
+  link('antichrist--paul--references', AC, 'paul-the-apostle', '§42; §58', 'Nietzsche makes Paul the opposite of the bearer of glad tidings: a genius of hatred who nailed the Saviour to his own cross, falsified the history of Israel and of Christianity\'s beginnings, moved the centre of gravity of Jesus\' life to the lie of the resurrection, and invented the immortality of the soul and the judgment as tools of priestly power. In §58 Paul, the Chandala hatred of Rome, appears just when Epicurus had won over the best minds of Rome, and sees how the little Christian sect, under the symbol of God on the cross, could fuse every hidden sedition in the empire into one immense power.', AC),
+];
+const db = await loadDb();
+const has = (c, id) => db[c].some((r) => r.id === id);
+for (const t of thinkers) if (!has('thinkers', t.id)) await upsert('thinkers', t, { note: NOTE });
+for (const l of links) if (!has('links', l.id)) await upsert('links', l, { note: NOTE });
+console.log('ring 21 applied');

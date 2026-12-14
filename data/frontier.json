@@ -326,10 +326,25 @@
       "note": "No new thinkers: 31 references from Nietzsche’s books to thinkers already in the catalog. Twilight of the Idols: Goethe (“Skirmishes”, §49–51), Schopenhauer (§21–22), Rousseau (§48), Kant (“Reason” in Philosophy, §6), Renan (§2) and George Eliot (§5). The Genealogy of Morals: Wagner, Schopenhauer and Kant on the ascetic ideal and on beauty (Third Essay, §2–7), Spinoza on the sting of conscience (Second Essay, §15), Luther (Third Essay, §22) and Plato as the enemy of art (§25). The Antichrist: Kant (§10–12), Luther and the Renaissance (§61), Epicurus (§30, §58), Schopenhauer on pity (§7) and Descartes’s animal machines (§14). Beyond Good and Evil: Wagner’s Mastersingers overture (§240, §256), Schopenhauer on the will (§19, §186), Plato and Socrates on instinct and reason (§7, §190–191), Epicurus’s joke on the Platonists (§7), Descartes and the soul (§54), Goethe and Napoleon (§244) and Renan’s piety (§48). The Untimely Meditations: Wagner (“Richard Wagner in Bayreuth”), the three images of man of Rousseau, Goethe and Schopenhauer (“Schopenhauer as Educator”, §4), Kant (§3), Plato on the philosopher and the state (§8) and Hegel’s history (“On the Use and Abuse of History”, §8). Every link is confirmed in a public-domain translation at the place it cites. Not added: in Twilight, Wagner, Schiller, Hegel, Heine, Spinoza, Victor Hugo (passing mentions or lists) and Raphael (a few lines in §9); Goethe in the Genealogy (scattered remarks); David Strauss (one sentence in The Antichrist, §28) and Leibniz (in passing, §10); in Beyond Good and Evil, Rousseau and Byron (an epoch list in §245) and Voltaire, Hegel and Luther (single mentions); in the Untimely Meditations, Voltaire (“David Strauss”, §9–10 is about Strauss’s admiration for him) and Schiller (passing); Schleiermacher and Leibniz (passing everywhere)."
     },
     {
-      "label": "The Birth of Tragedy’s Greeks and Germans, and the last names in the registered texts",
+      "label": "The Birth of Tragedy’s Greeks and Germans, and Paul in The Antichrist",
+      "state": "done",
+      "thinkers": [
+        "paul-the-apostle",
+        "socrates",
+        "sophocles",
+        "plato",
+        "schiller",
+        "goethe",
+        "kant",
+        "shakespeare"
+      ],
+      "note": "Added Paul the Apostle, and eight references. From The Birth of Tragedy: Socrates, the new demon who spoke through Euripides, whose “aesthetic Socratism”, daimonion and dying became the end of tragedy and the type of the theoretical man (§§12–15, §18); Sophocles’ Oedipus as the noble man who does not sin (§9); Plato, who burned his poems to follow Socrates and whose dialogue became the prototype of the novel (§§13–14); Schiller’s musical mood and his preface to The Bride of Messina on the chorus as a living wall (§5, §7); Goethe’s Prometheus and his, Schiller’s and Winckelmann’s effort to learn from the Greeks (§9, §20); Hamlet as the Dionysian man who has seen too deep to act (§7, §17); and Kant’s victory over the optimism hidden in logic (§18). From The Antichrist: Paul as the genius of hatred who turned the glad tidings into a church of priestly power (§42, §58). Every link is confirmed in a public-domain translation at the place it cites; Paul’s Wikidata entry matched on its approximate dates (c. 5 – c. 64). Not added: Lessing (one sentence in §15 on the search for truth), Heraclitus (single comparisons in §19 and §24), Luther’s chorale (a few lines in §23), Shakespeare beside Beethoven in §22, and Winckelmann (named with Goethe and Schiller in §20); Paul in Feuerbach, who cites his letters as scripture rather than discussing him."
+    },
+    {
+      "label": "The novelists’ remaining references: Tolstoy, Turgenev and Dostoevsky",
       "state": "next",
       "thinkers": [],
-      "note": "Queued: The Birth of Tragedy, which does not yet link Socrates, Sophocles, Plato, Schiller, Goethe or Lessing though it discusses them at length; Paul in The Antichrist (§42ff., a new thinker). After that: War and Peace (Chateaubriand, Metternich), What Is Art? (Milton, Musset, Chopin, Bach) and Fathers and Sons (Liebig), where the text discusses them and not only names them."
+      "note": "Queued: names the novels and What Is Art? discuss and do not yet link. What Is Art?: Schopenhauer, Goethe, Pushkin and Raphael where Tolstoy argues with them, and Milton, Musset, Chopin and Bach. Fathers and Children: Pushkin and Büchner’s Stoff und Kraft, which Arkady gives his father in place of Pushkin. War and Peace: Chateaubriand and Metternich. Dostoevsky: Pushkin in The Brothers Karamazov, Schiller in Crime and Punishment, Shakespeare in Demons. Only where the text discusses them, not where it lists them."
     }
   ]
 }

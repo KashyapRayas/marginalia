@@ -5978,5 +5978,254 @@
    "section": 8
   },
   "expect_label": "\"On the Use and Abuse of History\", §8"
+ },
+ {
+  "link": "birth-tragedy--socrates--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "new-born demon, called _?Socrates",
+   "Dionysian and the Socratic",
+   "wrecked"
+  ],
+  "expect": {
+   "section": 12
+  },
+  "expect_label": "§12"
+ },
+ {
+  "link": "birth-tragedy--socrates--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "parallel to the Socratic .to be good everything must be known",
+   "poet of .sthetic Socratism"
+  ],
+  "expect": {
+   "section": 12
+  },
+  "expect_label": "§12"
+ },
+ {
+  "link": "birth-tragedy--socrates--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "key to the character of Socrates",
+   "daimonion",
+   "dissuades"
+  ],
+  "expect": {
+   "section": 13
+  },
+  "expect_label": "§13"
+ },
+ {
+  "link": "birth-tragedy--socrates--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "dying Socrates_? became the new ideal"
+  ],
+  "expect": {
+   "section": 13
+  },
+  "expect_label": "§13"
+ },
+ {
+  "link": "birth-tragedy--socrates--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "type of the _?theoretical man"
+  ],
+  "expect": {
+   "section": 15
+  },
+  "expect_label": "§15"
+ },
+ {
+  "link": "birth-tragedy--socrates--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "archetype and progenitor is Socrates",
+   "Alexandrine culture"
+  ],
+  "expect": {
+   "section": 18
+  },
+  "expect_label": "§18"
+ },
+ {
+  "link": "birth-tragedy--sophocles--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "understood by Sophocles as the noble man",
+   "noble man does not sin"
+  ],
+  "expect": {
+   "section": 9
+  },
+  "expect_label": "§9"
+ },
+ {
+  "link": "birth-tragedy--plato--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "typical Hellenic youth, Plato, prostrated himself"
+  ],
+  "expect": {
+   "section": 13
+  },
+  "expect_label": "§13"
+ },
+ {
+  "link": "birth-tragedy--plato--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "tragic poet Plato first of all burned his poems"
+  ],
+  "expect": {
+   "section": 14
+  },
+  "expect_label": "§14"
+ },
+ {
+  "link": "birth-tragedy--plato--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Platonic dialogue was as it were the boat",
+   "prototype of the _?novel",
+   "ancilla"
+  ],
+  "expect": {
+   "section": 14
+  },
+  "expect_label": "§14"
+ },
+ {
+  "link": "birth-tragedy--schiller--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "_?Schiller_? has enlightened us concerning his poetic procedure",
+   "musical mood"
+  ],
+  "expect": {
+   "section": 5
+  },
+  "expect_label": "§5"
+ },
+ {
+  "link": "birth-tragedy--schiller--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Preface to his Bride of Messina",
+   "living wall"
+  ],
+  "expect": {
+   "section": 7
+  },
+  "expect_label": "§7"
+ },
+ {
+  "link": "birth-tragedy--goethe--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "youthful Goethe succeeded in disclosing",
+   "Prometheus"
+  ],
+  "expect": {
+   "section": 9
+  },
+  "expect_label": "§9"
+ },
+ {
+  "link": "birth-tragedy--goethe--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "efforts of Goethe, Schiller, and Winkelmann",
+   "enchanted gate"
+  ],
+  "expect": {
+   "section": 20
+  },
+  "expect_label": "§20"
+ },
+ {
+  "link": "birth-tragedy--hamlet--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Dionysian man may be said to resemble Hamlet",
+   "eternal nature of things",
+   "veil of illusion"
+  ],
+  "expect": {
+   "section": 7
+  },
+  "expect_label": "§7"
+ },
+ {
+  "link": "birth-tragedy--hamlet--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "whose Hamlet, for instance",
+   "superficially than he acts"
+  ],
+  "expect": {
+   "section": 17
+  },
+  "expect_label": "§17"
+ },
+ {
+  "link": "birth-tragedy--kant--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "courage and wisdom of _?Kant_? and _?Schopenhauer",
+   "victory over the optimism",
+   "tragic culture"
+  ],
+  "expect": {
+   "section": 18
+  },
+  "expect_label": "§18"
+ },
+ {
+  "link": "antichrist--paul--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "In Paul is incarnated the very opposite",
+   "genius for hatred",
+   "immortality of the soul"
+  ],
+  "expect": {
+   "section": 42
+  },
+  "expect_label": "§42"
+ },
+ {
+  "link": "antichrist--paul--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "Paul, the Chandala hatred of Rome",
+   "world conflagration"
+  ],
+  "expect": {
+   "section": 58
+  },
+  "expect_label": "§58"
  }
 ]

@@ -228,6 +228,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "antichrist--paul--references",
+    "from": "nietzsche-antichrist",
+    "to": "paul-the-apostle",
+    "type": "references",
+    "locator": "§42; §58",
+    "claim": "Nietzsche makes Paul the opposite of the bearer of glad tidings: a genius of hatred who nailed the Saviour to his own cross, falsified the history of Israel and of Christianity's beginnings, moved the centre of gravity of Jesus' life to the lie of the resurrection, and invented the immortality of the soul and the judgment as tools of priestly power. In §58 Paul, the Chandala hatred of Rome, appears just when Epicurus had won over the best minds of Rome, and sees how the little Christian sect, under the symbol of God on the cross, could fuse every hidden sedition in the empire into one immense power.",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§42; §58"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "antichrist--petronius--references",
     "from": "nietzsche-antichrist",
     "to": "petronius",
@@ -1092,6 +1108,38 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "birth-tragedy--goethe--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "goethe",
+    "type": "references",
+    "locator": "§9; §20",
+    "claim": "Nietzsche says the young Goethe, in the defiant words of his Prometheus, spelled out what Aeschylus as a poet only let us guess, and quotes the stanza. Later he grants Goethe, Schiller and Winckelmann the noblest German effort to learn from the Greeks, though even they could not force the enchanted gate to the Hellenic magic mountain.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§9; §20"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--hamlet--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "shakespeare-hamlet",
+    "type": "references",
+    "locator": "§7; §17",
+    "claim": "Nietzsche likens the Dionysian man to Hamlet: both have looked into the true nature of things and are loath to act, since action can change nothing in the eternal nature of things. Knowledge kills action, which needs the veil of illusion, and that, he says, is Hamlet's lesson. In §17 he notes that Hamlet talks more superficially than he acts.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§7; §17"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "birth-tragedy--homer--references",
     "from": "nietzsche-birth-tragedy",
     "to": "homer",
@@ -1108,6 +1156,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "birth-tragedy--kant--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "kant",
+    "type": "references",
+    "locator": "§18",
+    "claim": "Nietzsche credits Kant and Schopenhauer with the hardest victory, over the optimism hidden in logic on which modern culture rests: where it treated space, time and causality as unconditioned laws, Kant showed that they only raise appearance to the highest reality and so make knowledge of the essence of things impossible. With this, Nietzsche says, a tragic culture begins, in which wisdom takes the place of science.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§18"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "birth-tragedy--pindar--references",
     "from": "nietzsche-birth-tragedy",
     "to": "pindar",
@@ -1118,6 +1182,70 @@
       {
         "source": "text-nietzsche-birth-tragedy",
         "locator": "§6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--plato--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "plato",
+    "type": "references",
+    "locator": "§§13–14",
+    "claim": "Nietzsche has the young tragic poet Plato burn his poems to follow Socrates, after whose death he fell at the feet of the new ideal. Plato condemned tragedy as the imitation of a phantom, yet his dialogue, a mixture of every form and style, became the boat in which the shipwrecked older poetry saved itself and the prototype of the novel, with poetry now serving dialectic as its handmaid.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§§13–14"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--schiller--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "schiller",
+    "type": "references",
+    "locator": "§5; §7",
+    "claim": "Nietzsche cites Schiller's report that a musical mood came before the poetical idea when he wrote, as evidence for the lyrist's tie to music, and takes from the preface to The Bride of Messina the view of the chorus as a living wall that guards tragedy's ideal domain from reality and declares war on naturalism in art.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§5; §7"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--socrates--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "socrates",
+    "type": "references",
+    "locator": "§§12–15; §18",
+    "claim": "Nietzsche makes Socrates the new demon who spoke through Euripides, and the clash of the Dionysian and the Socratic the rock on which Greek tragedy was wrecked. Euripides was the poet of \"aesthetic Socratism\", the parallel to the Socratic \"to be good everything must be known\". Socrates found that the famous men of Athens worked only by instinct; in him, whose daimonion only dissuades, instinct becomes the critic and consciousness the creator. The dying Socrates became the new ideal of Greek youth, and he is the type of the theoretical man, the archetype of modern Alexandrine culture.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§§12–15; §18"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--sophocles--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "sophocles",
+    "type": "references",
+    "locator": "§9",
+    "claim": "Nietzsche reads Sophocles' Oedipus as the noble man who, for all his wisdom, is destined to error and misery, yet whose suffering works a healing magic on those around him: the noble man does not sin, and his acts found a new world on the ruins of the old. He sets this glory of passivity against the glory of activity in Aeschylus' Prometheus.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§9"
       }
     ],
     "added_by": "claude",

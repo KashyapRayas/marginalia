@@ -749,3 +749,13 @@
 {"at":"2026-12-14T14:37:26.298Z","by":"claude","action":"create","collection":"links","id":"untimely--kant--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
 {"at":"2026-12-14T14:37:26.306Z","by":"claude","action":"create","collection":"links","id":"untimely--plato--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
 {"at":"2026-12-14T14:37:26.313Z","by":"claude","action":"create","collection":"links","id":"untimely--hegel--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:43:14.935Z","by":"claude","action":"create","collection":"thinkers","id":"paul-the-apostle","note":"Ring 21 (The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist)"}
+{"at":"2026-12-14T14:43:14.945Z","by":"claude","action":"create","collection":"links","id":"birth-tragedy--socrates--references","note":"Ring 21 (The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist)"}
+{"at":"2026-12-14T14:43:14.956Z","by":"claude","action":"create","collection":"links","id":"birth-tragedy--sophocles--references","note":"Ring 21 (The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist)"}
+{"at":"2026-12-14T14:43:14.967Z","by":"claude","action":"create","collection":"links","id":"birth-tragedy--plato--references","note":"Ring 21 (The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist)"}
+{"at":"2026-12-14T14:43:14.976Z","by":"claude","action":"create","collection":"links","id":"birth-tragedy--schiller--references","note":"Ring 21 (The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist)"}
+{"at":"2026-12-14T14:43:14.986Z","by":"claude","action":"create","collection":"links","id":"birth-tragedy--goethe--references","note":"Ring 21 (The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist)"}
+{"at":"2026-12-14T14:43:14.994Z","by":"claude","action":"create","collection":"links","id":"birth-tragedy--hamlet--references","note":"Ring 21 (The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist)"}
+{"at":"2026-12-14T14:43:15.004Z","by":"claude","action":"create","collection":"links","id":"birth-tragedy--kant--references","note":"Ring 21 (The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist)"}
+{"at":"2026-12-14T14:43:15.012Z","by":"claude","action":"create","collection":"links","id":"antichrist--paul--references","note":"Ring 21 (The Birth of Tragedy's Greeks and Germans, and Paul in The Antichrist)"}
+{"at":"2026-12-14T14:43:18.526Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"paul-the-apostle"}

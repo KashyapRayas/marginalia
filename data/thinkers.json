@@ -1140,6 +1140,15 @@
     "wikidata": "Q62596"
   },
   {
+    "id": "paul-the-apostle",
+    "name": "Paul the Apostle",
+    "born": 5,
+    "died": 64,
+    "origin": "Tarsus (Cilicia)",
+    "summary": "Jew of Tarsus and Pharisee who persecuted the first Christians, then after a vision of the risen Jesus became the leading missionary to the gentiles. His letters, the oldest writings in the New Testament, shaped Christian teaching on sin, grace, faith and resurrection. Dates approximate.",
+    "wikidata": "Q9200"
+  },
+  {
     "id": "petronius",
     "name": "Petronius",
     "born": 27,

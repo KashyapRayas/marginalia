@@ -12083,5 +12083,501 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 453,
+    "link": "birth-tragedy--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "new-born demon, called _?Socrates",
+      "Dionysian and the Socratic",
+      "wrecked"
+    ],
+    "expected": "§12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§12",
+        "excerpt": "… the deity that spoke through him was neither Dionysus nor Apollo, but an altogether  new-born demon, called _Socrates._ This is the new antithesis: the Dionysian and the Socratic, and the art-work of Greek tragedy was wrecked on it. What …",
+        "where": {
+          "section": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 454,
+    "link": "birth-tragedy--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "parallel to the Socratic .to be good everything must be known",
+      "poet of .sthetic Socratism"
+    ],
+    "expected": "§12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§12",
+        "excerpt": "… that \"to be beautiful everything must be known\" is, as I have said, the  parallel to the Socratic \"to be good everything must be known.\" Accordingly we may regard Euripides as the poet of æsthetic Socratism. Socrates, however, was …",
+        "where": {
+          "section": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 455,
+    "link": "birth-tragedy--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "key to the character of Socrates",
+      "daimonion",
+      "dissuades"
+    ],
+    "expected": "§13",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§13",
+        "excerpt": "A  key to the character of Socrates is presented to us by the surprising phenomenon designated as the \"daimonion\" of Socrates. In special circumstances, when his gigantic intellect began to stagger, he got a secure support in the utterances …",
+        "where": {
+          "section": 13
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 456,
+    "link": "birth-tragedy--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "dying Socrates_? became the new ideal"
+    ],
+    "expected": "§13",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§13",
+        "excerpt": "… on the benches and the floor, to dream of Socrates, the true eroticist. _The  dying Socrates_ became the new ideal of the noble Greek youths,--an ideal they had never yet beheld,--and above all, the typical Hellenic youth, Plato, prostrated …",
+        "where": {
+          "section": 13
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 457,
+    "link": "birth-tragedy--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "type of the _?theoretical man"
+    ],
+    "expected": "§15",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§15",
+        "excerpt": "… suffice to recognise in him the type of an unheard-of form of existence, the  type of the _theoretical man,_ with regard to whose meaning and purpose it will be our next task to attain an insight. Like the artist, …",
+        "where": {
+          "section": 15
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 458,
+    "link": "birth-tragedy--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "archetype and progenitor is Socrates",
+      "Alexandrine culture"
+    ],
+    "expected": "§18",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§18",
+        "excerpt": "… potent means of knowledge, and labouring in the service of science, of whom the  archetype and progenitor is Socrates. All our educational methods have originally this ideal in view: every other form of existence must struggle onwards wearisomely beside …",
+        "where": {
+          "section": 18
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 459,
+    "link": "birth-tragedy--sophocles--references",
+    "kind": "text",
+    "patterns": [
+      "understood by Sophocles as the noble man",
+      "noble man does not sin"
+    ],
+    "expected": "§9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§9",
+        "excerpt": "The most sorrowful figure of the Greek stage, the hapless _Œdipus,_ was  understood by Sophocles as the noble man, who in spite of his wisdom was destined to error and misery, but nevertheless through his extraordinary sufferings ultimately exerted …",
+        "where": {
+          "section": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 460,
+    "link": "birth-tragedy--plato--references",
+    "kind": "text",
+    "patterns": [
+      "typical Hellenic youth, Plato, prostrated himself"
+    ],
+    "expected": "§13",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§13",
+        "excerpt": "… of the noble Greek youths,--an ideal they had never yet beheld,--and above all, the  typical Hellenic youth, Plato, prostrated himself before this scene with all the fervent devotion of his visionary soul.",
+        "where": {
+          "section": 13
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 461,
+    "link": "birth-tragedy--plato--references",
+    "kind": "text",
+    "patterns": [
+      "tragic poet Plato first of all burned his poems"
+    ],
+    "expected": "§14",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§14",
+        "excerpt": "… abstinence and strict separation from such unphilosophical allurements; with such success that the youthful  tragic poet Plato first of all burned his poems to be able to become a scholar of Socrates. But where unconquerable native capacities bore up …",
+        "where": {
+          "section": 14
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 462,
+    "link": "birth-tragedy--plato--references",
+    "kind": "text",
+    "patterns": [
+      "Platonic dialogue was as it were the boat",
+      "prototype of the _?novel",
+      "ancilla"
+    ],
+    "expected": "§14",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§14",
+        "excerpt": "… literary picture of the \"raving Socrates\" whom they were wont to represent in life.  Platonic dialogue was as it were the boat in which the shipwrecked ancient poetry saved herself together with all her children: crowded into a narrow …",
+        "where": {
+          "section": 14
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 463,
+    "link": "birth-tragedy--schiller--references",
+    "kind": "text",
+    "patterns": [
+      "_?Schiller_? has enlightened us concerning his poetic procedure",
+      "musical mood"
+    ],
+    "expected": "§5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§5",
+        "excerpt": "_Schiller_ has enlightened us concerning his poetic procedure by a psychological observation, inexplicable to himself, yet not apparently open to any objection. He acknowledges that as the preparatory state to the act of poetising he had not perhaps before …",
+        "where": {
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 464,
+    "link": "birth-tragedy--schiller--references",
+    "kind": "text",
+    "patterns": [
+      "Preface to his Bride of Messina",
+      "living wall"
+    ],
+    "expected": "§7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§7",
+        "excerpt": "… the signification of the chorus had already been displayed by Schiller in the celebrated  Preface to his Bride of Messina, where he regarded the chorus as a living wall which tragedy draws round herself to guard her from contact …",
+        "where": {
+          "section": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 465,
+    "link": "birth-tragedy--goethe--references",
+    "kind": "text",
+    "patterns": [
+      "youthful Goethe succeeded in disclosing",
+      "Prometheus"
+    ],
+    "expected": "§9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§9",
+        "excerpt": "… as a poet he only allows us to surmise by his symbolic picture, the  youthful Goethe succeeded in disclosing to us in the daring words of his Prometheus:--",
+        "where": {
+          "section": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 466,
+    "link": "birth-tragedy--goethe--references",
+    "kind": "text",
+    "patterns": [
+      "efforts of Goethe, Schiller, and Winkelmann",
+      "enchanted gate"
+    ],
+    "expected": "§20",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§20",
+        "excerpt": "… we confidently assume that this unique praise must be accorded to the noblest intellectual  efforts of Goethe, Schiller, and Winkelmann, it will certainly have to be added that since their time, and subsequently to the more immediate influences of …",
+        "where": {
+          "section": 20
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 467,
+    "link": "birth-tragedy--hamlet--references",
+    "kind": "text",
+    "patterns": [
+      "Dionysian man may be said to resemble Hamlet",
+      "eternal nature of things",
+      "veil of illusion"
+    ],
+    "expected": "§7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§7",
+        "excerpt": "… an ascetic will-paralysing mood is the fruit of these states. In this sense the  Dionysian man may be said to resemble Hamlet: both have for once seen into the true nature of things,--they have _perceived,_ but they are loath …",
+        "where": {
+          "section": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 468,
+    "link": "birth-tragedy--hamlet--references",
+    "kind": "text",
+    "patterns": [
+      "whose Hamlet, for instance",
+      "superficially than he acts"
+    ],
+    "expected": "§17",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§17",
+        "excerpt": "… himself can put into words and concepts: the same being also observed in Shakespeare,  whose Hamlet, for instance, in an analogous manner talks more superficially than he acts, so that the previously mentioned lesson of Hamlet is to be …",
+        "where": {
+          "section": 17
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 469,
+    "link": "birth-tragedy--kant--references",
+    "kind": "text",
+    "patterns": [
+      "courage and wisdom of _?Kant_? and _?Schopenhauer",
+      "victory over the optimism",
+      "tragic culture"
+    ],
+    "expected": "§18",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§18",
+        "excerpt": "… of causality, to be able to fathom the innermost essence of things. The extraordinary  courage and wisdom of _Kant_ and _Schopenhauer_ have succeeded in gaining the most, difficult, victory, the victory over the optimism hidden in the essence of …",
+        "where": {
+          "section": 18
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 470,
+    "link": "antichrist--paul--references",
+    "kind": "text",
+    "patterns": [
+      "In Paul is incarnated the very opposite",
+      "genius for hatred",
+      "immortality of the soul"
+    ],
+    "expected": "§42",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§42",
+        "excerpt": "… upon the heels of the \"glad tidings\" came the worst imaginable: those of Paul.  In Paul is incarnated the very opposite of the \"bearer of glad tidings\"; he represents the genius for hatred, the vision of hatred, the relentless …",
+        "where": {
+          "section": 42
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 471,
+    "link": "antichrist--paul--references",
+    "kind": "text",
+    "patterns": [
+      "Paul, the Chandala hatred of Rome",
+      "world conflagration"
+    ],
+    "expected": "§58",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§58",
+        "excerpt": "… _salvation_.--Epicurus had triumphed, and every respectable intellect in Rome was Epicurean--_when Paul appeared_ ...  Paul, the Chandala hatred of Rome, of \"the world,\" in the flesh and inspired by genius--the Jew, the _eternal_ Jew _par excellence_.... What he saw …",
+        "where": {
+          "section": 58
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]
