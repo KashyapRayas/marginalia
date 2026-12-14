@@ -4,7 +4,7 @@
 
 Marginalia is an open-source, checked reading map of philosophy and literature. Pick a book and it shows what that book refers to, where in the book each reference comes up, and which of those earlier works are worth reading first.
 
-It started with Dostoevsky and grows outward in rings: what he read and argued with, who answered him, and then their sources in turn. The catalog now covers 174 thinkers, 101 works, 13 movements and 364 references, from Homer and Plato to Tolstoy, Nietzsche and beyond.
+It maps a broad span of philosophy and the literature around it: what each major work read, argued with, answered, or drew on, and which earlier sources matter most. The catalog now covers 174 thinkers, 101 works, 13 movements and 364 references, from Homer and Plato to Tolstoy, Nietzsche and beyond.
 
 Every reference ships with its evidence, and the site shows exactly how it was checked.
 
@@ -15,8 +15,8 @@ Every reference ships with its evidence, and the site shows exactly how it was c
 ## What's in it
 
 - **Start here** — one shelf per thinker, the quickest way into a book.
-- **Lineage** — a thinker in the centre (Dostoevsky by default). *Read before* lists what their books reference; *Read after* lists later works that answer them. Search by thinker, book title, or century of birth.
-- **Timeline** — lifespans and works on a time axis, opening on Dostoevsky and his references. Narrow to one work with the chips or by clicking a dot.
+- **Lineage** — a thinker in the centre. *Read before* lists what their books reference; *Read after* lists later works that answer them. Search by thinker, book title, or century of birth.
+- **Timeline** — lifespans and works on a time axis, with that thinker's references drawn in. Narrow to one work with the chips or by clicking a dot.
 - **Catalog** — sortable, filterable tables of works, thinkers and movements.
 - **Work pages** — overview, key points, a ranked **Read before this** list, a chapter map of where each reference comes up, and every reference with its evidence.
 - **Sources & method** — every source, its reliability tier, and the rules behind each status.
@@ -117,7 +117,7 @@ data/                    thinkers, works, movements, sources, links (.json)
 data/texts.json          public-domain editions and how to split them into chapters
 data/checks.json         what to look for, per reference
 data/verifications.json  results of the last run, with excerpts
-data/frontier.json       expansion order (rings outward from Dostoevsky)
+data/frontier.json       expansion order (rings outward through the catalog)
 data/changelog.jsonl     every change, by whom, with a note
 lib/schema.mjs           field rules, link types, tiers, status, validator
 lib/store.mjs            reads and writes data/, refuses changes that add errors, logs them
