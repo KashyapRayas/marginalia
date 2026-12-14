@@ -4247,5 +4247,158 @@
    "section": 3
   },
   "expect_label": "\"Schopenhauer as Educator\", §3"
+ },
+ {
+  "link": "what-is-art--robbers--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "_The Robbers_ by Schiller",
+   "highest art"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--tale-of-two-cities--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "_The Tale of Two Cities_",
+   "Dickens"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--christmas-carol--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "_The Christmas Carol_",
+   "highest art"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--uncle-toms-cabin--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "_Uncle Tom.s Cabin_",
+   "highest art"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--house-of-the-dead--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Dostoievsky.s works",
+   "House of Death"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--adam-bede--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "_Adam Bede_ by George Eliot"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--don-quixote--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "_Don Quixote_",
+   "good universal art"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--pickwick--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "_The Pickwick Papers_ by Dickens",
+   "David Copperfield"
+  ],
+  "expect": {
+   "chapter": 16
+  },
+  "expect_label": "ch. 16"
+ },
+ {
+  "link": "what-is-art--verlaine--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "The poet Verlaine",
+   "Art poétique"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "what-is-art--verlaine--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "De la musique avant toute chose"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "what-is-art--mallarme--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Mallarmé",
+   "charm of poetry lies in our having to guess its meaning"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "what-is-art--mallarme--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "toujours énigme en po.sie"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
  }
 ]

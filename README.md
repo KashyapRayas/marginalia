@@ -4,7 +4,7 @@ A checked reading map of philosophy and literature. For any book in it, Marginal
 
 The site is **static and read-only**: no forms, no editing. Claude adds records and checks them, and the site shows exactly how each reference was checked. To add something, ask Claude in chat.
 
-As of the last build: 145 thinkers, 96 works, 13 movements and 266 references. 213 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
+As of the last build: 149 thinkers, 101 works, 13 movements and 276 references. 223 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
 
 ```bash
 npm run build         # writes dist/index.html: one self-contained file that opens from disk
@@ -77,8 +77,9 @@ The catalog grows breadth-first, one ring at a time, as recorded in `data/fronti
 | 14 | Dostoevsky's remaining references: Raphael, Luther, Kepler, Newton, Napoleon, Byron, Ryleyev, Claude Bernard, Vogt, Moleschott |
 | 15 | Nietzsche's Greeks and Romans: Homer, Archilochus, Theognis, Pindar, Aeschylus, Euripides, Aristophanes, Thucydides, Sallust, Horace, Petronius, Plutarch |
 | 16 | Composers, and Nietzsche's remaining moderns: Machiavelli, Bacon, Hobbes, Lessing, Mozart, Beethoven, Hölderlin, Mendelssohn, Schumann |
+| 17 | Tolstoy's canon in What Is Art?: Harriet Beecher Stowe, George Eliot, Mallarmé, Verlaine |
 
-Next: Tolstoy's and Chekhov's remaining references.
+Next: Tolstoy's and Chekhov's remaining references (the aestheticians of What Is Art?, the non-resistance writers, Diogenes, Montesquieu).
 
 ## Adding to it
 

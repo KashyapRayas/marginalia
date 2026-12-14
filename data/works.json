@@ -368,6 +368,18 @@
     ]
   },
   {
+    "id": "dickens-christmas-carol",
+    "title": "A Christmas Carol",
+    "author": "dickens",
+    "year": 1843,
+    "form": "novella",
+    "overview": "The miser Ebenezer Scrooge is visited on Christmas Eve by the ghost of his partner Marley and by three spirits, of Christmas past, present and yet to come, and wakes a generous man.",
+    "key_points": [
+      "Published in December 1843.",
+      "Scrooge sees his clerk Bob Cratchit's family, and the sick child Tiny Tim."
+    ]
+  },
+  {
     "id": "dickens-pickwick",
     "title": "The Pickwick Papers",
     "author": "dickens",
@@ -378,6 +390,18 @@
     "key_points": [
       "Innocent goodness made comic.",
       "A good man exposed to a cynical world."
+    ]
+  },
+  {
+    "id": "dickens-tale-of-two-cities",
+    "title": "A Tale of Two Cities",
+    "author": "dickens",
+    "year": 1859,
+    "form": "novel",
+    "overview": "Set in London and Paris before and during the French Revolution. Charles Darnay, a French aristocrat who has renounced his family, is condemned in Paris, and the dissolute lawyer Sydney Carton, who looks like him, takes his place at the guillotine.",
+    "key_points": [
+      "Published in weekly parts in 1859 in Dickens's magazine All the Year Round.",
+      "It opens: \"It was the best of times, it was the worst of times\"."
     ]
   },
   {
@@ -423,6 +447,19 @@
         "source": "letter-maikov-1870",
         "locator": "9 (21) Oct 1870"
       }
+    ]
+  },
+  {
+    "id": "dostoevsky-house-of-the-dead",
+    "title": "The House of the Dead",
+    "original_title": "Записки из Мёртвого дома",
+    "author": "dostoevsky",
+    "year": 1862,
+    "form": "novel",
+    "overview": "The memoirs of a nobleman serving ten years of penal servitude in Siberia for killing his wife. The narrator is invented; the prison and its convicts come from Dostoevsky's own four years in the Omsk prison camp after the Petrashevsky affair.",
+    "key_points": [
+      "Serialized from 1860 and published as a book in 1862.",
+      "Also translated as Notes from a Dead House and Memoirs from the House of Death."
     ]
   },
   {
@@ -526,6 +563,18 @@
       {
         "source": "frank-stir"
       }
+    ]
+  },
+  {
+    "id": "eliot-adam-bede",
+    "title": "Adam Bede",
+    "author": "george-eliot",
+    "year": 1859,
+    "form": "novel",
+    "overview": "In an English village in 1799, the carpenter Adam Bede loves Hetty Sorrel, who is seduced by the young squire Arthur Donnithorne. Condemned for killing her baby, she is reprieved at the last moment and transported. The Methodist preacher Dinah Morris stands by her in prison.",
+    "key_points": [
+      "George Eliot's first full-length novel.",
+      "Dinah Morris is a woman preacher among the Methodists."
     ]
   },
   {
@@ -1343,6 +1392,18 @@
       {
         "source": "sep-stirner"
       }
+    ]
+  },
+  {
+    "id": "stowe-uncle-toms-cabin",
+    "title": "Uncle Tom's Cabin",
+    "author": "harriet-beecher-stowe",
+    "year": 1852,
+    "form": "novel",
+    "overview": "The enslaved Tom is sold away from his family and passes through kind and cruel masters, keeping his Christian faith until he is beaten to death on Simon Legree's plantation. Eliza escapes north with her child across the frozen Ohio River.",
+    "key_points": [
+      "First serialized in 1851–52 in the antislavery paper The National Era.",
+      "The best-selling novel of the nineteenth century."
     ]
   },
   {

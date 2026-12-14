@@ -605,3 +605,26 @@
 {"at":"2026-12-14T13:56:59.084Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"mendelssohn"}
 {"at":"2026-12-14T13:57:00.780Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"mozart"}
 {"at":"2026-12-14T13:57:02.471Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"schumann"}
+{"at":"2026-12-14T14:00:20.959Z","by":"claude","action":"create","collection":"thinkers","id":"harriet-beecher-stowe","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:20.967Z","by":"claude","action":"create","collection":"thinkers","id":"george-eliot","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:20.977Z","by":"claude","action":"create","collection":"thinkers","id":"mallarme","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:20.986Z","by":"claude","action":"create","collection":"thinkers","id":"verlaine","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:20.993Z","by":"claude","action":"create","collection":"works","id":"dickens-christmas-carol","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.001Z","by":"claude","action":"create","collection":"works","id":"stowe-uncle-toms-cabin","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.010Z","by":"claude","action":"create","collection":"works","id":"eliot-adam-bede","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.017Z","by":"claude","action":"create","collection":"works","id":"dickens-tale-of-two-cities","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.024Z","by":"claude","action":"create","collection":"works","id":"dostoevsky-house-of-the-dead","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.032Z","by":"claude","action":"create","collection":"links","id":"what-is-art--robbers--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.041Z","by":"claude","action":"create","collection":"links","id":"what-is-art--tale-of-two-cities--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.048Z","by":"claude","action":"create","collection":"links","id":"what-is-art--christmas-carol--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.056Z","by":"claude","action":"create","collection":"links","id":"what-is-art--uncle-toms-cabin--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.063Z","by":"claude","action":"create","collection":"links","id":"what-is-art--house-of-the-dead--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.071Z","by":"claude","action":"create","collection":"links","id":"what-is-art--adam-bede--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.081Z","by":"claude","action":"create","collection":"links","id":"what-is-art--don-quixote--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.090Z","by":"claude","action":"create","collection":"links","id":"what-is-art--pickwick--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.097Z","by":"claude","action":"create","collection":"links","id":"what-is-art--verlaine--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:21.104Z","by":"claude","action":"create","collection":"links","id":"what-is-art--mallarme--references","note":"Ring 17 (Tolstoy's canon in What Is Art?)"}
+{"at":"2026-12-14T14:00:29.304Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"george-eliot"}
+{"at":"2026-12-14T14:00:30.969Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"harriet-beecher-stowe"}
+{"at":"2026-12-14T14:00:32.636Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"mallarme"}
+{"at":"2026-12-14T14:00:34.262Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"verlaine"}

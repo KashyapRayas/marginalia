@@ -440,6 +440,15 @@
     "wikidata": "Q360155"
   },
   {
+    "id": "george-eliot",
+    "name": "George Eliot",
+    "born": 1819,
+    "died": 1880,
+    "origin": "England",
+    "summary": "English novelist, the pen name of Mary Ann Evans, author of Adam Bede and Middlemarch. She translated Strauss's Life of Jesus and Feuerbach's Essence of Christianity into English.",
+    "wikidata": "Q131333"
+  },
+  {
     "id": "george-sand",
     "name": "George Sand",
     "born": 1804,
@@ -495,6 +504,15 @@
     "origin": "France",
     "summary": "French philosopher and poet who saw art and morality as the expansion of life itself rather than duty or disinterested pleasure. He died at thirty-three.",
     "wikidata": "Q707490"
+  },
+  {
+    "id": "harriet-beecher-stowe",
+    "name": "Harriet Beecher Stowe",
+    "born": 1811,
+    "died": 1896,
+    "origin": "Connecticut",
+    "summary": "American writer and abolitionist whose novel Uncle Tom's Cabin (1852) turned many Northern readers against slavery.",
+    "wikidata": "Q102513"
   },
   {
     "id": "hegel",
@@ -784,6 +802,15 @@
     "origin": "Florence",
     "summary": "Florentine diplomat and political writer. The Prince advises a ruler on winning and keeping power without the moral pieties of earlier advice books.",
     "wikidata": "Q1399"
+  },
+  {
+    "id": "mallarme",
+    "name": "Stéphane Mallarmé",
+    "born": 1842,
+    "died": 1898,
+    "origin": "Paris",
+    "summary": "French Symbolist poet whose difficult, allusive verse holds that poetry should suggest rather than name.",
+    "wikidata": "Q767"
   },
   {
     "id": "malthus",
@@ -1328,6 +1355,15 @@
     "origin": "Russia",
     "summary": "Lyric poet and diplomat, a Slavophile in politics, whose short metaphysical poems were championed by Nekrasov and later by the Symbolists.",
     "wikidata": "Q37217"
+  },
+  {
+    "id": "verlaine",
+    "name": "Paul Verlaine",
+    "born": 1844,
+    "died": 1896,
+    "origin": "Metz",
+    "summary": "French poet of the Symbolist generation, known for the musical vagueness of his verse and for a turbulent life that included his affair with Rimbaud.",
+    "wikidata": "Q755"
   },
   {
     "id": "victor-hugo",

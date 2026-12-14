@@ -8706,5 +8706,314 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 330,
+    "link": "what-is-art--robbers--references",
+    "kind": "text",
+    "patterns": [
+      "_The Robbers_ by Schiller",
+      "highest art"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… the higher, positive, and of the lower, negative kind), in literature I should name  _The Robbers_ by Schiller: Victor Hugo’s _Les Pauvres Gens_ and _Les Misérables_: the novels and stories of Dickens—_The Tale of Two Cities_, _The Christmas Carol_, …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 331,
+    "link": "what-is-art--tale-of-two-cities--references",
+    "kind": "text",
+    "patterns": [
+      "_The Tale of Two Cities_",
+      "Dickens"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… Schiller: Victor Hugo’s _Les Pauvres Gens_ and _Les Misérables_: the novels and stories of Dickens— _The Tale of Two Cities_, _The Christmas Carol_, _The Chimes_, and others: _Uncle Tom’s Cabin_: Dostoievsky’s works—especially his _Memoirs from the House of Death_: and …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 332,
+    "link": "what-is-art--christmas-carol--references",
+    "kind": "text",
+    "patterns": [
+      "_The Christmas Carol_",
+      "highest art"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… Gens_ and _Les Misérables_: the novels and stories of Dickens—_The Tale of Two Cities_,  _The Christmas Carol_, _The Chimes_, and others: _Uncle Tom’s Cabin_: Dostoievsky’s works—especially his _Memoirs from the House of Death_: and _Adam Bede_ by George Eliot.",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 333,
+    "link": "what-is-art--uncle-toms-cabin--references",
+    "kind": "text",
+    "patterns": [
+      "_Uncle Tom.s Cabin_",
+      "highest art"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… stories of Dickens—_The Tale of Two Cities_, _The Christmas Carol_, _The Chimes_, and others:  _Uncle Tom’s Cabin_: Dostoievsky’s works—especially his _Memoirs from the House of Death_: and _Adam Bede_ by George Eliot.",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 334,
+    "link": "what-is-art--house-of-the-dead--references",
+    "kind": "text",
+    "patterns": [
+      "Dostoievsky.s works",
+      "House of Death"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… Tale of Two Cities_, _The Christmas Carol_, _The Chimes_, and others: _Uncle Tom’s Cabin_:  Dostoievsky’s works—especially his _Memoirs from the House of Death_: and _Adam Bede_ by George Eliot.",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 335,
+    "link": "what-is-art--adam-bede--references",
+    "kind": "text",
+    "patterns": [
+      "_Adam Bede_ by George Eliot"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… others: _Uncle Tom’s Cabin_: Dostoievsky’s works—especially his _Memoirs from the House of Death_: and  _Adam Bede_ by George Eliot.",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 336,
+    "link": "what-is-art--don-quixote--references",
+    "kind": "text",
+    "patterns": [
+      "_Don Quixote_",
+      "good universal art"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… works which by their inner contents might be assigned to this class (such as  _Don Quixote_, Molière’s comedies, _David Copperfield_ and _The Pickwick Papers_ by Dickens, Gogol’s and Pushkin’s tales, and some things of Maupassant’s), these works are for …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 337,
+    "link": "what-is-art--pickwick--references",
+    "kind": "text",
+    "patterns": [
+      "_The Pickwick Papers_ by Dickens",
+      "David Copperfield"
+    ],
+    "expected": "ch. 16",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 16",
+        "excerpt": "… be assigned to this class (such as _Don Quixote_, Molière’s comedies, _David Copperfield_ and  _The Pickwick Papers_ by Dickens, Gogol’s and Pushkin’s tales, and some things of Maupassant’s), these works are for the most part—from the exceptional nature of …",
+        "where": {
+          "chapter": 16
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 338,
+    "link": "what-is-art--verlaine--references",
+    "kind": "text",
+    "patterns": [
+      "The poet Verlaine",
+      "Art poétique"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "The poet Verlaine (who followed next after Baudelaire, and was also esteemed great) even wrote an “_Art poétique_,” in which he advises this style of composition:—",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 339,
+    "link": "what-is-art--verlaine--references",
+    "kind": "text",
+    "patterns": [
+      "De la musique avant toute chose"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "_ De la musique avant toute chose, Et pour cela préfère l’Impair Plus vague et plus soluble dans l’air, Sans rien en lui qui pèse ou qui pose._",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 340,
+    "link": "what-is-art--mallarme--references",
+    "kind": "text",
+    "patterns": [
+      "Mallarmé",
+      "charm of poetry lies in our having to guess its meaning"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "After these two comes  Mallarmé, considered the most important of the young poets, and he plainly says that the charm of poetry lies in our having to guess its meaning—that in poetry there should always be a puzzle:—",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 341,
+    "link": "what-is-art--mallarme--references",
+    "kind": "text",
+    "patterns": [
+      "toujours énigme en po.sie"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "… a malentendu, il faut remettre les choses à leur place. Il doit y avoir  toujours énigme en poèsie, et c’est le but de la littérature, il n’y en a pas d’autre,—d’évoquer les objets._—“_Enquête sur l’évolution littéraire_,” Jules Huret, pp. …",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

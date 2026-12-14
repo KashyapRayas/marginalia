@@ -4094,6 +4094,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--adam-bede--references",
+    "from": "tolstoy-what-is-art",
+    "to": "eliot-adam-bede",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy names George Eliot's Adam Bede among his modern examples of the highest art, the art that flows from love of God and man.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--baumgarten--references",
     "from": "tolstoy-what-is-art",
     "to": "baumgarten",
@@ -4126,6 +4142,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--christmas-carol--references",
+    "from": "tolstoy-what-is-art",
+    "to": "dickens-christmas-carol",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy names A Christmas Carol among his modern examples of the highest art, the art that flows from love of God and man.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--descent-of-man--references",
     "from": "tolstoy-what-is-art",
     "to": "darwin-descent-of-man",
@@ -4136,6 +4168,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--don-quixote--references",
+    "from": "tolstoy-what-is-art",
+    "to": "cervantes-don-quixote",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy names Don Quixote among the few works that might count as good universal art, though he finds even these comprehensible mainly to their own circle.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
       }
     ],
     "added_by": "claude",
@@ -4206,6 +4254,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--house-of-the-dead--references",
+    "from": "tolstoy-what-is-art",
+    "to": "dostoevsky-house-of-the-dead",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy names Dostoevsky's works, \"especially his Memoirs from the House of Death\", among his modern examples of the highest art, the art that flows from love of God and man.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--kant--references",
     "from": "tolstoy-what-is-art",
     "to": "kant",
@@ -4232,6 +4296,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--mallarme--references",
+    "from": "tolstoy-what-is-art",
+    "to": "mallarme",
+    "type": "references",
+    "locator": "ch. 10",
+    "claim": "Tolstoy quotes Mallarmé's view that the charm of poetry lies in guessing its meaning, so that there should always be an enigma in poetry.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 10"
       }
     ],
     "added_by": "claude",
@@ -4334,6 +4414,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--pickwick--references",
+    "from": "tolstoy-what-is-art",
+    "to": "dickens-pickwick",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy names The Pickwick Papers, with David Copperfield, among the few works that might count as good universal art, though he finds even these comprehensible mainly to their own circle.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--republic--references",
     "from": "tolstoy-what-is-art",
     "to": "plato-republic",
@@ -4344,6 +4440,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--robbers--references",
+    "from": "tolstoy-what-is-art",
+    "to": "schiller-robbers",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy names Schiller's The Robbers first among his modern examples of the highest art, the art that flows from love of God and man.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
       }
     ],
     "added_by": "claude",
@@ -4376,6 +4488,54 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 3; ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--tale-of-two-cities--references",
+    "from": "tolstoy-what-is-art",
+    "to": "dickens-tale-of-two-cities",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy names A Tale of Two Cities, with Dickens's Christmas stories, among his modern examples of the highest art, the art that flows from love of God and man.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--uncle-toms-cabin--references",
+    "from": "tolstoy-what-is-art",
+    "to": "stowe-uncle-toms-cabin",
+    "type": "references",
+    "locator": "ch. 16",
+    "claim": "Tolstoy names Uncle Tom's Cabin among his modern examples of the highest art, the art that flows from love of God and man.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--verlaine--references",
+    "from": "tolstoy-what-is-art",
+    "to": "verlaine",
+    "type": "references",
+    "locator": "ch. 10",
+    "claim": "Tolstoy quotes Verlaine's \"Art poétique\", which asks for music above all and for verse where the vague joins the precise, as a recipe for obscure poetry.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 10"
       }
     ],
     "added_by": "claude",
