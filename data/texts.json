@@ -768,5 +768,99 @@
     "re": "^([IVXL]+)$"
    }
   ]
+ },
+ {
+  "id": "pg38427",
+  "work": "schopenhauer-world-will",
+  "title": "The World as Will and Idea, vol. 1 (Books I–IV)",
+  "translator": "R. B. Haldane and J. Kemp",
+  "url": "https://www.gutenberg.org/cache/epub/38427/pg38427.txt",
+  "page": "https://www.gutenberg.org/ebooks/38427",
+  "start": {
+   "re": "^PREFACE TO THE FIRST EDITION\\.$",
+   "nth": 1
+  },
+  "end": {
+   "re": "^FOOTNOTES$",
+   "nth": 1
+  },
+  "insert": [
+   {
+    "re": "^We know that _multiplicity_ in general is necessarily conditioned by space",
+    "text": "§ 25. "
+   }
+  ],
+  "levels": [
+   {
+    "name": "book",
+    "re": "^(FIRST|SECOND|THIRD|FOURTH) BOOK\\. THE WORLD AS (?:IDEA|WILL)\\.$"
+   },
+   {
+    "name": "section",
+    "re": "^§ (\\d+)\\. ",
+    "rest": true
+   },
+   {
+    "name": "preface",
+    "re": "^(PREFACE TO THE (?:FIRST|SECOND) EDITION)\\.$",
+    "label": true,
+    "prefix": ""
+   }
+  ],
+  "aliases": {
+   "PREFACE TO THE FIRST EDITION": "Preface to the first edition",
+   "PREFACE TO THE SECOND EDITION": "Preface to the second edition"
+  }
+ },
+ {
+  "id": "pg4280",
+  "work": "kant-critique-pure-reason",
+  "title": "The Critique of Pure Reason",
+  "translator": "J. M. D. Meiklejohn",
+  "url": "https://www.gutenberg.org/cache/epub/4280/pg4280.txt",
+  "page": "https://www.gutenberg.org/ebooks/4280",
+  "start": {
+   "re": "^\\s*PREFACE TO THE FIRST EDITION 1781\\s*$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "division",
+    "label": true,
+    "prefix": "",
+    "re": "^(PREFACE TO THE FIRST EDITION|PREFACE TO THE SECOND EDITION|Introduction|FIRST PART\\. TRANSCENDENTAL ÆSTHETIC|INTRODUCTION\\. Idea of a Transcendental Logic|FIRST DIVISION\\. TRANSCENDENTAL LOGIC\\. TRANSCENDENTAL ANALYTIC|TRANSCENDENTAL DIALECTIC|II\\. Transcendental Doctrine of Method)(?: 1781| 1787|\\.|\\. § 1)?$"
+   },
+   {
+    "name": "book",
+    "re": "^(?:TRANSCENDENTAL DIALECTIC—)?BOOK (I|II)(?:\\.|—|$)"
+   },
+   {
+    "name": "appendix",
+    "label": true,
+    "prefix": "",
+    "re": "^(APPENDIX)(?:\\.|$)"
+   },
+   {
+    "name": "chapter",
+    "re": "^Chapter ([IV]+)\\b"
+   },
+   {
+    "name": "section",
+    "prefix": "sec. ",
+    "re": "^(?:(?:SECTION|Section) |(?=[IVX]+\\. (?:Of the difference between Pure|The Human Intellect|Philosophy stands in need|Of the Difference Between Analytical|In all Theoretical Sciences|The Universal Problem|Idea and Division of a Particular|Of Logic in General|Of Transcendental Logic|Of the Division of General Logic|Of the Division of Transcendental Logic|Of Transcendental Illusory|Of Pure Reason as the Seat)))([IVX]+)\\b"
+   }
+  ],
+  "aliases": {
+   "PREFACE TO THE FIRST EDITION": "Preface to the first edition (1781)",
+   "PREFACE TO THE SECOND EDITION": "Preface to the second edition (1787)",
+   "Introduction": "Introduction",
+   "FIRST PART. TRANSCENDENTAL ÆSTHETIC": "Transcendental Aesthetic",
+   "INTRODUCTION. Idea of a Transcendental Logic": "Transcendental Logic, Introduction",
+   "FIRST DIVISION. TRANSCENDENTAL LOGIC. TRANSCENDENTAL ANALYTIC": "Transcendental Analytic",
+   "TRANSCENDENTAL DIALECTIC": "Transcendental Dialectic",
+   "II. Transcendental Doctrine of Method": "Doctrine of Method",
+   "APPENDIX": "Appendix"
+  },
+  "no_map": true
  }
 ]
