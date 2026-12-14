@@ -1,9 +1,26 @@
 {
   "name": "marginalia",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
+  "license": "MIT",
   "type": "module",
-  "description": "Marginalia: a checked reading map of philosophy and literature.",
+  "description": "A checked, open-source reading map of philosophy and literature: what each book references, where it comes up, and what to read first.",
+  "homepage": "https://kashyaprayas.github.io/marginalia/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KashyapRayas/marginalia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KashyapRayas/marginalia/issues"
+  },
+  "keywords": [
+    "reading-map",
+    "philosophy",
+    "literature",
+    "dostoevsky",
+    "public-domain",
+    "verification"
+  ],
   "scripts": {
     "start": "node server.mjs",
     "check": "NODE_USE_ENV_PROXY=1 node cli.mjs validate",
