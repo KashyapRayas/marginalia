@@ -48,6 +48,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "anna-karenina--spencer--references",
+    "from": "tolstoy-anna-karenina",
+    "to": "spencer",
+    "type": "references",
+    "locator": "Part III, ch. 28; Part VIII, ch. 14",
+    "claim": "When Levin says schools cannot cure the peasants' poverty, Sviazhsky tells him that, though he dislikes Spencer, he agrees with him that education follows prosperity. In Part VIII Levin tells Katavasov he has not finished reading Spencer and no longer needs him.",
+    "sources": [
+      {
+        "source": "text-tolstoy-anna-karenina",
+        "locator": "Part III, ch. 28; Part VIII, ch. 14"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "anna-karenina--symposium--references",
     "from": "tolstoy-anna-karenina",
     "to": "plato-symposium",
@@ -2531,6 +2547,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "kingdom-of-god--claretie--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "jules-claretie",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy quotes the academician Jules Claretie's letter, which calls universal peace the fairest of dreams but leaves the frontier to the soldiers, among the views of those who hold war necessary.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "kingdom-of-god--darwin--references",
     "from": "tolstoy-kingdom-of-god",
     "to": "darwin",
@@ -2541,6 +2573,70 @@
       {
         "source": "text-tolstoy-kingdom-of-god",
         "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--doucet--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "camille-doucet",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy quotes the academician Camille Doucet's letter to the Revue des Revues, which deplores war but likens it to duelling, a custom no one has managed to abolish, and sums it up: honor requires men to fight, and the interests of nations require them to destroy each other.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--du-camp--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "maxime-du-camp",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy sets out Maxime Du Camp's proposals for making war harder to begin (a yearly diplomatic congress, a delay and a plebiscite before any declaration) as an example of those who treat war as an accident that outward measures can prevent.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--dymond--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "dymond",
+    "type": "references",
+    "locator": "ch. 1",
+    "claim": "Tolstoy praises Dymond's little-known book On War for treating the practical question of military service, and quotes its answer to the Christian conscript: humbly but steadfastly refuse to serve.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--farrar--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "farrar",
+    "type": "references",
+    "locator": "ch. 2",
+    "claim": "Tolstoy takes Farrar's 1888 article on his book in the Forum as his example of the religious critics who discuss everything except its main point, the command not to resist evil.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 2"
       }
     ],
     "added_by": "claude",
@@ -2585,6 +2681,70 @@
     "type": "references",
     "locator": "ch. 6",
     "claim": "Tolstoy quotes the Vicomte de Vogüé, who defends war by joining Joseph de Maistre's view of it as a divine law of redemption by sacrifice to Darwin's struggle for existence.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--musser--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "musser",
+    "type": "references",
+    "locator": "ch. 1",
+    "claim": "Tolstoy describes Musser's Non-resistance Asserted, written when the American government was conscripting men in the Civil War, and quotes its account of the non-resistant Christians who refused to bear arms.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--on-the-water--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "maupassant-on-the-water",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy quotes at length Maupassant's Sur l'eau, where from his yacht he watches soldiers drill and recoils from war, as the example of writers who see its horror clearly yet look for no way out of it.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--rod--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "edouard-rod",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy quotes Édouard Rod's despairing picture of a Europe waiting for war, and sets him beside Maupassant among the writers who see its horror yet foresee no way out.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--vogue--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "vogue",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy quotes de Vogüé's article on the military section of the 1889 Exhibition, which holds that blood is needed to unite nations, and calls those who, like him, think war beneficial on evolutionary grounds morally hideous.",
     "sources": [
       {
         "source": "text-tolstoy-kingdom-of-god",
@@ -4027,6 +4187,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "war-and-peace--montesquieu--references",
+    "from": "tolstoy-war-and-peace",
+    "to": "montesquieu",
+    "type": "references",
+    "locator": "Book VI, ch. 5",
+    "claim": "Arguing with Speransky over the privileges of the nobility, Prince Andrew calls himself an admirer of Montesquieu and of his maxim that honor is the principle of monarchies; Speransky replies that honor cannot rest on privileges that harm the service.",
+    "sources": [
+      {
+        "source": "text-tolstoy-war-and-peace",
+        "locator": "Book VI, ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "war-and-peace--social-contract--references",
     "from": "tolstoy-war-and-peace",
     "to": "rousseau-social-contract",
@@ -4053,6 +4229,22 @@
       {
         "source": "text-tolstoy-war-and-peace",
         "locator": "Book X, ch. 7; Book XIII, ch. 10; Second Epilogue, ch. 2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ward-6--diogenes--references",
+    "from": "chekhov-ward-6",
+    "to": "diogenes",
+    "type": "references",
+    "locator": "ch. 9; ch. 10",
+    "claim": "Andrey Yefimitch tells the patient Ivan Dmitritch that Diogenes in his tub was happier than all the kings of the earth. Ivan Dmitritch calls Diogenes a blockhead, and the next day says such philosophy suits warm Greece, not a Russian winter.",
+    "sources": [
+      {
+        "source": "text-chekhov-ward-6",
+        "locator": "ch. 9; ch. 10"
       }
     ],
     "added_by": "claude",
@@ -4142,6 +4334,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--burke--references",
+    "from": "tolstoy-what-is-art",
+    "to": "burke",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "Tolstoy summarizes Burke's Philosophical Inquiry into the Sublime and Beautiful, which traces the sublime to self-preservation and war, and beauty to sociability and the sex instinct.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--christmas-carol--references",
     "from": "tolstoy-what-is-art",
     "to": "dickens-christmas-carol",
@@ -4152,6 +4360,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--cousin--references",
+    "from": "tolstoy-what-is-art",
+    "to": "victor-cousin",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "Tolstoy summarizes Victor Cousin, the eclectic follower of the German idealists, for whom beauty always has a moral foundation and can be defined objectively, as variety in unity.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
       }
     ],
     "added_by": "claude",
@@ -4254,6 +4478,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--hegel--references",
+    "from": "tolstoy-what-is-art",
+    "to": "hegel",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "Tolstoy summarizes Hegel's aesthetics, in which beauty is the shining of the Idea through matter, and calls it the doctrine most people still hold, knowingly or not, though it is even cloudier and more mystical than those before it.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--house-of-the-dead--references",
     "from": "tolstoy-what-is-art",
     "to": "dostoevsky-house-of-the-dead",
@@ -4264,6 +4504,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 16"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--hutcheson--references",
+    "from": "tolstoy-what-is-art",
+    "to": "hutcheson",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "Tolstoy summarizes Hutcheson's Inquiry, for which beauty is uniformity amid variety, perceived by an inner sense that can run against the moral sense, so that beauty and goodness may part.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
       }
     ],
     "added_by": "claude",
@@ -4462,12 +4718,44 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--schasler--references",
+    "from": "tolstoy-what-is-art",
+    "to": "schasler",
+    "type": "references",
+    "locator": "ch. 2; ch. 7",
+    "claim": "Tolstoy quotes the preface of Schasler's history of aesthetics on how confused and obscure the field is, adding that Schasler's own book proves it, and disputes his claim that the fifteen centuries after Plotinus were lost to aesthetics: the Greeks, Tolstoy argues, never had such a science.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 2; ch. 7"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--schelling--references",
     "from": "tolstoy-what-is-art",
     "to": "schelling",
     "type": "references",
     "locator": "ch. 3",
     "claim": "In his survey of aesthetics Tolstoy summarises Schelling: beauty is the infinite perceived in the finite, and art unites the conscious with the unconscious.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--shaftesbury--references",
+    "from": "tolstoy-what-is-art",
+    "to": "shaftesbury",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "In his survey of aesthetics Tolstoy quotes Shaftesbury's chain from the beautiful to the harmonious, the true and the good, and gives his teaching that God is the fundamental beauty, the common source of beauty and goodness.",
     "sources": [
       {
         "source": "text-tolstoy-what-is-art",
@@ -4488,6 +4776,38 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 3; ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--sully--references",
+    "from": "tolstoy-what-is-art",
+    "to": "james-sully",
+    "type": "references",
+    "locator": "ch. 3; ch. 5",
+    "claim": "Tolstoy cites Sully's Sensation and Intuition as dismissing the idea of beauty altogether, and later finds his definition of art inexact, since it would admit conjuring tricks and gymnastics and leave out painful scenes in poetry and drama.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3; ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--taine--references",
+    "from": "tolstoy-what-is-art",
+    "to": "taine",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "Tolstoy names Taine among the recent writers who shaped French ideas of art, and gives his definition of beauty: the expression of an important idea's essential character more fully than reality expresses it.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
       }
     ],
     "added_by": "claude",
@@ -4542,6 +4862,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--veron--references",
+    "from": "tolstoy-what-is-art",
+    "to": "veron",
+    "type": "references",
+    "locator": "ch. 2; ch. 3; ch. 5",
+    "claim": "Tolstoy quotes Véron on aesthetics as the playground of metaphysicians, praises his L'Esthétique as the one reasonable and clear French treatise because it drops absolute beauty, and then finds its definition of art as expressed emotion inexact: emotion expressed without acting on others is not art.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 2; ch. 3; ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--wagner--references",
     "from": "tolstoy-what-is-art",
     "to": "wagner",
@@ -4552,6 +4888,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 13"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--winckelmann--references",
+    "from": "tolstoy-what-is-art",
+    "to": "winckelmann",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "Tolstoy summarizes Winckelmann's doctrine that the one aim of art is beauty, wholly separate from goodness, reached in ancient art, which modern art should therefore imitate.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
       }
     ],
     "added_by": "claude",

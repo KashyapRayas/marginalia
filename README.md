@@ -4,7 +4,7 @@ A checked reading map of philosophy and literature. For any book in it, Marginal
 
 The site is **static and read-only**: no forms, no editing. Claude adds records and checks them, and the site shows exactly how each reference was checked. To add something, ask Claude in chat.
 
-As of the last build: 149 thinkers, 101 works, 13 movements and 276 references. 223 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
+As of the last build: 168 thinkers, 101 works, 13 movements and 298 references. 245 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
 
 ```bash
 npm run build         # writes dist/index.html: one self-contained file that opens from disk
@@ -12,7 +12,7 @@ npm start             # rebuilds on every request and previews at http://127.0.0
 npm run verify        # reruns every automated check (needs network)
 npm run check         # validator, offline
 npm run check:online  # also checks source URLs, and dates and names against Wikidata
-npm run wikidata      # pins Wikidata ids for new thinkers, only when the years match
+npm run wikidata      # pins Wikidata ids for new thinkers: people only, when the years match
 ```
 
 No dependencies. Node 20 or later.
@@ -78,8 +78,9 @@ The catalog grows breadth-first, one ring at a time, as recorded in `data/fronti
 | 15 | Nietzsche's Greeks and Romans: Homer, Archilochus, Theognis, Pindar, Aeschylus, Euripides, Aristophanes, Thucydides, Sallust, Horace, Petronius, Plutarch |
 | 16 | Composers, and Nietzsche's remaining moderns: Machiavelli, Bacon, Hobbes, Lessing, Mozart, Beethoven, Hölderlin, Mendelssohn, Schumann |
 | 17 | Tolstoy's canon in What Is Art?: Harriet Beecher Stowe, George Eliot, Mallarmé, Verlaine |
+| 18 | Tolstoy's and Chekhov's remaining references: Diogenes, Shaftesbury, Montesquieu, Hutcheson, Winckelmann, Burke, Victor Cousin, Jonathan Dymond, Daniel Musser, Camille Doucet, Max Schasler, Maxime Du Camp, Eugène Véron, Taine, F. W. Farrar, Jules Claretie, James Sully, E.-M. de Vogüé, Édouard Rod |
 
-Next: Tolstoy's and Chekhov's remaining references (the aestheticians of What Is Art?, the non-resistance writers, Diogenes, Montesquieu).
+Next: Stirner's and Feuerbach's interlocutors (Bruno Bauer, Weitling, Moses Hess; the authorities of The Essence of Christianity).
 
 ## Adding to it
 

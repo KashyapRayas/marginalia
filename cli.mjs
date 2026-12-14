@@ -21,7 +21,7 @@ Marginalia — catalog tools
 
   node cli.mjs wikidata-find [thinkers|works] [--apply]
       Suggest Wikidata ids for records that have none. --apply pins a thinker only
-      when the Wikidata description has the same birth and death years.
+      when the hit is a person whose description or birth and death dates give the same years.
 
   node cli.mjs verify [link-id]
       Run the passage and source checks in data/checks.json; writes data/verifications.json.
@@ -152,15 +152,18 @@ async function wikidataFind() {
     for (const hit of j.search || []) console.log(`   ${hit.id}  ${hit.label} — ${c.dim(hit.description || '')}`);
     if (flag('--apply') && which === 'thinkers') {
       const yrs = (d) => (d.match(/\d{2,4}/g) || []).map(Number);
-      let hit = (j.search || []).find((h) => { const y = yrs(h.description || ''); return y.includes(r.born) && (r.died == null || y.includes(r.died)); });
+      // Only a person can be pinned: a portrait or an article about them can carry the same years
+      // in its description, so every hit must be an instance of human (P31 = Q5).
+      const ids = (j.search || []).map((h) => h.id).join('|');
+      const ent = ids ? await wikidataJson(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=claims&format=json`) : {};
+      const human = (h) => (ent.entities?.[h.id]?.claims?.P31 || []).some((cl) => cl.mainsnak?.datavalue?.value?.id === 'Q5');
+      let hit = (j.search || []).find((h) => { const y = yrs(h.description || ''); return human(h) && y.includes(r.born) && (r.died == null || y.includes(r.died)); });
       // Ancient figures carry "5th-century BCE" in the description: fall back to the birth and death
       // claims (P569, P570), matched within the precision Wikidata gives (year, decade or century).
       if (!hit && j.search?.length) {
-        const ids = j.search.map((h) => h.id).join('|');
-        const ent = await wikidataJson(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=claims&format=json`);
         // A year claim must match exactly; a decade or century claim, to within that span.
         const fits = (claims, want) => want == null || wdDates(claims).some((d) => Math.abs(d.y - want) <= d.span);
-        hit = j.search.find((h) => { const e = ent.entities?.[h.id]; return e && fits(e.claims.P569, r.born) && fits(e.claims.P570, r.died); });
+        hit = j.search.find((h) => { const e = ent.entities?.[h.id]; return e && human(h) && fits(e.claims.P569, r.born) && fits(e.claims.P570, r.died); });
         if (hit) console.log(c.dim(`   matched on birth/death claims, within Wikidata's stated precision`));
       }
       if (hit) { await upsert('thinkers', { ...r, wikidata: hit.id }, { by: 'wikidata-find' }); pinned++; console.log(c.green(`   pinned ${hit.id}`)); }

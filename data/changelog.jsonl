@@ -628,3 +628,66 @@
 {"at":"2026-12-14T14:00:30.969Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"harriet-beecher-stowe"}
 {"at":"2026-12-14T14:00:32.636Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"mallarme"}
 {"at":"2026-12-14T14:00:34.262Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"verlaine"}
+{"at":"2026-12-14T14:08:58.044Z","by":"claude","action":"create","collection":"thinkers","id":"diogenes","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.053Z","by":"claude","action":"create","collection":"thinkers","id":"shaftesbury","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.063Z","by":"claude","action":"create","collection":"thinkers","id":"montesquieu","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.072Z","by":"claude","action":"create","collection":"thinkers","id":"hutcheson","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.080Z","by":"claude","action":"create","collection":"thinkers","id":"winckelmann","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.088Z","by":"claude","action":"create","collection":"thinkers","id":"burke","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.096Z","by":"claude","action":"create","collection":"thinkers","id":"victor-cousin","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.104Z","by":"claude","action":"create","collection":"thinkers","id":"dymond","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.111Z","by":"claude","action":"create","collection":"thinkers","id":"musser","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.118Z","by":"claude","action":"create","collection":"thinkers","id":"schasler","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.126Z","by":"claude","action":"create","collection":"thinkers","id":"veron","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.134Z","by":"claude","action":"create","collection":"thinkers","id":"taine","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.141Z","by":"claude","action":"create","collection":"thinkers","id":"farrar","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.149Z","by":"claude","action":"create","collection":"thinkers","id":"james-sully","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.156Z","by":"claude","action":"create","collection":"thinkers","id":"vogue","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.164Z","by":"claude","action":"create","collection":"links","id":"what-is-art--shaftesbury--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.172Z","by":"claude","action":"create","collection":"links","id":"what-is-art--hutcheson--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.182Z","by":"claude","action":"create","collection":"links","id":"what-is-art--winckelmann--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.190Z","by":"claude","action":"create","collection":"links","id":"what-is-art--burke--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.198Z","by":"claude","action":"create","collection":"links","id":"what-is-art--hegel--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.206Z","by":"claude","action":"create","collection":"links","id":"what-is-art--cousin--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.214Z","by":"claude","action":"create","collection":"links","id":"what-is-art--taine--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.223Z","by":"claude","action":"create","collection":"links","id":"what-is-art--veron--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.230Z","by":"claude","action":"create","collection":"links","id":"what-is-art--sully--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.238Z","by":"claude","action":"create","collection":"links","id":"what-is-art--schasler--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.245Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--dymond--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.255Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--musser--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.262Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--farrar--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.269Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--on-the-water--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.276Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--vogue--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.285Z","by":"claude","action":"create","collection":"links","id":"war-and-peace--montesquieu--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.291Z","by":"claude","action":"create","collection":"links","id":"anna-karenina--spencer--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:08:58.299Z","by":"claude","action":"create","collection":"links","id":"ward-6--diogenes--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:09:20.997Z","by":"claude","action":"update","collection":"links","id":"anna-karenina--spencer--references","note":"Ring 18: narrow the Part VIII claim to what the text check confirms"}
+{"at":"2026-12-14T14:09:27.742Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"burke"}
+{"at":"2026-12-14T14:09:30.557Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"diogenes"}
+{"at":"2026-12-14T14:09:32.757Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"dymond"}
+{"at":"2026-12-14T14:09:34.408Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"farrar"}
+{"at":"2026-12-14T14:09:36.057Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"hutcheson"}
+{"at":"2026-12-14T14:09:37.677Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"james-sully"}
+{"at":"2026-12-14T14:09:39.306Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"montesquieu"}
+{"at":"2026-12-14T14:09:41.102Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"musser"}
+{"at":"2026-12-14T14:10:14.688Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"schasler"}
+{"at":"2026-12-14T14:10:16.326Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"shaftesbury"}
+{"at":"2026-12-14T14:10:17.959Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"taine"}
+{"at":"2026-12-14T14:10:19.594Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"veron"}
+{"at":"2026-12-14T14:10:21.299Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"victor-cousin"}
+{"at":"2026-12-14T14:10:22.951Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"vogue"}
+{"at":"2026-12-14T14:10:24.677Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"winckelmann"}
+{"at":"2026-12-14T14:10:58.574Z","by":"claude","action":"update","collection":"thinkers","id":"farrar","note":"Ring 18: unpin Q120064308, a portrait of Farrar that wikidata-find matched on the years in its description"}
+{"at":"2026-12-14T14:11:01.699Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"farrar"}
+{"at":"2026-12-14T14:14:51.718Z","by":"claude","action":"create","collection":"thinkers","id":"camille-doucet","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:14:51.729Z","by":"claude","action":"create","collection":"thinkers","id":"maxime-du-camp","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:14:51.738Z","by":"claude","action":"create","collection":"thinkers","id":"jules-claretie","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:14:51.748Z","by":"claude","action":"create","collection":"thinkers","id":"edouard-rod","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:14:51.757Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--du-camp--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:14:51.766Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--rod--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:14:51.774Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--doucet--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:14:51.782Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--claretie--references","note":"Ring 18 (Tolstoy's and Chekhov's remaining references)"}
+{"at":"2026-12-14T14:14:58.186Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"camille-doucet"}
+{"at":"2026-12-14T14:15:01.085Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"edouard-rod"}
+{"at":"2026-12-14T14:15:03.870Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"jules-claretie"}
+{"at":"2026-12-14T14:15:06.767Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"maxime-du-camp"}

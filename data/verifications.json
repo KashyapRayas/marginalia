@@ -9015,5 +9015,891 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 342,
+    "link": "what-is-art--shaftesbury--references",
+    "kind": "text",
+    "patterns": [
+      "According to Shaftesbury",
+      "fundamental beauty"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "According to Shaftesbury (1670-1713), “That which is beautiful is harmonious and proportionable, what is harmonious and proportionable is true, and what is at once both beautiful and true is of consequence agreeable and good.”[13] Beauty, he taught, is recognised …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 343,
+    "link": "what-is-art--hutcheson--references",
+    "kind": "text",
+    "patterns": [
+      "According to Hutcheson",
+      "uniformity amid variety",
+      "contrary to it"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "According to Hutcheson (1694-1747—“Inquiry into the Original of our Ideas of Beauty and Virtue”), the aim of art is beauty, the essence of which consists in evoking in us the perception of uniformity amid variety. In the recognition of …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 344,
+    "link": "what-is-art--winckelmann--references",
+    "kind": "text",
+    "patterns": [
+      "celebrated work of Winckelmann",
+      "independent of goodness",
+      "imitating ancient art"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "According to the  celebrated work of Winckelmann (1717-1767), the law and aim of all art is beauty only, beauty quite separated from and independent of goodness. There are three kinds of beauty:—(1) beauty of form, (2) beauty of idea, …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 345,
+    "link": "what-is-art--burke--references",
+    "kind": "text",
+    "patterns": [
+      "According to Burke",
+      "Sublime and Beautiful",
+      "source of beauty"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "According to Burke (1729-1797—“Philosophical Inquiry into the Origin of our Ideas of the Sublime and Beautiful”), the sublime and beautiful, which are the aim of art, have their origin in the promptings of self-preservation and of society. These feelings, …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 346,
+    "link": "what-is-art--hegel--references",
+    "kind": "text",
+    "patterns": [
+      "According to Hegel",
+      "shining of the Idea through matter"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "According to Hegel (1770-1831), God manifests himself in nature and in art in the form of beauty. God expresses himself in two ways: in the object and in the subject, in nature and in spirit. Beauty is the shining …",
+        "where": {
+          "chapter": 3
+        }
+      },
+      {
+        "locator": "ch. 3",
+        "excerpt": "Truth and beauty,  according to Hegel, are one and the same thing; the difference being only that truth is the Idea itself as it exists in itself, and is thinkable. The Idea, manifested externally, becomes to the apprehension not …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 347,
+    "link": "what-is-art--hegel--references",
+    "kind": "text",
+    "patterns": [
+      "doctrine of Hegel, which is held to this day",
+      "cloudy and mystical"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "After Schelling and his followers came the new æsthetic  doctrine of Hegel, which is held to this day, consciously by many, but by the majority unconsciously. This teaching is not only no clearer or better defined than the preceding …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 348,
+    "link": "what-is-art--cousin--references",
+    "kind": "text",
+    "patterns": [
+      "Cousin \\(1792",
+      "moral foundation",
+      "variety in unity"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "Cousin (1792-1867) was an eclectic, and a follower of the German idealists. According to his theory, beauty always has a moral foundation. He disputes the doctrine that art is imitation and that the beautiful is what pleases. He affirms …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 349,
+    "link": "what-is-art--taine--references",
+    "kind": "text",
+    "patterns": [
+      "According to Taine",
+      "essential characteristic"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "According to Taine (1828-1893), beauty is the manifestation of the essential characteristic of any important idea more completely than it is expressed in reality.[50]",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 350,
+    "link": "what-is-art--veron--references",
+    "kind": "text",
+    "patterns": [
+      "French writer Véron",
+      "métaphysiciens"
+    ],
+    "expected": "ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2",
+        "excerpt": "On the same subject the  French writer Véron, in the preface to his very good work on æsthetics, says, “_Il n’y a pas de science, qui ait été plus que l’esthétique livrée aux rêveries des métaphysiciens. Depuis Platon jusqu’ …",
+        "where": {
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 351,
+    "link": "what-is-art--veron--references",
+    "kind": "text",
+    "patterns": [
+      "Véron’s _L’esthétique_",
+      "reasonable and clear",
+      "absolute beauty"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "… in France up to the present time are similar in kind, but among them  Véron’s _L’esthétique_ (1878) forms an exception, being reasonable and clear. That work, though it does not give an exact definition of art, at least rids …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 352,
+    "link": "what-is-art--veron--references",
+    "kind": "text",
+    "patterns": [
+      "experimental definition \\(2\\)",
+      "\\(Véron\\)",
+      "is not art"
+    ],
+    "expected": "ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5",
+        "excerpt": "The  experimental definition (2), which makes art consist in the expression of emotions, is inexact, because a man may express his emotions by means of lines, colours, sounds, or words, and yet may not act on others by such …",
+        "where": {
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 353,
+    "link": "what-is-art--sully--references",
+    "kind": "text",
+    "patterns": [
+      "Sully in his _Sensation and Intuition",
+      "dismisses the conception of beauty"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "… finally, others again investigate the question quite independently of the conception of beauty. Thus,  Sully in his _Sensation and Intuition: Studies in Psychology and Æsthetics_ (1874), dismisses the conception of beauty altogether, art, by his definition, being the production …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 354,
+    "link": "what-is-art--sully--references",
+    "kind": "text",
+    "patterns": [
+      "third definition \\(that of Sully\\)",
+      "conjuring tricks"
+    ],
+    "expected": "ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5",
+        "excerpt": "The  third definition (that of Sully) is inexact, because in the production of objects or actions affording pleasure to the producer and a pleasant emotion to the spectators or hearers apart from personal advantage, may be included the showing …",
+        "where": {
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 355,
+    "link": "what-is-art--schasler--references",
+    "kind": "text",
+    "patterns": [
+      "German æsthetician Schasler",
+      "divergent methods"
+    ],
+    "expected": "ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2",
+        "excerpt": "This, for instance, is what the  German æsthetician Schasler says in the preface to his famous, voluminous, and detailed work on æsthetics:—",
+        "where": {
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 356,
+    "link": "what-is-art--schasler--references",
+    "kind": "text",
+    "patterns": [
+      "After Plotinus, says Schasler",
+      "lost to æsthetics",
+      "never existed"
+    ],
+    "expected": "ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 7",
+        "excerpt": "After Plotinus, says Schasler, fifteen centuries passed away during which there was not the slightest scientific interest felt for the world of beauty and art. These one and a half thousand years, says he, have been lost to æsthetics …",
+        "where": {
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 357,
+    "link": "kingdom-of-god--dymond--references",
+    "kind": "text",
+    "patterns": [
+      "gist of\\s+Dymond",
+      "steadfastly to refuse to serve"
+    ],
+    "expected": "ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1",
+        "excerpt": "… How ought a man, as a Christian, to meet this demand? This is the  gist of Dymond's answer:",
+        "where": {
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 358,
+    "link": "kingdom-of-god--musser--references",
+    "kind": "text",
+    "patterns": [
+      "Musser's book is called",
+      "Civil War",
+      "non-resistant"
+    ],
+    "expected": "ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1",
+        "excerpt": "Musser's book is called \"Non-resistance Asserted,\" or \"Kingdom of Christ and Kingdoms of this World Separated.\" This book is devoted to the same question, and was written when the American Government was exacting military service from its citizens at …",
+        "where": {
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 359,
+    "link": "kingdom-of-god--farrar--references",
+    "kind": "text",
+    "patterns": [
+      "preacher--Farrar",
+      "FORUM",
+      "1888"
+    ],
+    "expected": "ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2",
+        "excerpt": "… criticisms, I will quote the article of a well-known and ingenious English writer and  preacher--Farrar--who, like many learned theologians, is a great master of the art of circuitously evading a question. The article was published in an American journal, …",
+        "where": {
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 360,
+    "link": "kingdom-of-god--on-the-water--references",
+    "kind": "text",
+    "patterns": [
+      "writer Guy de Maupassant",
+      "yacht"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… of such an attitude to war is to be found in the celebrated French  writer Guy de Maupassant. Looking from his yacht at the drill and firing practice of the French soldiers the following reflections occur to him:",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 361,
+    "link": "kingdom-of-god--on-the-water--references",
+    "kind": "text",
+    "patterns": [
+      "Sur l'Eau",
+      "WAR WOULD BE NO MORE"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… THAT DAY WAR WOULD BE NO MORE. BUT THAT DAY WILL NEVER COME\" [Footnote: \" Sur l'Eau,\" pp. 71-80].",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 362,
+    "link": "kingdom-of-god--vogue--references",
+    "kind": "text",
+    "patterns": [
+      "academician de Vog",
+      "Exhibition of 1889"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… is the view of the most gifted of the writers of this school, the  academician de Vogüé. This is what he writes in an article on the Military Section of the Exhibition of 1889:",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 363,
+    "link": "kingdom-of-god--vogue--references",
+    "kind": "text",
+    "patterns": [
+      "like De Vog",
+      "hideous"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… is hateful and disastrous to them. They are amazing people truly, but those who,  like De Vogüé and others, who, professing the doctrine of evolution, regard war as not only inevitable, but beneficial and therefore desirable--they are terrible, hideous, …",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 364,
+    "link": "war-and-peace--montesquieu--references",
+    "kind": "text",
+    "patterns": [
+      "admirer of Montesquieu",
+      "principe des monarchies"
+    ],
+    "expected": "Book VI, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2600",
+    "source_url": "https://www.gutenberg.org/ebooks/2600",
+    "edition": "War and Peace, tr. Louise and Aylmer Maude (Project Gutenberg #2600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Book VI, ch. 5",
+        "excerpt": "“I am an  admirer of Montesquieu,” replied Prince Andrew, “and his idea that le principe des monarchies est l’honneur me paraît incontestable. Certains droits et privilèges de la noblesse me paraissent être des moyens de soutenir ce sentiment.” *",
+        "where": {
+          "book": 6,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 365,
+    "link": "anna-karenina--spencer--references",
+    "kind": "text",
+    "patterns": [
+      "agreement with Spencer",
+      "more frequent washing"
+    ],
+    "expected": "Part III, ch. 28",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 28",
+        "excerpt": "“Well, in that, at least, you’re in  agreement with Spencer, whom you dislike so much. He says, too, that education may be the consequence of greater prosperity and comfort, of more frequent washing, as he says, but not of …",
+        "where": {
+          "part": 3,
+          "chapter": 28
+        }
+      },
+      {
+        "locator": "Part III, ch. 28",
+        "excerpt": "“Well, then, I’m very glad—or the contrary, very sorry, that I’m in  agreement with Spencer; only I’ve known it a long while. Schools can do no good; what will do good is an economic organization in which the people …",
+        "where": {
+          "part": 3,
+          "chapter": 28
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 366,
+    "link": "anna-karenina--spencer--references",
+    "kind": "text",
+    "patterns": [
+      "Have you been reading Spencer",
+      "not finished reading him"
+    ],
+    "expected": "Part VIII, ch. 14",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VIII, ch. 14",
+        "excerpt": "… to a long while. Now we shall have some discussion, we’ll see to that.  Have you been reading Spencer?”",
+        "where": {
+          "part": 8,
+          "chapter": 14
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 367,
+    "link": "ward-6--diogenes--references",
+    "kind": "text",
+    "patterns": [
+      "Diogenes lived in a tub",
+      "kings of the earth",
+      "blockhead"
+    ],
+    "expected": "ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13409",
+    "source_url": "https://www.gutenberg.org/ebooks/13409",
+    "edition": "Ward No. 6 (in The Horse-Stealers and Other Stories), tr. Constance Garnett (Project Gutenberg #13409)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 9",
+        "excerpt": "… ever known. And you can possess them even though you lived behind threefold bars.  Diogenes lived in a tub, yet he was happier than all the kings of the earth.\"",
+        "where": {
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 368,
+    "link": "ward-6--diogenes--references",
+    "kind": "text",
+    "patterns": [
+      "talking of Diogenes",
+      "Greece"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13409",
+    "source_url": "https://www.gutenberg.org/ebooks/13409",
+    "edition": "Ward No. 6 (in The Horse-Stealers and Other Stories), tr. Constance Garnett (Project Gutenberg #13409)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "… here it is not suited to the climate. With whom was it I was  talking of Diogenes? Was it with you?\"",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 369,
+    "link": "kingdom-of-god--du-camp--references",
+    "kind": "text",
+    "patterns": [
+      "put forth by Maxime du Camp",
+      "diplomatic congress"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "This practical notion has been  put forth by Maxime du Camp, and his article concludes with it.",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 370,
+    "link": "kingdom-of-god--rod--references",
+    "kind": "text",
+    "patterns": [
+      "Another no less gifted writer, Edouard Rod",
+      "What is the good of doing anything"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "Another no less gifted writer, Edouard Rod, paints in still more vivid colors the cruelty and madness of the present state of things. He too only aims at presenting its tragic features, without suggesting or forseeing any issue from …",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 371,
+    "link": "kingdom-of-god--rod--references",
+    "kind": "text",
+    "patterns": [
+      "like Maupassant, Rod",
+      "horror of war"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… must know it is impossible to do it. And amazing are they too, who,  like Maupassant, Rod, and many others, see clearly all the horror of war, all the inconsistency of men not doing what is needful, right, and …",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 372,
+    "link": "kingdom-of-god--doucet--references",
+    "kind": "text",
+    "patterns": [
+      "academician Camille Doucet",
+      "REVUE DES REVUES"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "Here is what the celebrated  academician Camille Doucet writes in reply to the editor of the REVUE DES REVUES, where several letters on war were published together:",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 373,
+    "link": "kingdom-of-god--doucet--references",
+    "kind": "text",
+    "patterns": [
+      "CAMILLE DOUCET",
+      "personal honor requires men to fight"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "\"I am, dear sir, etc., \" CAMILLE DOUCET.\"",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 374,
+    "link": "kingdom-of-god--claretie--references",
+    "kind": "text",
+    "patterns": [
+      "academician, Jules Claretie",
+      "fairest of all dreams"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "The opinion of another well-known  academician, Jules Claretie, is of the same kind.",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

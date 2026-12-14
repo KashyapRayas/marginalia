@@ -268,9 +268,35 @@
     },
     {
       "label": "Tolstoy’s and Chekhov’s remaining references",
+      "state": "done",
+      "thinkers": [
+        "diogenes",
+        "shaftesbury",
+        "montesquieu",
+        "hutcheson",
+        "winckelmann",
+        "burke",
+        "victor-cousin",
+        "dymond",
+        "musser",
+        "camille-doucet",
+        "schasler",
+        "maxime-du-camp",
+        "veron",
+        "taine",
+        "farrar",
+        "jules-claretie",
+        "james-sully",
+        "vogue",
+        "edouard-rod"
+      ],
+      "note": "Added Diogenes, Shaftesbury, Montesquieu, Hutcheson, Winckelmann, Burke, Victor Cousin, Jonathan Dymond, Daniel Musser, Camille Doucet, Max Schasler, Maxime Du Camp, Eugène Véron, Taine, F. W. Farrar, Jules Claretie, James Sully, E.-M. de Vogüé and Édouard Rod. They come from What Is Art? (the survey of aesthetics in ch. 3, with Hegel now linked too; Schasler’s preface in ch. 2 and his history in ch. 7; Véron and Sully weighed again in ch. 5), The Kingdom of God Is Within You (Dymond’s On War and Musser’s Non-resistance Asserted in ch. 1; Farrar’s review in the Forum in ch. 2; in ch. 6 the writers on war: Du Camp’s proposals, Maupassant’s Sur l’eau, now linked, and Rod, Doucet, Claretie and de Vogüé), War and Peace (Prince Andrew’s Montesquieu, Book VI, ch. 5), Anna Karenina (Spencer on schools, Part III, ch. 28; Part VIII, ch. 14) and Ward No. 6 (Diogenes in his tub, ch. 9–10). Every link is confirmed in a public-domain translation at the place it cites. The queue named Farrar’s Life of Christ; Tolstoy in fact quotes Farrar’s 1888 review of his book, and the link records that. Not added: the rest of the ch. 3 survey (Sulzer, Home, Reid, Jouffroy, Lévêque, Cherbuliez and some thirty more, a sentence or two each); Knight, named only as a guide to the field; Renan in Anna Karenina, one word in Golenishtchev’s “Ivanov-Strauss-Renan attitude”; Fox and Penn, named in passing beside Dymond; Moltke, quoted only inside Maupassant. Wikidata: wikidata-find now pins only people (instance of human), after it matched a portrait of Farrar on the years in its description; all pinned thinkers were rechecked and are people."
+    },
+    {
+      "label": "Stirner’s and Feuerbach’s interlocutors",
       "state": "next",
       "thinkers": [],
-      "note": "Queued: the aestheticians Tolstoy summarizes in What Is Art? ch. 3 (Hegel, Winckelmann, Burke, Taine, Véron, Sully); the non-resistance writers in The Kingdom of God Is Within You (Dymond, Musser) and Farrar’s Life of Christ; Diogenes in Ward No. 6; Montesquieu in War and Peace; and Renan and Spencer in Anna Karenina."
+      "note": "Queued: the Young Hegelians and socialists Stirner argues with in The Ego and Its Own (Bruno Bauer, Weitling, Moses Hess, and Hegel, Proudhon and Fichte, who are in the catalog but not linked from it), and the authorities Feuerbach quotes in The Essence of Christianity (Luther, Augustine, Tertullian, Jacobi, Bayle, Spinoza). After that: the moderns Nietzsche discusses at length in books that do not yet link them (Goethe, Schopenhauer, Wagner, Kant, Rousseau), with Descartes, Leibniz and Schleiermacher; and the remaining names in War and Peace (Chateaubriand, Metternich), What Is Art? (Milton, Musset, Chopin, Bach) and Fathers and Sons (Liebig)."
     }
   ]
 }

@@ -168,6 +168,15 @@
     "wikidata": "Q435699"
   },
   {
+    "id": "burke",
+    "name": "Edmund Burke",
+    "born": 1729,
+    "died": 1797,
+    "origin": "Dublin",
+    "summary": "Irish-born statesman and political writer. Before entering Parliament he wrote A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful (1757); later he attacked the French Revolution in his Reflections (1790).",
+    "wikidata": "Q165792"
+  },
+  {
     "id": "byron",
     "name": "Lord Byron",
     "born": 1788,
@@ -184,6 +193,15 @@
     "origin": "France",
     "summary": "French utopian communist whose novel Voyage en Icarie (1840) described an ideal community. His followers, the Icarians, founded colonies in America.",
     "wikidata": "Q289478"
+  },
+  {
+    "id": "camille-doucet",
+    "name": "Camille Doucet",
+    "born": 1812,
+    "died": 1895,
+    "origin": "Paris",
+    "summary": "French playwright and poet, elected to the Académie française in 1865 and its permanent secretary from 1876.",
+    "wikidata": "Q1219520"
   },
   {
     "id": "camus",
@@ -331,6 +349,15 @@
     "wikidata": "Q448"
   },
   {
+    "id": "diogenes",
+    "name": "Diogenes of Sinope",
+    "born": -412,
+    "died": -323,
+    "origin": "Sinope",
+    "summary": "Greek Cynic philosopher who lived in deliberate poverty at Athens and Corinth, reputedly sleeping in a large jar, and mocked custom and convention. Dates approximate.",
+    "wikidata": "Q59180"
+  },
+  {
     "id": "dostoevsky",
     "name": "Fyodor Dostoevsky",
     "born": 1821,
@@ -342,6 +369,24 @@
       "pochvennichestvo"
     ],
     "wikidata": "Q991"
+  },
+  {
+    "id": "dymond",
+    "name": "Jonathan Dymond",
+    "born": 1796,
+    "died": 1828,
+    "origin": "Exeter",
+    "summary": "English Quaker writer whose Inquiry into the Accordancy of War with the Principles of Christianity (1823) argued that Christians may take no part in war.",
+    "wikidata": "Q6272998"
+  },
+  {
+    "id": "edouard-rod",
+    "name": "Édouard Rod",
+    "born": 1857,
+    "died": 1910,
+    "origin": "Nyon (Switzerland)",
+    "summary": "Swiss novelist and critic, writing in French, who turned from naturalism to moral and religious questions in novels such as Le Sens de la vie (1889).",
+    "wikidata": "Q122356"
   },
   {
     "id": "eduard-von-hartmann",
@@ -378,6 +423,15 @@
     "origin": "Athens",
     "summary": "The youngest of the three great Athenian tragedians. His plays, among them Medea, Hippolytus and the Bacchae, bring argument, everyday speech and psychological realism onto the tragic stage. Birth year approximate.",
     "wikidata": "Q48305"
+  },
+  {
+    "id": "farrar",
+    "name": "Frederic William Farrar",
+    "born": 1831,
+    "died": 1903,
+    "origin": "Bombay",
+    "summary": "English clergyman, later Dean of Canterbury, author of a popular Life of Christ (1874) and of the school story Eric, or Little by Little.",
+    "wikidata": "Q288986"
   },
   {
     "id": "feuerbach",
@@ -627,6 +681,24 @@
     "wikidata": "Q58586"
   },
   {
+    "id": "hutcheson",
+    "name": "Francis Hutcheson",
+    "born": 1694,
+    "died": 1746,
+    "origin": "Ireland (Ulster)",
+    "summary": "Irish-born philosopher who taught moral philosophy at Glasgow. His Inquiry into the Original of Our Ideas of Beauty and Virtue (1725) traced both to inner senses, and found beauty in uniformity amid variety.",
+    "wikidata": "Q316367"
+  },
+  {
+    "id": "james-sully",
+    "name": "James Sully",
+    "born": 1842,
+    "died": 1923,
+    "origin": "England",
+    "summary": "English psychologist, author of Sensation and Intuition (1874) and Outlines of Psychology, and an early student of the psychology of children.",
+    "wikidata": "Q1426993"
+  },
+  {
     "id": "jaspers",
     "name": "Karl Jaspers",
     "born": 1883,
@@ -655,6 +727,15 @@
     "origin": "Savoy",
     "summary": "Savoyard diplomat and Catholic counter-revolutionary who defended throne and altar against the French Revolution. He was Sardinia's envoy in St Petersburg from 1803 to 1817.",
     "wikidata": "Q309854"
+  },
+  {
+    "id": "jules-claretie",
+    "name": "Jules Claretie",
+    "born": 1840,
+    "died": 1913,
+    "origin": "Limoges",
+    "summary": "French novelist and journalist who ran the Comédie-Française from 1885 to 1913. Elected to the Académie française in 1888.",
+    "wikidata": "Q912271"
   },
   {
     "id": "kafka",
@@ -855,6 +936,15 @@
     "wikidata": "Q9327"
   },
   {
+    "id": "maxime-du-camp",
+    "name": "Maxime Du Camp",
+    "born": 1822,
+    "died": 1894,
+    "origin": "Paris",
+    "summary": "French writer and early photographer who travelled through Egypt and the Near East with Flaubert, and wrote a long study of the workings of Paris. Elected to the Académie française in 1880.",
+    "wikidata": "Q918268"
+  },
+  {
     "id": "mendelssohn",
     "name": "Felix Mendelssohn",
     "born": 1809,
@@ -891,6 +981,15 @@
     "wikidata": "Q41568"
   },
   {
+    "id": "montesquieu",
+    "name": "Montesquieu",
+    "born": 1689,
+    "died": 1755,
+    "origin": "France (near Bordeaux)",
+    "summary": "French political philosopher. The Spirit of the Laws (1748) relates laws to climate and custom, argues for the separation of powers, and holds that each form of government rests on a principle: virtue in republics, honor in monarchies, fear in despotisms.",
+    "wikidata": "Q15975"
+  },
+  {
     "id": "mozart",
     "name": "Wolfgang Amadeus Mozart",
     "born": 1756,
@@ -898,6 +997,15 @@
     "origin": "Salzburg",
     "summary": "Austrian composer of operas (The Marriage of Figaro, Don Giovanni, The Magic Flute), symphonies and concertos, and for later ages the model of Classical grace.",
     "wikidata": "Q254"
+  },
+  {
+    "id": "musser",
+    "name": "Daniel Musser",
+    "born": 1809,
+    "died": 1877,
+    "origin": "United States",
+    "summary": "American Mennonite minister whose Non-Resistance Asserted (1864), written during the Civil War, defended Christians who refused to bear arms.",
+    "wikidata": "Q125140912"
   },
   {
     "id": "napoleon",
@@ -1177,6 +1285,15 @@
     "wikidata": "Q9364"
   },
   {
+    "id": "schasler",
+    "name": "Max Schasler",
+    "born": 1819,
+    "died": 1903,
+    "origin": "Germany",
+    "summary": "German writer on aesthetics whose Critical History of Aesthetics (1872) surveys theories of beauty and art from the Greeks to his own day.",
+    "wikidata": "Q19249003"
+  },
+  {
     "id": "schelling",
     "name": "Friedrich Wilhelm Joseph Schelling",
     "born": 1775,
@@ -1214,6 +1331,15 @@
     "origin": "Saxony",
     "summary": "German Romantic composer and music critic, known for his piano cycles and songs. He wrote incidental music for Byron's Manfred.",
     "wikidata": "Q7351"
+  },
+  {
+    "id": "shaftesbury",
+    "name": "Anthony Ashley-Cooper, 3rd Earl of Shaftesbury",
+    "born": 1671,
+    "died": 1713,
+    "origin": "London",
+    "summary": "English moral philosopher whose Characteristicks (1711) held that a natural moral sense perceives virtue much as the eye perceives beauty, and that beauty, truth and goodness are at root one.",
+    "wikidata": "Q335112"
   },
   {
     "id": "shakespeare",
@@ -1294,6 +1420,15 @@
     "wikidata": "Q76725"
   },
   {
+    "id": "taine",
+    "name": "Hippolyte Taine",
+    "born": 1828,
+    "died": 1893,
+    "origin": "Vouziers (France)",
+    "summary": "French critic and historian who explained art and literature by race, milieu and moment. His works include a History of English Literature and The Philosophy of Art.",
+    "wikidata": "Q297726"
+  },
+  {
     "id": "theognis",
     "name": "Theognis of Megara",
     "born": -570,
@@ -1366,6 +1501,24 @@
     "wikidata": "Q755"
   },
   {
+    "id": "veron",
+    "name": "Eugène Véron",
+    "born": 1825,
+    "died": 1889,
+    "origin": "France",
+    "summary": "French writer on art whose L'Esthétique (1878) defined art as the expression of emotion rather than the pursuit of beauty.",
+    "wikidata": "Q9256118"
+  },
+  {
+    "id": "victor-cousin",
+    "name": "Victor Cousin",
+    "born": 1792,
+    "died": 1867,
+    "origin": "Paris",
+    "summary": "French philosopher and educational reformer, founder of the eclectic school, which joined Scottish common-sense philosophy to German idealism. His lectures on the True, the Beautiful and the Good were widely read.",
+    "wikidata": "Q434346"
+  },
+  {
     "id": "victor-hugo",
     "name": "Victor Hugo",
     "born": 1802,
@@ -1382,6 +1535,15 @@
     "origin": "Germany",
     "summary": "German naturalist and popular materialist, remembered for saying that the brain secretes thought as the kidneys secrete urine.",
     "wikidata": "Q76513"
+  },
+  {
+    "id": "vogue",
+    "name": "Eugène-Melchior de Vogüé",
+    "born": 1848,
+    "died": 1910,
+    "origin": "Nice",
+    "summary": "French diplomat and critic whose Le Roman russe (1886) introduced Dostoevsky, Tolstoy and Turgenev to French readers. He was elected to the Académie française in 1888.",
+    "wikidata": "Q16053"
   },
   {
     "id": "voltaire",
@@ -1403,6 +1565,15 @@
     "origin": "Germany (Saxony)",
     "summary": "German composer of the Ring cycle, Tristan and Parsifal, and author of essays on art and politics. Nietzsche's close friend in the early 1870s and, after their break, his chief target.",
     "wikidata": "Q1511"
+  },
+  {
+    "id": "winckelmann",
+    "name": "Johann Joachim Winckelmann",
+    "born": 1717,
+    "died": 1768,
+    "origin": "Stendal (Prussia)",
+    "summary": "German art historian whose History of the Art of Antiquity (1764) made Greek sculpture the model of Neoclassical taste. He was murdered in Trieste.",
+    "wikidata": "Q57280"
   },
   {
     "id": "zhukovsky",

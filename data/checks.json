@@ -4400,5 +4400,447 @@
    "chapter": 10
   },
   "expect_label": "ch. 10"
+ },
+ {
+  "link": "what-is-art--shaftesbury--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "According to Shaftesbury",
+   "fundamental beauty"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--hutcheson--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "According to Hutcheson",
+   "uniformity amid variety",
+   "contrary to it"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--winckelmann--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "celebrated work of Winckelmann",
+   "independent of goodness",
+   "imitating ancient art"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--burke--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "According to Burke",
+   "Sublime and Beautiful",
+   "source of beauty"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--hegel--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "According to Hegel",
+   "shining of the Idea through matter"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--hegel--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "doctrine of Hegel, which is held to this day",
+   "cloudy and mystical"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--cousin--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Cousin \\(1792",
+   "moral foundation",
+   "variety in unity"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--taine--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "According to Taine",
+   "essential characteristic"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--veron--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "French writer Véron",
+   "métaphysiciens"
+  ],
+  "expect": {
+   "chapter": 2
+  },
+  "expect_label": "ch. 2"
+ },
+ {
+  "link": "what-is-art--veron--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Véron’s _L’esthétique_",
+   "reasonable and clear",
+   "absolute beauty"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--veron--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "experimental definition \\(2\\)",
+   "\\(Véron\\)",
+   "is not art"
+  ],
+  "expect": {
+   "chapter": 5
+  },
+  "expect_label": "ch. 5"
+ },
+ {
+  "link": "what-is-art--sully--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Sully in his _Sensation and Intuition",
+   "dismisses the conception of beauty"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--sully--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "third definition \\(that of Sully\\)",
+   "conjuring tricks"
+  ],
+  "expect": {
+   "chapter": 5
+  },
+  "expect_label": "ch. 5"
+ },
+ {
+  "link": "what-is-art--schasler--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "German æsthetician Schasler",
+   "divergent methods"
+  ],
+  "expect": {
+   "chapter": 2
+  },
+  "expect_label": "ch. 2"
+ },
+ {
+  "link": "what-is-art--schasler--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "After Plotinus, says Schasler",
+   "lost to æsthetics",
+   "never existed"
+  ],
+  "expect": {
+   "chapter": 7
+  },
+  "expect_label": "ch. 7"
+ },
+ {
+  "link": "kingdom-of-god--dymond--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "gist of\\s+Dymond",
+   "steadfastly to refuse to serve"
+  ],
+  "expect": {
+   "chapter": 1
+  },
+  "expect_label": "ch. 1"
+ },
+ {
+  "link": "kingdom-of-god--musser--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "Musser's book is called",
+   "Civil War",
+   "non-resistant"
+  ],
+  "expect": {
+   "chapter": 1
+  },
+  "expect_label": "ch. 1"
+ },
+ {
+  "link": "kingdom-of-god--farrar--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "preacher--Farrar",
+   "FORUM",
+   "1888"
+  ],
+  "expect": {
+   "chapter": 2
+  },
+  "expect_label": "ch. 2"
+ },
+ {
+  "link": "kingdom-of-god--on-the-water--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "writer Guy de Maupassant",
+   "yacht"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--on-the-water--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "Sur l'Eau",
+   "WAR WOULD BE NO MORE"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--vogue--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "academician de Vog",
+   "Exhibition of 1889"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--vogue--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "like De Vog",
+   "hideous"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "war-and-peace--montesquieu--references",
+  "kind": "text",
+  "text": "pg2600",
+  "all": [
+   "admirer of Montesquieu",
+   "principe des monarchies"
+  ],
+  "expect": {
+   "book": 6,
+   "chapter": 5
+  },
+  "expect_label": "Book VI, ch. 5"
+ },
+ {
+  "link": "anna-karenina--spencer--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "agreement with Spencer",
+   "more frequent washing"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 28
+  },
+  "expect_label": "Part III, ch. 28"
+ },
+ {
+  "link": "anna-karenina--spencer--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "Have you been reading Spencer",
+   "not finished reading him"
+  ],
+  "expect": {
+   "part": 8,
+   "chapter": 14
+  },
+  "expect_label": "Part VIII, ch. 14"
+ },
+ {
+  "link": "ward-6--diogenes--references",
+  "kind": "text",
+  "text": "pg13409",
+  "all": [
+   "Diogenes lived in a tub",
+   "kings of the earth",
+   "blockhead"
+  ],
+  "expect": {
+   "chapter": 9
+  },
+  "expect_label": "ch. 9"
+ },
+ {
+  "link": "ward-6--diogenes--references",
+  "kind": "text",
+  "text": "pg13409",
+  "all": [
+   "talking of Diogenes",
+   "Greece"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "kingdom-of-god--du-camp--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "put forth by Maxime du Camp",
+   "diplomatic congress"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--rod--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "Another no less gifted writer, Edouard Rod",
+   "What is the good of doing anything"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--rod--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "like Maupassant, Rod",
+   "horror of war"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--doucet--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "academician Camille Doucet",
+   "REVUE DES REVUES"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--doucet--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "CAMILLE DOUCET",
+   "personal honor requires men to fight"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--claretie--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "academician, Jules Claretie",
+   "fairest of all dreams"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
  }
 ]
