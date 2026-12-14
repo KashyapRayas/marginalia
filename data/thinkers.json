@@ -114,6 +114,15 @@
     "wikidata": "Q435699"
   },
   {
+    "id": "cabet",
+    "name": "Étienne Cabet",
+    "born": 1788,
+    "died": 1856,
+    "origin": "France",
+    "summary": "French utopian communist whose novel Voyage en Icarie (1840) described an ideal community. His followers, the Icarians, founded colonies in America.",
+    "wikidata": "Q289478"
+  },
+  {
     "id": "camus",
     "name": "Albert Camus",
     "born": 1913,
@@ -323,6 +332,15 @@
     "summary": "Founder of psychoanalysis. Called The Brothers Karamazov the most magnificent novel ever written."
   },
   {
+    "id": "galiani",
+    "name": "Ferdinando Galiani",
+    "born": 1728,
+    "died": 1787,
+    "origin": "Naples",
+    "summary": "Neapolitan abbé and economist, a celebrated wit of the Paris salons, whose letters to Madame d'Épinay were prized for their cynical brilliance.",
+    "wikidata": "Q979496"
+  },
+  {
     "id": "garrison",
     "name": "William Lloyd Garrison",
     "born": 1805,
@@ -378,6 +396,15 @@
     "origin": "Canada",
     "summary": "Canadian-born writer and popularizer of science, a follower of Herbert Spencer, whose Physiological Aesthetics (1877) explained the pleasure of beauty in terms of the nervous system.",
     "wikidata": "Q725248"
+  },
+  {
+    "id": "guyau",
+    "name": "Jean-Marie Guyau",
+    "born": 1854,
+    "died": 1888,
+    "origin": "France",
+    "summary": "French philosopher and poet who saw art and morality as the expansion of life itself rather than duty or disinterested pleasure. He died at thirty-three.",
+    "wikidata": "Q707490"
   },
   {
     "id": "hegel",
@@ -534,6 +561,15 @@
     "wikidata": "Q46599"
   },
   {
+    "id": "littre",
+    "name": "Émile Littré",
+    "born": 1801,
+    "died": 1881,
+    "origin": "France",
+    "summary": "French lexicographer of the Dictionnaire de la langue française and the leading disciple of Comte's positivism.",
+    "wikidata": "Q286107"
+  },
+  {
     "id": "locke",
     "name": "John Locke",
     "born": 1632,
@@ -603,6 +639,15 @@
     "wikidata": "Q687"
   },
   {
+    "id": "montaigne",
+    "name": "Michel de Montaigne",
+    "born": 1533,
+    "died": 1592,
+    "origin": "France",
+    "summary": "French writer who invented the essay as a form. His Essais test every question against his own experience, under the motto \"Que sais-je?\" (\"What do I know?\").",
+    "wikidata": "Q41568"
+  },
+  {
     "id": "napoleon-iii",
     "name": "Napoleon III",
     "born": 1808,
@@ -634,6 +679,15 @@
       "existentialism"
     ],
     "wikidata": "Q9358"
+  },
+  {
+    "id": "pascal",
+    "name": "Blaise Pascal",
+    "born": 1623,
+    "died": 1662,
+    "origin": "France",
+    "summary": "French mathematician and physicist turned Christian apologist. His unfinished Pensées argue that reason alone cannot reach God, and propose the wager on God's existence.",
+    "wikidata": "Q1290"
   },
   {
     "id": "paul-de-kock",
@@ -684,6 +738,15 @@
     "wikidata": "Q134189"
   },
   {
+    "id": "proudhon",
+    "name": "Pierre-Joseph Proudhon",
+    "born": 1809,
+    "died": 1865,
+    "origin": "France",
+    "summary": "French socialist, the first to call himself an anarchist, who answered \"What is property?\" (1840) with \"Property is theft!\".",
+    "wikidata": "Q5749"
+  },
+  {
     "id": "pushkin",
     "name": "Alexander Pushkin",
     "born": 1799,
@@ -709,6 +772,15 @@
     "origin": "France",
     "summary": "French poet of A Season in Hell and Illuminations, who stopped writing poetry around twenty-one. His call to \"change life\" became a watchword for later rebels.",
     "wikidata": "Q493"
+  },
+  {
+    "id": "robert-owen",
+    "name": "Robert Owen",
+    "born": 1771,
+    "died": 1858,
+    "origin": "Wales",
+    "summary": "Welsh mill owner who reformed working conditions at New Lanark and founded the cooperative community of New Harmony, Indiana; a founder of British socialism and the cooperative movement.",
+    "wikidata": "Q179374"
   },
   {
     "id": "rousseau",
@@ -739,6 +811,15 @@
     "origin": "France",
     "summary": "Jacobin and member of the Committee of Public Safety during the Terror. Argued at Louis XVI's trial that a king is guilty simply by reigning. Guillotined with Robespierre.",
     "wikidata": "Q27764"
+  },
+  {
+    "id": "saint-simon",
+    "name": "Henri de Saint-Simon",
+    "born": 1760,
+    "died": 1825,
+    "origin": "France",
+    "summary": "French count who planned a society run by industrialists and scientists for the good of the poorest class. His followers turned the plan into a movement, Saint-Simonianism.",
+    "wikidata": "Q82934"
   },
   {
     "id": "sartre",
@@ -860,6 +941,24 @@
       "left-hegelianism"
     ],
     "wikidata": "Q76725"
+  },
+  {
+    "id": "thiers",
+    "name": "Adolphe Thiers",
+    "born": 1797,
+    "died": 1877,
+    "origin": "France",
+    "summary": "French statesman and historian whose admiring History of the Consulate and the Empire (1845–62) told Napoleon's story. As first president of the Third Republic he crushed the Paris Commune.",
+    "wikidata": "Q5738"
+  },
+  {
+    "id": "tocqueville",
+    "name": "Alexis de Tocqueville",
+    "born": 1805,
+    "died": 1859,
+    "origin": "France",
+    "summary": "French political thinker and statesman, author of Democracy in America (1835–40) and The Old Regime and the Revolution (1856).",
+    "wikidata": "Q140694"
   },
   {
     "id": "tolstoy",

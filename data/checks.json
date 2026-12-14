@@ -2577,5 +2577,400 @@
    "section": 11
   },
   "expect_label": "Ch. I, §11"
+ },
+ {
+  "link": "demons--cabet--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "still more Cabet and even Proudhon"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 7,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 7, §2"
+ },
+ {
+  "link": "demons--cabet--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "all these books, Fourier, Cabet",
+   "novels"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 7,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 7, §2"
+ },
+ {
+  "link": "demons--proudhon--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "even Proudhon himself",
+   "despotic"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 7,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 7, §2"
+ },
+ {
+  "link": "demons--fourier--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "remember that Fourier",
+   "Shigalov"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 7,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 7, §2"
+ },
+ {
+  "link": "demons--pascal--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "It was Pascal said that"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 2,
+   "section": 4
+  },
+  "expect_label": "Part I, ch. 2, §4"
+ },
+ {
+  "link": "demons--pascal--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "not a Pascal after all"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 2,
+   "section": 4
+  },
+  "expect_label": "Part I, ch. 2, §4"
+ },
+ {
+  "link": "demons--tocqueville--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "De Tocqueville with him into the garden"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 1,
+   "section": 5
+  },
+  "expect_label": "Part I, ch. 1, §5"
+ },
+ {
+  "link": "demons--littre--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Littre.s dictum",
+   "crime is insanity"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 8
+  },
+  "expect_label": "Part II, ch. 8"
+ },
+ {
+  "link": "karamazov--proudhon--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "known Proudhon and Bakunin personally"
+  ],
+  "expect": {
+   "part": 1,
+   "book": 1,
+   "chapter": 2
+  },
+  "expect_label": "Part I, Book I, ch. 2"
+ },
+ {
+  "link": "fathers-sons--proudhon--references",
+  "kind": "text",
+  "text": "pg30723",
+  "all": [
+   "adopt Proudhon.s ideas"
+  ],
+  "expect": {
+   "chapter": 13
+  },
+  "expect_label": "ch. 13"
+ },
+ {
+  "link": "manifesto--philosophy-poverty--references",
+  "kind": "text",
+  "text": "pg61",
+  "all": [
+   "Proudhon.s _Philosophie de la Mis.re_"
+  ],
+  "expect": {
+   "section": 3,
+   "sub": 2
+  },
+  "expect_label": "Section III.2"
+ },
+ {
+  "link": "manifesto--saint-simon--references",
+  "kind": "text",
+  "text": "pg61",
+  "all": [
+   "those of Saint-Simon, Fourier, Owen"
+  ],
+  "expect": {
+   "section": 3,
+   "sub": 3
+  },
+  "expect_label": "Section III.3"
+ },
+ {
+  "link": "manifesto--owen--references",
+  "kind": "text",
+  "text": "pg61",
+  "all": [
+   "Saint-Simon, Fourier, Owen"
+  ],
+  "expect": {
+   "section": 3,
+   "sub": 3
+  },
+  "expect_label": "Section III.3"
+ },
+ {
+  "link": "manifesto--owen--references",
+  "kind": "text",
+  "text": "pg61",
+  "all": [
+   "Owenites in England",
+   "Chartists"
+  ],
+  "expect": {
+   "section": 3,
+   "sub": 3
+  },
+  "expect_label": "Section III.3"
+ },
+ {
+  "link": "manifesto--fourier--references",
+  "kind": "text",
+  "text": "pg61",
+  "all": [
+   "Fourierists in France"
+  ],
+  "expect": {
+   "section": 3,
+   "sub": 3
+  },
+  "expect_label": "Section III.3"
+ },
+ {
+  "link": "war-and-peace--thiers--references",
+  "kind": "text",
+  "text": "pg2600",
+  "all": [
+   "says Thiers",
+   "Lavr.shka|Cossack"
+  ],
+  "expect": {
+   "book": 10,
+   "chapter": 7
+  },
+  "expect_label": "Book X, ch. 7"
+ },
+ {
+  "link": "war-and-peace--thiers--references",
+  "kind": "text",
+  "text": "pg2600",
+  "all": [
+   "Thiers remarks",
+   "genius"
+  ],
+  "expect": {
+   "book": 13,
+   "chapter": 10
+  },
+  "expect_label": "Book XIII, ch. 10"
+ },
+ {
+  "link": "war-and-peace--thiers--references",
+  "kind": "text",
+  "text": "pg2600",
+  "all": [
+   "Thiers, a Bonapartist",
+   "virtue and genius"
+  ],
+  "expect": {
+   "epilogue": "SECOND",
+   "chapter": 2
+  },
+  "expect_label": "Second Epilogue, ch. 2"
+ },
+ {
+  "link": "what-is-art--guyau--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "French writer, Guyau"
+  ],
+  "expect": {
+   "chapter": 2
+  },
+  "expect_label": "ch. 2"
+ },
+ {
+  "link": "what-is-art--guyau--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Guyau \\(1854-1888\\) taught"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "antichrist--pascal--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "corruption of Pascal",
+   "original sin"
+  ],
+  "expect": {
+   "section": 5
+  },
+  "expect_label": "§5"
+ },
+ {
+  "link": "bge--pascal--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "intellectual conscience of Pascal"
+  ],
+  "expect": {
+   "chapter": 3,
+   "section": 45
+  },
+  "expect_label": "Ch. III, §45"
+ },
+ {
+  "link": "bge--pascal--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "faith of Pascal",
+   "suicide of reason"
+  ],
+  "expect": {
+   "chapter": 3,
+   "section": 46
+  },
+  "expect_label": "Ch. III, §46"
+ },
+ {
+  "link": "genealogy--pascal--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Pascal.s principle",
+   "abêtir|ab.tir"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 17
+  },
+  "expect_label": "Third Essay, §17"
+ },
+ {
+  "link": "twilight--pascal--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "genuine Christian, Pascal"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 9
+  },
+  "expect_label": "Skirmishes, §9"
+ },
+ {
+  "link": "untimely--montaigne--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "that is Montaigne",
+   "honesty"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 2
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §2"
+ },
+ {
+  "link": "bge--montaigne--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "with Montaigne: .What do I know"
+  ],
+  "expect": {
+   "chapter": 6,
+   "section": 208
+  },
+  "expect_label": "Ch. VI, §208"
+ },
+ {
+  "link": "bge--galiani--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Abbe Galiani",
+   "filthiest"
+  ],
+  "expect": {
+   "chapter": 2,
+   "section": 26
+  },
+  "expect_label": "Ch. II, §26"
+ },
+ {
+  "link": "bge--galiani--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "as Galiani said",
+   "VERTU EST ENTHOUSIASME"
+  ],
+  "expect": {
+   "chapter": 9,
+   "section": 288
+  },
+  "expect_label": "Ch. IX, §288"
  }
 ]

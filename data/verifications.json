@@ -5414,5 +5414,793 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 207,
+    "link": "demons--cabet--references",
+    "kind": "text",
+    "patterns": [
+      "still more Cabet and even Proudhon"
+    ],
+    "expected": "Part II, ch. 7, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 7, §2",
+        "excerpt": "… Mr. Shigalov is somewhat fanatical in his love for humanity, but remember that Fourier,  still more Cabet and even Proudhon himself, advocated a number of the most despotic and even fantastic measures. Mr. Shigalov is perhaps far more sober …",
+        "where": {
+          "part": 2,
+          "chapter": 7,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 208,
+    "link": "demons--cabet--references",
+    "kind": "text",
+    "patterns": [
+      "all these books, Fourier, Cabet",
+      "novels"
+    ],
+    "expected": "Part II, ch. 7, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 7, §2",
+        "excerpt": "… was rot,\" Verhovensky mumbled. \"You see, gentlemen,\"--he raised his eyes a trifle--\"to my mind  all these books, Fourier, Cabet, all this talk about the right to work, and Shigalov's theories--are all like novels of which one can write a …",
+        "where": {
+          "part": 2,
+          "chapter": 7,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 209,
+    "link": "demons--proudhon--references",
+    "kind": "text",
+    "patterns": [
+      "even Proudhon himself",
+      "despotic"
+    ],
+    "expected": "Part II, ch. 7, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 7, §2",
+        "excerpt": "… fanatical in his love for humanity, but remember that Fourier, still more Cabet and  even Proudhon himself, advocated a number of the most despotic and even fantastic measures. Mr. Shigalov is perhaps far more sober in his suggestions than …",
+        "where": {
+          "part": 2,
+          "chapter": 7,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 210,
+    "link": "demons--fourier--references",
+    "kind": "text",
+    "patterns": [
+      "remember that Fourier",
+      "Shigalov"
+    ],
+    "expected": "Part II, ch. 7, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 7, §2",
+        "excerpt": "… is it rot? Mr. Shigalov is somewhat fanatical in his love for humanity, but  remember that Fourier, still more Cabet and even Proudhon himself, advocated a number of the most despotic and even fantastic measures. Mr. Shigalov is perhaps …",
+        "where": {
+          "part": 2,
+          "chapter": 7,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 211,
+    "link": "demons--pascal--references",
+    "kind": "text",
+    "patterns": [
+      "It was Pascal said that"
+    ],
+    "expected": "Part I, ch. 2, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 2, §4",
+        "excerpt": "\" It was Pascal said that.\"",
+        "where": {
+          "part": 1,
+          "chapter": 2,
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 212,
+    "link": "demons--pascal--references",
+    "kind": "text",
+    "patterns": [
+      "not a Pascal after all"
+    ],
+    "expected": "Part I, ch. 2, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 2, §4",
+        "excerpt": "_\"Ma foi, chère...\" _why? In the first place probably because I'm  not a Pascal after all, _et puis_... secondly, we Russians never can say anything in our own language.... We never have said anything hitherto, at any rate....\"",
+        "where": {
+          "part": 1,
+          "chapter": 2,
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 213,
+    "link": "demons--tocqueville--references",
+    "kind": "text",
+    "patterns": [
+      "De Tocqueville with him into the garden"
+    ],
+    "expected": "Part I, ch. 1, §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 1, §5",
+        "excerpt": "… the undertaking with a gesture of despair. It sometimes happened that he would take  De Tocqueville with him into the garden while he had a Paul de Kock in his pocket. But these are trivial matters.",
+        "where": {
+          "part": 1,
+          "chapter": 1,
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 214,
+    "link": "demons--littre--references",
+    "kind": "text",
+    "patterns": [
+      "Littre.s dictum",
+      "crime is insanity"
+    ],
+    "expected": "Part II, ch. 8",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 8",
+        "excerpt": "… know how many we shall catch by little, ready-made ideas? When I left Russia,  Littre's dictum that crime is insanity was all the rage; I come back and I find that crime is no longer insanity, but simply common …",
+        "where": {
+          "part": 2,
+          "chapter": 8
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 215,
+    "link": "karamazov--proudhon--references",
+    "kind": "text",
+    "patterns": [
+      "known Proudhon and Bakunin personally"
+    ],
+    "expected": "Part I, Book I, ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, Book I, ch. 2",
+        "excerpt": "… the most Liberal men of his epoch, both in Russia and abroad. He had  known Proudhon and Bakunin personally, and in his declining years was very fond of describing the three days of the Paris Revolution of February 1848, …",
+        "where": {
+          "part": 1,
+          "book": 1,
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 216,
+    "link": "fathers-sons--proudhon--references",
+    "kind": "text",
+    "patterns": [
+      "adopt Proudhon.s ideas"
+    ],
+    "expected": "ch. 13",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg30723",
+    "source_url": "https://www.gutenberg.org/ebooks/30723",
+    "edition": "Fathers and Children, tr. Constance Garnett (Project Gutenberg #30723)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 13",
+        "excerpt": "'What? Do you  adopt Proudhon's ideas, then?'",
+        "where": {
+          "chapter": 13
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 217,
+    "link": "manifesto--philosophy-poverty--references",
+    "kind": "text",
+    "patterns": [
+      "Proudhon.s _Philosophie de la Mis.re_"
+    ],
+    "expected": "Section III.2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg61",
+    "source_url": "https://www.gutenberg.org/ebooks/61",
+    "edition": "The Communist Manifesto, tr. Samuel Moore (1888) (Project Gutenberg #61)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Section III.2",
+        "excerpt": "We may cite  Proudhon’s _Philosophie de la Misère_ as an example of this form.",
+        "where": {
+          "section": 3,
+          "sub": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 218,
+    "link": "manifesto--saint-simon--references",
+    "kind": "text",
+    "patterns": [
+      "those of Saint-Simon, Fourier, Owen"
+    ],
+    "expected": "Section III.3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg61",
+    "source_url": "https://www.gutenberg.org/ebooks/61",
+    "edition": "The Communist Manifesto, tr. Samuel Moore (1888) (Project Gutenberg #61)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Section III.3",
+        "excerpt": "The Socialist and Communist systems properly so called,  those of Saint-Simon, Fourier, Owen and others, spring into existence in the early undeveloped period, described above, of the struggle between proletariat and bourgeoisie (see Section 1. Bourgeois and Proletarians).",
+        "where": {
+          "section": 3,
+          "sub": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 219,
+    "link": "manifesto--owen--references",
+    "kind": "text",
+    "patterns": [
+      "Saint-Simon, Fourier, Owen"
+    ],
+    "expected": "Section III.3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg61",
+    "source_url": "https://www.gutenberg.org/ebooks/61",
+    "edition": "The Communist Manifesto, tr. Samuel Moore (1888) (Project Gutenberg #61)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Section III.3",
+        "excerpt": "The Socialist and Communist systems properly so called, those of  Saint-Simon, Fourier, Owen and others, spring into existence in the early undeveloped period, described above, of the struggle between proletariat and bourgeoisie (see Section 1. Bourgeois and Proletarians).",
+        "where": {
+          "section": 3,
+          "sub": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 220,
+    "link": "manifesto--owen--references",
+    "kind": "text",
+    "patterns": [
+      "Owenites in England",
+      "Chartists"
+    ],
+    "expected": "Section III.3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg61",
+    "source_url": "https://www.gutenberg.org/ebooks/61",
+    "edition": "The Communist Manifesto, tr. Samuel Moore (1888) (Project Gutenberg #61)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Section III.3",
+        "excerpt": "The  Owenites in England, and the Fourierists in France, respectively, oppose the Chartists and the “Réformistes.”",
+        "where": {
+          "section": 3,
+          "sub": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 221,
+    "link": "manifesto--fourier--references",
+    "kind": "text",
+    "patterns": [
+      "Fourierists in France"
+    ],
+    "expected": "Section III.3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg61",
+    "source_url": "https://www.gutenberg.org/ebooks/61",
+    "edition": "The Communist Manifesto, tr. Samuel Moore (1888) (Project Gutenberg #61)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Section III.3",
+        "excerpt": "The Owenites in England, and the  Fourierists in France, respectively, oppose the Chartists and the “Réformistes.”",
+        "where": {
+          "section": 3,
+          "sub": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 222,
+    "link": "war-and-peace--thiers--references",
+    "kind": "text",
+    "patterns": [
+      "says Thiers",
+      "Lavr.shka|Cossack"
+    ],
+    "expected": "Book X, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2600",
+    "source_url": "https://www.gutenberg.org/ebooks/2600",
+    "edition": "War and Peace, tr. Louise and Aylmer Maude (Project Gutenberg #2600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Book X, ch. 7",
+        "excerpt": "… presence of a monarch, talked with extreme familiarity of the incidents of the war,”  says Thiers, narrating this episode. In reality Lavrúshka, having got drunk the day before and left his master dinnerless, had been whipped and sent to …",
+        "where": {
+          "book": 10,
+          "chapter": 7
+        }
+      },
+      {
+        "locator": "Book X, ch. 7",
+        "excerpt": "… the last phrase, and Bonaparte smiled. “The young Cossack made his mighty interlocutor smile,”  says Thiers. After riding a few paces in silence, Napoleon turned to Berthier and said he wished to see how the news that he was …",
+        "where": {
+          "book": 10,
+          "chapter": 7
+        }
+      },
+      {
+        "locator": "Book X, ch. 7",
+        "excerpt": "… put on when taken to be whipped. “As soon as Napoleon’s interpreter had spoken,”  says Thiers, “the Cossack, seized by amazement, did not utter another word, but rode on, his eyes fixed on the conqueror whose fame had reached …",
+        "where": {
+          "book": 10,
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 3
+  },
+  {
+    "check": 223,
+    "link": "war-and-peace--thiers--references",
+    "kind": "text",
+    "patterns": [
+      "Thiers remarks",
+      "genius"
+    ],
+    "expected": "Book XIII, ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2600",
+    "source_url": "https://www.gutenberg.org/ebooks/2600",
+    "edition": "War and Peace, tr. Louise and Aylmer Maude (Project Gutenberg #2600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Book XIII, ch. 10",
+        "excerpt": "With reference to the military side—the plan of campaign—that work of genius of which  Thiers remarks that, “His genius never devised anything more profound, more skillful, or more admirable,” and enters into a polemic with M. Fain to prove …",
+        "where": {
+          "book": 13,
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 224,
+    "link": "war-and-peace--thiers--references",
+    "kind": "text",
+    "patterns": [
+      "Thiers, a Bonapartist",
+      "virtue and genius"
+    ],
+    "expected": "Second Epilogue, ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2600",
+    "source_url": "https://www.gutenberg.org/ebooks/2600",
+    "edition": "War and Peace, tr. Louise and Aylmer Maude (Project Gutenberg #2600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Second Epilogue, ch. 2",
+        "excerpt": "… as to the force on which the authority of some particular person was based.  Thiers, a Bonapartist, says that Napoleon’s power was based on his virtue and genius. Lanfrey, a Republican, says it was based on his trickery and …",
+        "where": {
+          "epilogue": "SECOND",
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 225,
+    "link": "what-is-art--guyau--references",
+    "kind": "text",
+    "patterns": [
+      "French writer, Guyau"
+    ],
+    "expected": "ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2",
+        "excerpt": "Such is also the opinion of the  French writer, Guyau, who is highly esteemed by some authors of our day. In his book, _Les problèmes de l’esthétique contemporaine_, he speaks seriously of touch, taste, and smell as giving, or …",
+        "where": {
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 226,
+    "link": "what-is-art--guyau--references",
+    "kind": "text",
+    "patterns": [
+      "Guyau \\(1854-1888\\) taught"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "Guyau (1854-1888) taught that beauty is not something exterior to the object itself,—is not, as it were, a parasitic growth on it,—but is itself the very blossoming forth of that on which it appears. Art is the expression of …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 227,
+    "link": "antichrist--pascal--references",
+    "kind": "text",
+    "patterns": [
+      "corruption of Pascal",
+      "original sin"
+    ],
+    "expected": "§5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§5",
+        "excerpt": "… values as sinful, as misleading, as full of temptation. The most lamentable example: the  corruption of Pascal, who believed that his intellect had been destroyed by original sin, whereas it was actually destroyed by Christianity!--",
+        "where": {
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 228,
+    "link": "bge--pascal--references",
+    "kind": "text",
+    "patterns": [
+      "intellectual conscience of Pascal"
+    ],
+    "expected": "Ch. III, §45",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3, §45",
+        "excerpt": "… himself have to possess as profound, as bruised, as immense an experience as the  intellectual conscience of Pascal; and then he would still require that wide-spread heaven of clear, wicked spirituality, which, from above, would be able to oversee, …",
+        "where": {
+          "chapter": 3,
+          "section": 45
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 229,
+    "link": "bge--pascal--references",
+    "kind": "text",
+    "patterns": [
+      "faith of Pascal",
+      "suicide of reason"
+    ],
+    "expected": "Ch. III, §46",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3, §46",
+        "excerpt": "… the spirit remained attached to his God and Christianity, it is much rather the  faith of Pascal, which resembles in a terrible manner a continuous suicide of reason--a tough, long-lived, worm-like reason, which is not to be slain at …",
+        "where": {
+          "chapter": 3,
+          "section": 46
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 230,
+    "link": "genealogy--pascal--references",
+    "kind": "text",
+    "patterns": [
+      "Pascal.s principle",
+      "abêtir|ab.tir"
+    ],
+    "expected": "Third Essay, §17",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §17",
+        "excerpt": "… woman, or as little woman as possible; as far as the intellect is concerned,  Pascal's principle, \"_il faut s'abêtir._\" To put the result in ethical and psychological language, \"self-annihilation,\" \"sanctification\"; to put it in physiological language, \"hypnotism\"--the attempt to …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 17
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 231,
+    "link": "twilight--pascal--references",
+    "kind": "text",
+    "patterns": [
+      "genuine Christian, Pascal"
+    ],
+    "expected": "Skirmishes, §9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §9",
+        "excerpt": "… to suck its blood and make it thinner. This is the case with the  genuine Christian, Pascal for instance. There is no such thing as a Christian who is also an artist ... Let no one be so childish …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 232,
+    "link": "untimely--montaigne--references",
+    "kind": "text",
+    "patterns": [
+      "that is Montaigne",
+      "honesty"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §2",
+        "excerpt": "… can rank with Schopenhauer, or even above him, in the matter of honesty; and  that is Montaigne. The joy of living on this earth is increased by the existence of such a man. The effect on myself, at any …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 233,
+    "link": "bge--montaigne--references",
+    "kind": "text",
+    "patterns": [
+      "with Montaigne: .What do I know"
+    ],
+    "expected": "Ch. VI, §208",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6, §208",
+        "excerpt": "… make a festival to his virtue by a noble aloofness, while perhaps he says  with Montaigne: \"What do I know?\" Or with Socrates: \"I know that I know nothing.\" Or: \"Here I do not trust myself, no door is …",
+        "where": {
+          "chapter": 6,
+          "section": 208
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 234,
+    "link": "bge--galiani--references",
+    "kind": "text",
+    "patterns": [
+      "Abbe Galiani",
+      "filthiest"
+    ],
+    "expected": "Ch. II, §26",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2, §26",
+        "excerpt": "… bound to some such indiscreet billy-goat and ape, as in the case of the  Abbe Galiani, the profoundest, acutest, and perhaps also filthiest man of his century--he was far profounder than Voltaire, and consequently also, a good deal more …",
+        "where": {
+          "chapter": 2,
+          "section": 26
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 235,
+    "link": "bge--galiani--references",
+    "kind": "text",
+    "patterns": [
+      "as Galiani said",
+      "VERTU EST ENTHOUSIASME"
+    ],
+    "expected": "Ch. IX, §288",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 9, §288",
+        "excerpt": "… as an umbrella,--is called ENTHUSIASM, including what belongs to it, for instance, virtue. For  as Galiani said, who was obliged to know it: VERTU EST ENTHOUSIASME.",
+        "where": {
+          "chapter": 9,
+          "section": 288
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

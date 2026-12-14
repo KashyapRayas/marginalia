@@ -116,6 +116,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "antichrist--pascal--references",
+    "from": "nietzsche-antichrist",
+    "to": "pascal",
+    "type": "references",
+    "locator": "§5",
+    "claim": "Nietzsche calls \"the corruption of Pascal\" the most lamentable example of Christianity spoiling strong minds: Pascal believed original sin had ruined his intellect, when Christianity had.",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "antichrist--renan--references",
     "from": "nietzsche-antichrist",
     "to": "renan",
@@ -308,6 +324,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--galiani--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "galiani",
+    "type": "references",
+    "locator": "Ch. II, §26; Ch. IX, §288",
+    "claim": "Nietzsche calls the Abbé Galiani the profoundest, acutest and perhaps filthiest man of his century, and quotes his \"vertu est enthousiasme\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. II, §26; Ch. IX, §288"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--george-sand--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "george-sand",
@@ -398,6 +430,38 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. I, §11"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--montaigne--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "montaigne",
+    "type": "references",
+    "locator": "Ch. VI, §208",
+    "claim": "Nietzsche's sceptic makes a festival of his virtue and says with Montaigne, \"What do I know?\"",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VI, §208"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--pascal--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "pascal",
+    "type": "references",
+    "locator": "Ch. III, §45; §46",
+    "claim": "Nietzsche says a psychologist of religion would need an experience as immense as Pascal's intellectual conscience, and calls the faith of Pascal a continuous suicide of reason.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. III, §45; §46"
       }
     ],
     "added_by": "claude",
@@ -699,6 +763,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "demons--cabet--references",
+    "from": "dostoevsky-demons",
+    "to": "cabet",
+    "type": "references",
+    "locator": "Part II, ch. 7, §2",
+    "claim": "At the meeting of \"our own\", the lame teacher defends Shigalov by recalling that Fourier, \"still more Cabet\", and even Proudhon proposed despotic and fantastic measures. Pyotr Verkhovensky answers that all such books are novels, an aesthetic entertainment.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 7, §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "demons--catechism--alludes",
     "from": "dostoevsky-demons",
     "to": "nechaev-catechism",
@@ -749,6 +829,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "demons--fourier--references",
+    "from": "dostoevsky-demons",
+    "to": "fourier",
+    "type": "references",
+    "locator": "Part II, ch. 7, §2",
+    "claim": "Fourier heads the list of socialists the lame teacher cites in Shigalov's defence, and Verkhovensky dismisses \"all these books, Fourier, Cabet\" as novels.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 7, §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "demons--george-sand--references",
     "from": "dostoevsky-demons",
     "to": "george-sand",
@@ -781,6 +877,22 @@
       },
       {
         "source": "wiki-demons"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--littre--references",
+    "from": "dostoevsky-demons",
+    "to": "littre",
+    "type": "references",
+    "locator": "Part II, ch. 8",
+    "claim": "Pyotr Verkhovensky tells Stavrogin that when he left Russia, Littré's dictum that crime is insanity was all the rage, and that he came back to find crime counted as common sense.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 8"
       }
     ],
     "added_by": "claude",
@@ -848,6 +960,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "demons--pascal--references",
+    "from": "dostoevsky-demons",
+    "to": "pascal",
+    "type": "references",
+    "locator": "Part I, ch. 2, §4",
+    "claim": "Stepan Trofimovitch quotes a French quip about monks and credits it to Pascal; Varvara Petrovna retorts that it is never his own, and he later sighs that he is \"not a Pascal after all\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 2, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "demons--paul-de-kock--references",
     "from": "dostoevsky-demons",
     "to": "paul-de-kock",
@@ -858,6 +986,22 @@
       {
         "source": "text-dostoevsky-demons",
         "locator": "Part I, ch. 1, §5; ch. 2, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--proudhon--references",
+    "from": "dostoevsky-demons",
+    "to": "proudhon",
+    "type": "references",
+    "locator": "Part II, ch. 7, §2",
+    "claim": "The lame teacher names \"even Proudhon himself\" among the socialists who proposed despotic and fantastic measures.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 7, §2"
       }
     ],
     "added_by": "claude",
@@ -877,6 +1021,22 @@
       },
       {
         "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--tocqueville--references",
+    "from": "dostoevsky-demons",
+    "to": "tocqueville",
+    "type": "references",
+    "locator": "Part I, ch. 1, §5",
+    "claim": "Stepan Trofimovitch takes Tocqueville into the garden, with a Paul de Kock in his pocket.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 1, §5"
       }
     ],
     "added_by": "claude",
@@ -1136,6 +1296,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "fathers-sons--proudhon--references",
+    "from": "turgenev-fathers-sons",
+    "to": "proudhon",
+    "type": "references",
+    "locator": "ch. 13",
+    "claim": "When Bazarov says pretty women need not understand their talk, Madame Kukshin asks whether he has adopted Proudhon's ideas; Bazarov answers that he adopts no one's ideas.",
+    "sources": [
+      {
+        "source": "text-turgenev-fathers-sons",
+        "locator": "ch. 13"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "fear-trembling--hegel--responds",
     "from": "kierkegaard-fear-trembling",
     "to": "hegel",
@@ -1165,6 +1341,22 @@
       {
         "source": "text-nietzsche-genealogy",
         "locator": "First Essay, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "genealogy--pascal--references",
+    "from": "nietzsche-genealogy",
+    "to": "pascal",
+    "type": "references",
+    "locator": "Third Essay, §17",
+    "claim": "Among the ascetic priest's remedies Nietzsche lists Pascal's principle \"il faut s'abêtir\" (one must make oneself stupid).",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Third Essay, §17"
       }
     ],
     "added_by": "claude",
@@ -1389,6 +1581,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "karamazov--proudhon--references",
+    "from": "dostoevsky-karamazov",
+    "to": "proudhon",
+    "type": "references",
+    "locator": "Part I, Book I, ch. 2",
+    "claim": "The liberal Miüsov had known Proudhon and Bakunin personally, and loved to describe the February Revolution of 1848.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part I, Book I, ch. 2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "karamazov--robbers--references",
     "from": "dostoevsky-karamazov",
     "to": "schiller-robbers",
@@ -1591,6 +1799,70 @@
     "added_by": "claude",
     "added_at": "2026-12-14",
     "locator": "Throughout"
+  },
+  {
+    "id": "manifesto--fourier--references",
+    "from": "marx-manifesto",
+    "to": "fourier",
+    "type": "references",
+    "locator": "Section III.3",
+    "claim": "The Manifesto names Fourier among the critical-utopian socialists, and says the Fourierists in France oppose the Réformistes.",
+    "sources": [
+      {
+        "source": "text-marx-manifesto",
+        "locator": "Section III.3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "manifesto--owen--references",
+    "from": "marx-manifesto",
+    "to": "robert-owen",
+    "type": "references",
+    "locator": "Section III.3",
+    "claim": "The Manifesto names Owen among the critical-utopian socialists, and says the Owenites in England oppose the Chartists.",
+    "sources": [
+      {
+        "source": "text-marx-manifesto",
+        "locator": "Section III.3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "manifesto--philosophy-poverty--references",
+    "from": "marx-manifesto",
+    "to": "proudhon-philosophy-poverty",
+    "type": "references",
+    "locator": "Section III.2",
+    "claim": "The Manifesto cites Proudhon's Philosophie de la misère as its example of \"conservative, or bourgeois, socialism\".",
+    "sources": [
+      {
+        "source": "text-marx-manifesto",
+        "locator": "Section III.2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "manifesto--saint-simon--references",
+    "from": "marx-manifesto",
+    "to": "saint-simon",
+    "type": "references",
+    "locator": "Section III.3",
+    "claim": "The Manifesto names Saint-Simon, Fourier and Owen as the founders of \"critical-utopian\" socialism, born in the early, undeveloped period of the class struggle.",
+    "sources": [
+      {
+        "source": "text-marx-manifesto",
+        "locator": "Section III.3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
   },
   {
     "id": "manifesto--socialism--references",
@@ -2523,6 +2795,22 @@
     ]
   },
   {
+    "id": "twilight--pascal--references",
+    "from": "nietzsche-twilight",
+    "to": "pascal",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §9",
+    "claim": "Nietzsche calls the genuine Christian, \"Pascal for instance\", an anti-artist who sucks the blood from everything he sees.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--plato--references",
     "from": "nietzsche-twilight",
     "to": "plato",
@@ -2603,6 +2891,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "untimely--montaigne--references",
+    "from": "nietzsche-untimely",
+    "to": "montaigne",
+    "type": "references",
+    "locator": "\"Schopenhauer as Educator\", §2",
+    "claim": "Nietzsche says the only author he can rank with Schopenhauer, or above him, for honesty is Montaigne, whose existence makes life on earth more joyful.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"Schopenhauer as Educator\", §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "untimely--philosophy-unconscious--references",
     "from": "nietzsche-untimely",
     "to": "hartmann-philosophy-unconscious",
@@ -2677,6 +2981,22 @@
       {
         "source": "text-tolstoy-war-and-peace",
         "locator": "Book I, ch. 5; Second Epilogue, ch. 2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "war-and-peace--thiers--references",
+    "from": "tolstoy-war-and-peace",
+    "to": "thiers",
+    "type": "references",
+    "locator": "Book X, ch. 7; Book XIII, ch. 10; Second Epilogue, ch. 2",
+    "claim": "Tolstoy quotes Thiers's admiring history of Napoleon in order to puncture it, for instance against what really happened when Lavrushka met Napoleon, and names him as the Bonapartist who said Napoleon's power rested on his virtue and genius.",
+    "sources": [
+      {
+        "source": "text-tolstoy-war-and-peace",
+        "locator": "Book X, ch. 7; Book XIII, ch. 10; Second Epilogue, ch. 2"
       }
     ],
     "added_by": "claude",
@@ -2792,6 +3112,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 3; ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--guyau--references",
+    "from": "tolstoy-what-is-art",
+    "to": "guyau",
+    "type": "references",
+    "locator": "ch. 2; ch. 3",
+    "claim": "Tolstoy summarises Guyau, \"highly esteemed by some authors of our day\", for whom beauty is not outside the object, and who counts even the arts of taste and touch.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 2; ch. 3"
       }
     ],
     "added_by": "claude",

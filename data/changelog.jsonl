@@ -404,3 +404,47 @@
 {"at":"2026-12-14T13:17:25.290Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"stendhal"}
 {"at":"2026-12-14T13:17:26.988Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"victor-hugo"}
 {"at":"2026-12-14T13:17:28.615Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"zola"}
+{"at":"2026-12-14T13:21:46.905Z","by":"claude","action":"create","collection":"thinkers","id":"montaigne","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.914Z","by":"claude","action":"create","collection":"thinkers","id":"pascal","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.922Z","by":"claude","action":"create","collection":"thinkers","id":"galiani","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.929Z","by":"claude","action":"create","collection":"thinkers","id":"saint-simon","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.938Z","by":"claude","action":"create","collection":"thinkers","id":"robert-owen","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.945Z","by":"claude","action":"create","collection":"thinkers","id":"cabet","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.953Z","by":"claude","action":"create","collection":"thinkers","id":"thiers","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.960Z","by":"claude","action":"create","collection":"thinkers","id":"littre","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.968Z","by":"claude","action":"create","collection":"thinkers","id":"tocqueville","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.976Z","by":"claude","action":"create","collection":"thinkers","id":"proudhon","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.984Z","by":"claude","action":"create","collection":"thinkers","id":"guyau","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:46.992Z","by":"claude","action":"create","collection":"works","id":"proudhon-philosophy-poverty","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.000Z","by":"claude","action":"create","collection":"links","id":"demons--cabet--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.007Z","by":"claude","action":"create","collection":"links","id":"demons--proudhon--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.014Z","by":"claude","action":"create","collection":"links","id":"demons--fourier--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.022Z","by":"claude","action":"create","collection":"links","id":"demons--pascal--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.031Z","by":"claude","action":"create","collection":"links","id":"demons--tocqueville--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.038Z","by":"claude","action":"create","collection":"links","id":"demons--littre--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.044Z","by":"claude","action":"create","collection":"links","id":"karamazov--proudhon--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.051Z","by":"claude","action":"create","collection":"links","id":"fathers-sons--proudhon--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.057Z","by":"claude","action":"create","collection":"links","id":"manifesto--philosophy-poverty--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.065Z","by":"claude","action":"create","collection":"links","id":"manifesto--saint-simon--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.073Z","by":"claude","action":"create","collection":"links","id":"manifesto--owen--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.080Z","by":"claude","action":"create","collection":"links","id":"manifesto--fourier--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.085Z","by":"claude","action":"create","collection":"links","id":"war-and-peace--thiers--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.093Z","by":"claude","action":"create","collection":"links","id":"what-is-art--guyau--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.100Z","by":"claude","action":"create","collection":"links","id":"antichrist--pascal--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.106Z","by":"claude","action":"create","collection":"links","id":"bge--pascal--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.112Z","by":"claude","action":"create","collection":"links","id":"genealogy--pascal--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.120Z","by":"claude","action":"create","collection":"links","id":"twilight--pascal--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.128Z","by":"claude","action":"create","collection":"links","id":"untimely--montaigne--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.136Z","by":"claude","action":"create","collection":"links","id":"bge--montaigne--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:21:47.142Z","by":"claude","action":"create","collection":"links","id":"bge--galiani--references","note":"Ring 12 (the French socialists, moralists and historians)"}
+{"at":"2026-12-14T13:22:00.718Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"cabet"}
+{"at":"2026-12-14T13:22:03.549Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"galiani"}
+{"at":"2026-12-14T13:22:05.199Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"guyau"}
+{"at":"2026-12-14T13:22:06.824Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"littre"}
+{"at":"2026-12-14T13:22:08.459Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"montaigne"}
+{"at":"2026-12-14T13:22:10.161Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"pascal"}
+{"at":"2026-12-14T13:22:11.909Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"proudhon"}
+{"at":"2026-12-14T13:22:13.552Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"robert-owen"}
+{"at":"2026-12-14T13:22:15.296Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"saint-simon"}
+{"at":"2026-12-14T13:22:16.951Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"thiers"}
+{"at":"2026-12-14T13:24:05.158Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"tocqueville"}

@@ -4,7 +4,7 @@ A checked reading map of philosophy and literature. For any book in it, Marginal
 
 The site is **static and read-only**: no forms, no editing. Claude adds records and checks them, and the site shows exactly how each reference was checked. To add something, ask Claude in chat.
 
-As of the last build: 93 thinkers, 90 works, 13 movements and 175 references. 122 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
+As of the last build: 104 thinkers, 91 works, 13 movements and 196 references. 143 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
 
 ```bash
 npm run build         # writes dist/index.html: one self-contained file that opens from disk
@@ -72,8 +72,9 @@ The catalog grows breadth-first, one ring at a time, as recorded in `data/fronti
 | 9 | The aestheticians, Carlyle and Darwin: Aristotle, Baumgarten, Fichte, Carlyle, Darwin |
 | 10 | Hume, Mill, Buckle and Malthus: Locke, Hume, Bentham, Joseph de Maistre, Malthus, Comte, John Stuart Mill, Buckle, Grant Allen |
 | 11 | The French novelists and poets: Molière, Stendhal, Paul de Kock, Balzac, Victor Hugo, George Sand, Baudelaire, Zola |
+| 12 | The French socialists, moralists and historians: Montaigne, Pascal, Galiani, Saint-Simon, Robert Owen, Cabet, Thiers, Littré, Tocqueville, Proudhon, Guyau |
 
-Next: the French socialists, moralists and historians (Proudhon, Saint-Simon, Cabet, Pascal, Montaigne, Thiers).
+Next: the Russian contemporaries (Bakunin, Herzen, Nekrasov, Griboyedov, Krylov, Karamzin, Ostrovsky).
 
 ## Adding to it
 

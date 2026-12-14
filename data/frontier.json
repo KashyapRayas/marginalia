@@ -170,9 +170,27 @@
     },
     {
       "label": "The French socialists, moralists and historians",
+      "state": "done",
+      "thinkers": [
+        "montaigne",
+        "pascal",
+        "galiani",
+        "saint-simon",
+        "robert-owen",
+        "cabet",
+        "thiers",
+        "littre",
+        "tocqueville",
+        "proudhon",
+        "guyau"
+      ],
+      "note": "Added Montaigne, Pascal, Galiani, Saint-Simon, Robert Owen, Cabet, Thiers, Littré, Tocqueville, Proudhon (with The Philosophy of Poverty) and Guyau. They come from Demons (the meeting at Virginsky’s; Stepan Trofimovitch’s Pascal and Tocqueville; Pyotr on Littré), The Brothers Karamazov (Miüsov knew Proudhon), Fathers and Children, the Communist Manifesto, War and Peace (Thiers), What Is Art? (Guyau) and Nietzsche. Every link is confirmed in a public-domain translation at the place it cites. Not added: lists of names (Saint-Simon among the fanatics in The Antichrist §54; Chateaubriand in the War and Peace epilogues), and Stirner’s long quarrel with Proudhon, because that text is not split into checkable sections."
+    },
+    {
+      "label": "The Russian contemporaries",
       "state": "next",
       "thinkers": [],
-      "note": "Queued from the cached texts: Proudhon (Demons, The Brothers Karamazov, Crime and Punishment, Fathers and Children, the Communist Manifesto, Stirner), Saint-Simon and Robert Owen (the Communist Manifesto), Cabet (Demons), Pascal (Demons, Nietzsche), Montaigne (Untimely Meditations), Thiers (War and Peace), Guyau (What Is Art?), Galiani (Beyond Good and Evil), Tocqueville and Littré (Demons)."
+      "note": "Queued: Russians named in the cached texts who are not yet in the catalog, such as Bakunin (The Brothers Karamazov), Herzen, Nekrasov, Griboyedov, Krylov, Karamzin and Ostrovsky. To be checked against Demons, The Brothers Karamazov, The Idiot, Crime and Punishment, Poor Folk, Notes from Underground, Anna Karenina, War and Peace, What Is Art? and Chekhov."
     }
   ]
 }
