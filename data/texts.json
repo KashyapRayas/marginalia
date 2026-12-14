@@ -27,7 +27,8 @@
   "map": {
    "group": "part",
    "unit": "chapter"
-  }
+  },
+  "note": "The Gutenberg file prints no heading for Part I, ch. 4, §5 (it runs IV, VI, VII), so that section reads as §4 here: do not cite Part I, ch. 4, §4 or §5 from this text."
  },
  {
   "id": "pg28054",
@@ -41,6 +42,12 @@
    "nth": 1
   },
   "levels": [
+   {
+    "name": "epilogue",
+    "re": "^(EPILOGUE)$",
+    "label": true,
+    "prefix": ""
+   },
    {
     "name": "part",
     "re": "^PART ([IVX]+)$"
@@ -57,6 +64,13 @@
   "map": {
    "group": "book",
    "unit": "chapter"
+  },
+  "aliases": {
+   "EPILOGUE": "Epilogue"
+  },
+  "end": {
+   "re": "^FOOTNOTES$",
+   "nth": 1
   }
  },
  {
@@ -72,14 +86,23 @@
   },
   "levels": [
    {
+    "name": "epilogue",
+    "re": "^(EPILOGUE)$",
+    "label": true,
+    "prefix": ""
+   },
+   {
     "name": "part",
     "re": "^PART ([IVX]+)$"
    },
    {
     "name": "chapter",
-    "re": "^CHAPTER ([IVX]+)$"
+    "re": "^(?:CHAPTER )?([IVX]+)$"
    }
-  ]
+  ],
+  "aliases": {
+   "EPILOGUE": "Epilogue"
+  }
  },
  {
   "id": "pg600",
@@ -274,7 +297,11 @@
     "name": "chapter",
     "re": "^([IVX]+)$"
    }
-  ]
+  ],
+  "end": {
+   "re": "^TABLE$",
+   "nth": 1
+  }
  },
  {
   "id": "pg34580",
@@ -366,9 +393,13 @@
    },
    {
     "name": "section",
-    "re": "^(\\d+)\\.$"
+    "re": "^(\\d+)\\.?$"
    }
-  ]
+  ],
+  "end": {
+   "re": "^PEOPLES AND COUNTRIES\\. Translated by J\\. M\\. KENNEDY\\.$",
+   "nth": 1
+  }
  },
  {
   "id": "pg4363",
@@ -388,9 +419,14 @@
    },
    {
     "name": "section",
-    "re": "^(\\d+)\\. "
+    "re": "^(\\d+)A?\\.(?:--|\\s|$)",
+    "rest": true
    }
-  ]
+  ],
+  "end": {
+   "re": "^FROM THE HEIGHTS$",
+   "nth": 1
+  }
  },
  {
   "id": "pg5652",
@@ -466,7 +502,11 @@
     "prefix": "",
     "re": "^([A-C])\\. ?[A-ZÄÖÜ]"
    }
-  ]
+  ],
+  "end": {
+   "re": "^Ende dieses Projekt Gutenberg",
+   "nth": 1
+  }
  },
  {
   "id": "pg1399",
@@ -561,7 +601,11 @@
     "name": "chapter",
     "re": "^CHAPTER\\s+([IVXL]+)\\.$"
    }
-  ]
+  ],
+  "end": {
+   "re": "^\\[Transcribists note:",
+   "nth": 1
+  }
  },
  {
   "id": "pg64908",
