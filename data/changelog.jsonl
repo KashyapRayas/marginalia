@@ -328,3 +328,40 @@
 {"at":"2026-12-14T12:43:53.774Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"carlyle"}
 {"at":"2026-12-14T12:43:55.379Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"darwin"}
 {"at":"2026-12-14T12:43:57.017Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"fichte"}
+{"at":"2026-12-14T12:58:14.085Z","by":"claude","action":"create","collection":"thinkers","id":"locke","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.093Z","by":"claude","action":"create","collection":"thinkers","id":"hume","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.099Z","by":"claude","action":"create","collection":"thinkers","id":"bentham","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.105Z","by":"claude","action":"create","collection":"thinkers","id":"joseph-de-maistre","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.114Z","by":"claude","action":"create","collection":"thinkers","id":"malthus","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.119Z","by":"claude","action":"create","collection":"thinkers","id":"comte","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.125Z","by":"claude","action":"create","collection":"thinkers","id":"john-stuart-mill","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.131Z","by":"claude","action":"create","collection":"thinkers","id":"buckle","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.137Z","by":"claude","action":"create","collection":"thinkers","id":"grant-allen","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.143Z","by":"claude","action":"create","collection":"works","id":"malthus-essay-population","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.149Z","by":"claude","action":"create","collection":"links","id":"notes-underground--buckle--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.154Z","by":"claude","action":"create","collection":"links","id":"idiot--malthus--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.160Z","by":"claude","action":"create","collection":"links","id":"anna-karenina--mill--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.167Z","by":"claude","action":"create","collection":"links","id":"war-and-peace--buckle--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.172Z","by":"claude","action":"create","collection":"links","id":"what-is-art--malthus-essay--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.178Z","by":"claude","action":"create","collection":"links","id":"what-is-art--grant-allen--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.184Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--maistre--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.190Z","by":"claude","action":"create","collection":"links","id":"kingdom-of-god--darwin--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.195Z","by":"claude","action":"create","collection":"links","id":"twilight--malthus--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.201Z","by":"claude","action":"create","collection":"links","id":"twilight--buckle--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.208Z","by":"claude","action":"create","collection":"links","id":"genealogy--buckle--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.213Z","by":"claude","action":"create","collection":"links","id":"twilight--comte--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.219Z","by":"claude","action":"create","collection":"links","id":"bge--comte--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.225Z","by":"claude","action":"create","collection":"links","id":"bge--hume--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.230Z","by":"claude","action":"create","collection":"links","id":"bge--locke--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.236Z","by":"claude","action":"create","collection":"links","id":"bge--bentham--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.243Z","by":"claude","action":"create","collection":"links","id":"bge--mill--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:14.248Z","by":"claude","action":"create","collection":"links","id":"untimely--hume--references","note":"Ring 10 (Hume, Mill, Buckle and Malthus)"}
+{"at":"2026-12-14T12:58:23.004Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"bentham"}
+{"at":"2026-12-14T12:58:24.622Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"buckle"}
+{"at":"2026-12-14T12:58:26.241Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"comte"}
+{"at":"2026-12-14T12:58:27.904Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"grant-allen"}
+{"at":"2026-12-14T12:58:29.516Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"hume"}
+{"at":"2026-12-14T12:58:31.125Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"john-stuart-mill"}
+{"at":"2026-12-14T12:58:32.766Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"joseph-de-maistre"}
+{"at":"2026-12-14T12:58:34.387Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"locke"}
+{"at":"2026-12-14T12:58:36.117Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"malthus"}

@@ -138,10 +138,26 @@
       "note": "Added Aristotle, Baumgarten, Fichte, Carlyle and Darwin (with The Descent of Man), from Tolstoy’s survey of aesthetics in What Is Art?, Nietzsche’s Birth of Tragedy, Untimely Meditations, Beyond Good and Evil and Twilight of the Idols, and Crime and Punishment, where Lebeziatnikov expounds Darwin and Fourier to Luzhin. Every link is confirmed in a public-domain translation at the place it cites. Not added: passing lists (Darwinism in Demons, Fichte in War and Peace and Beyond Good and Evil §244, Aristotle beside Socrates and Plato in What Is Art?), and F. A. Lange, still with no checkable passage."
     },
     {
-      "label": "Hume, Mill and the English evolutionists",
+      "label": "Hume, Mill, Buckle and Malthus",
+      "state": "done",
+      "thinkers": [
+        "locke",
+        "hume",
+        "bentham",
+        "joseph-de-maistre",
+        "malthus",
+        "comte",
+        "john-stuart-mill",
+        "buckle",
+        "grant-allen"
+      ],
+      "note": "Added Locke, Hume, Bentham, Joseph de Maistre, Malthus (with An Essay on the Principle of Population), Comte, John Stuart Mill, Buckle and Grant Allen. They come from Notes from Underground (Buckle), The Idiot (Lebedeff on Malthus), Anna Karenina (Levin reading Mill), War and Peace (Buckle in the Second Epilogue), What Is Art? and The Kingdom of God Is Within You, and Nietzsche’s Beyond Good and Evil, Genealogy, Untimely Meditations and Twilight of the Idols. Every link is confirmed in a public-domain translation at the place it cites. Not added: one-line caricatures in passing lists (Mill and Michelet in Twilight, Skirmishes §1), the capitalist named Malthus in Anna Karenina, who is a different person, and F. A. Lange, who appears only in a translator’s introduction to Stirner."
+    },
+    {
+      "label": "The French: Pascal, George Sand, Hugo, Balzac and Zola",
       "state": "next",
       "thinkers": [],
-      "note": "Queued from this ring and earlier ones: Malthus (Twilight, “Anti-Darwin”), John Stuart Mill (Twilight and Beyond Good and Evil), Hume and Locke (Beyond Good and Evil §252), Grant Allen and Joseph de Maistre (What Is Art?), and F. A. Lange if a checkable passage turns up."
+      "note": "Queued from the cached texts: George Sand and Balzac (Demons; Twilight), Pascal (Demons; Beyond Good and Evil; Twilight), Victor Hugo (The Brothers Karamazov; What Is Art?), Zola and Guyau (What Is Art?), Galiani and Stendhal (Beyond Good and Evil), Renan already in the catalog with more passages to check."
     }
   ]
 }

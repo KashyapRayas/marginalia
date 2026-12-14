@@ -54,6 +54,15 @@
     "wikidata": "Q192885"
   },
   {
+    "id": "bentham",
+    "name": "Jeremy Bentham",
+    "born": 1748,
+    "died": 1832,
+    "origin": "England",
+    "summary": "English philosopher and legal reformer who founded utilitarianism: the right act is the one that brings the greatest happiness of the greatest number.",
+    "wikidata": "Q60887"
+  },
+  {
     "id": "berdyaev",
     "name": "Nikolai Berdyaev",
     "born": 1874,
@@ -76,6 +85,15 @@
       "russian-nihilism"
     ],
     "wikidata": "Q62831"
+  },
+  {
+    "id": "buckle",
+    "name": "Henry Thomas Buckle",
+    "born": 1821,
+    "died": 1862,
+    "origin": "England",
+    "summary": "English historian whose unfinished History of Civilization in England (1857–61) looked for general laws of history and credited progress to the growth of knowledge rather than to morals or religion.",
+    "wikidata": "Q435699"
   },
   {
     "id": "camus",
@@ -137,6 +155,15 @@
       "utopian-socialism"
     ],
     "wikidata": "Q192331"
+  },
+  {
+    "id": "comte",
+    "name": "Auguste Comte",
+    "born": 1798,
+    "died": 1857,
+    "origin": "France",
+    "summary": "French philosopher who founded positivism and named sociology. Late in life he proposed a \"Religion of Humanity\" with its own priesthood and calendar of saints.",
+    "wikidata": "Q12718"
   },
   {
     "id": "dante",
@@ -317,6 +344,15 @@
     "wikidata": "Q555693"
   },
   {
+    "id": "grant-allen",
+    "name": "Grant Allen",
+    "born": 1848,
+    "died": 1899,
+    "origin": "Canada",
+    "summary": "Canadian-born writer and popularizer of science, a follower of Herbert Spencer, whose Physiological Aesthetics (1877) explained the pleasure of beauty in terms of the nervous system.",
+    "wikidata": "Q725248"
+  },
+  {
     "id": "hegel",
     "name": "G. W. F. Hegel",
     "born": 1770,
@@ -363,6 +399,15 @@
     "wikidata": "Q41155"
   },
   {
+    "id": "hume",
+    "name": "David Hume",
+    "born": 1711,
+    "died": 1776,
+    "origin": "Scotland",
+    "summary": "Scottish empiricist and sceptic. His doubts about causation and induction, Kant said, woke him from his \"dogmatic slumber\".",
+    "wikidata": "Q37160"
+  },
+  {
     "id": "husserl",
     "name": "Edmund Husserl",
     "born": 1859,
@@ -385,6 +430,24 @@
       "existentialism"
     ],
     "wikidata": "Q76509"
+  },
+  {
+    "id": "john-stuart-mill",
+    "name": "John Stuart Mill",
+    "born": 1806,
+    "died": 1873,
+    "origin": "England",
+    "summary": "English philosopher and economist, Bentham's heir in utilitarianism, and author of A System of Logic, Principles of Political Economy (1848) and On Liberty (1859).",
+    "wikidata": "Q50020"
+  },
+  {
+    "id": "joseph-de-maistre",
+    "name": "Joseph de Maistre",
+    "born": 1753,
+    "died": 1821,
+    "origin": "Savoy",
+    "summary": "Savoyard diplomat and Catholic counter-revolutionary who defended throne and altar against the French Revolution. He was Sardinia's envoy in St Petersburg from 1803 to 1817.",
+    "wikidata": "Q309854"
   },
   {
     "id": "kafka",
@@ -444,6 +507,15 @@
     "wikidata": "Q46599"
   },
   {
+    "id": "locke",
+    "name": "John Locke",
+    "born": 1632,
+    "died": 1704,
+    "origin": "England",
+    "summary": "English philosopher who argued in An Essay Concerning Human Understanding (1689) that all ideas come from experience. His Two Treatises of Government shaped liberal political thought.",
+    "wikidata": "Q9353"
+  },
+  {
     "id": "lucretius",
     "name": "Lucretius",
     "born": -94,
@@ -451,6 +523,15 @@
     "origin": "Rome",
     "summary": "Roman poet (birth year uncertain, c. 99–94 BCE) whose single long poem sets out Epicurus's physics and his case against fear of the gods and of death.",
     "wikidata": "Q47154"
+  },
+  {
+    "id": "malthus",
+    "name": "Thomas Robert Malthus",
+    "born": 1766,
+    "died": 1834,
+    "origin": "England",
+    "summary": "English clergyman and economist whose Essay on the Principle of Population (1798) argued that population outgrows the food supply unless held back by misery, vice or restraint.",
+    "wikidata": "Q13526"
   },
   {
     "id": "marcus-aurelius",

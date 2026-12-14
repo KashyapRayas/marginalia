@@ -744,6 +744,19 @@
     "original_title": "Герой нашего времени"
   },
   {
+    "id": "malthus-essay-population",
+    "title": "An Essay on the Principle of Population",
+    "author": "malthus",
+    "year": 1798,
+    "form": "treatise",
+    "overview": "Malthus argues that population, left unchecked, grows faster than the means of feeding it, so that poverty and hunger are not accidents of bad government but a standing pressure on every society.",
+    "key_points": [
+      "Population tends to grow geometrically, food supply only arithmetically.",
+      "Population is held down by \"positive\" checks such as famine, disease and war, and by \"preventive\" ones such as late marriage.",
+      "Against Godwin and Condorcet: no reform can abolish poverty for good."
+    ]
+  },
+  {
     "id": "marcus-meditations",
     "title": "Meditations",
     "author": "marcus-aurelius",

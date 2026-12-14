@@ -1899,5 +1899,329 @@
    "section": 5
   },
   "expect_label": "\"Things I Owe to the Ancients\", §5"
+ },
+ {
+  "link": "notes-underground--buckle--references",
+  "kind": "text",
+  "text": "pg600",
+  "all": [
+   "following Buckle",
+   "softer"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 7
+  },
+  "expect_label": "Part I, ch. 7"
+ },
+ {
+  "link": "notes-underground--buckle--references",
+  "kind": "text",
+  "text": "pg600",
+  "all": [
+   "nineteenth century in which Buckle lived"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 7
+  },
+  "expect_label": "Part I, ch. 7"
+ },
+ {
+  "link": "idiot--malthus--references",
+  "kind": "text",
+  "text": "pg2638",
+  "all": [
+   "Malthus was a friend of humanity",
+   "devourer"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 4
+  },
+  "expect_label": "Part III, ch. 4"
+ },
+ {
+  "link": "anna-karenina--mill--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "Bentham and Mill"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 3
+  },
+  "expect_label": "Part I, ch. 3"
+ },
+ {
+  "link": "anna-karenina--mill--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "in Mill, for instance",
+   "political economy"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 29
+  },
+  "expect_label": "Part III, ch. 29"
+ },
+ {
+  "link": "war-and-peace--buckle--references",
+  "kind": "text",
+  "text": "pg2600",
+  "all": [
+   "from Gibbon to Buckle"
+  ],
+  "expect": {
+   "epilogue": "SECOND",
+   "chapter": 1
+  },
+  "expect_label": "Second Epilogue, ch. 1"
+ },
+ {
+  "link": "war-and-peace--buckle--references",
+  "kind": "text",
+  "text": "pg2600",
+  "all": [
+   "as Buckle did",
+   "handle"
+  ],
+  "expect": {
+   "epilogue": "SECOND",
+   "chapter": 3
+  },
+  "expect_label": "Second Epilogue, ch. 3"
+ },
+ {
+  "link": "what-is-art--malthus-essay--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "theory expounded by Malthus",
+   "geometrical progression"
+  ],
+  "expect": {
+   "chapter": 7
+  },
+  "expect_label": "ch. 7"
+ },
+ {
+  "link": "what-is-art--grant-allen--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Grant Allen is a follower of Spencer",
+   "physical origin"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--grant-allen--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Grant Allen",
+   "physiological-evolutionary"
+  ],
+  "expect": {
+   "chapter": 5
+  },
+  "expect_label": "ch. 5"
+ },
+ {
+  "link": "kingdom-of-god--maistre--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "revealed to Joseph de Maistre",
+   "sacrifice"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--maistre--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "I hold with Joseph de Maistre",
+   "divine law"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "kingdom-of-god--darwin--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "I hold with Darwin",
+   "law of nature"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "twilight--malthus--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "confound Malthus with nature"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 14
+  },
+  "expect_label": "Skirmishes, §14"
+ },
+ {
+  "link": "twilight--buckle--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "in the style of Buckle",
+   "Carlyle"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 44
+  },
+  "expect_label": "Skirmishes, §44"
+ },
+ {
+  "link": "genealogy--buckle--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "notorious case of Buckle",
+   "plebeianism"
+  ],
+  "expect": {
+   "chapter": "FIRST ESSAY",
+   "section": 4
+  },
+  "expect_label": "First Essay, §4"
+ },
+ {
+  "link": "twilight--comte--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Auguste Comte",
+   "Jesuits"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 4
+  },
+  "expect_label": "Skirmishes, §4"
+ },
+ {
+  "link": "bge--comte--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Auguste Comte.s Sociology",
+   "Catholic"
+  ],
+  "expect": {
+   "chapter": 3,
+   "section": 48
+  },
+  "expect_label": "Ch. III, §48"
+ },
+ {
+  "link": "bge--hume--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "AGAINST Hume that Kant",
+   "Hobbes, Hume, and Locke"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 252
+  },
+  "expect_label": "Ch. VIII, §252"
+ },
+ {
+  "link": "bge--locke--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Locke.s superficiality",
+   "origin of ideas"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 20
+  },
+  "expect_label": "Ch. I, §20"
+ },
+ {
+  "link": "bge--locke--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "MEPRISE LOCKE"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 252
+  },
+  "expect_label": "Ch. VIII, §252"
+ },
+ {
+  "link": "bge--bentham--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "footsteps of Bentham",
+   "utilitarians"
+  ],
+  "expect": {
+   "chapter": 7,
+   "section": 228
+  },
+  "expect_label": "Ch. VII, §228"
+ },
+ {
+  "link": "bge--mill--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "John Stuart Mill",
+   "mediocre"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 253
+  },
+  "expect_label": "Ch. VIII, §253"
+ },
+ {
+  "link": "untimely--hume--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "satirically by David Hume"
+  ],
+  "expect": {
+   "chapter": "THE USE AND ABUSE",
+   "section": 1
+  },
+  "expect_label": "\"The Use and Abuse of History\", §1"
  }
 ]

@@ -16,6 +16,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "anna-karenina--mill--references",
+    "from": "tolstoy-anna-karenina",
+    "to": "john-stuart-mill",
+    "type": "references",
+    "locator": "Part I, ch. 3; Part III, ch. 29",
+    "claim": "Oblonsky skims a newspaper article that alludes to Bentham and Mill. Later Levin studies Mill's political economy hoping for answers about Russian farming, and finds laws drawn from European conditions that do not fit Russia.",
+    "sources": [
+      {
+        "source": "text-tolstoy-anna-karenina",
+        "locator": "Part I, ch. 3; Part III, ch. 29"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "anna-karenina--symposium--references",
     "from": "tolstoy-anna-karenina",
     "to": "plato-symposium",
@@ -212,12 +228,60 @@
     ]
   },
   {
+    "id": "bge--bentham--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "bentham",
+    "type": "references",
+    "locator": "Ch. VII, §228",
+    "claim": "Nietzsche mocks the English utilitarians for plodding in Bentham's footsteps, as Bentham plodded in Helvétius's, without a single new thought.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VII, §228"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--carlyle--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "carlyle",
     "type": "references",
     "locator": "Ch. VIII, §252",
     "claim": "Nietzsche calls Carlyle a half-actor and rhetorician who hid under passionate grimaces what England lacked: real power of intellect.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §252"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--comte--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "comte",
+    "type": "references",
+    "locator": "Ch. III, §48",
+    "claim": "Nietzsche finds Comte's sociology Catholic and un-German, with Roman logic in its instincts.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. III, §48"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--hume--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "hume",
+    "type": "references",
+    "locator": "Ch. VIII, §252",
+    "claim": "Nietzsche names Hume with Hobbes and Locke as the English who lowered the idea of a philosopher for more than a century, and says it was against Hume that Kant rose.",
     "sources": [
       {
         "source": "text-nietzsche-beyond-good-evil",
@@ -238,6 +302,38 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. I, §5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--locke--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "locke",
+    "type": "references",
+    "locator": "Ch. I, §20; Ch. VIII, §252",
+    "claim": "Nietzsche rejects \"Locke's superficiality\" about the origin of ideas, and later approves Schelling's \"I despise Locke\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. I, §20; Ch. VIII, §252"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--mill--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "john-stuart-mill",
+    "type": "references",
+    "locator": "Ch. VIII, §253",
+    "claim": "Nietzsche names Mill with Darwin and Spencer as respectable but mediocre Englishmen now gaining sway over middle-class European taste: minds suited to collecting small facts and drawing conclusions from them.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §253"
       }
     ],
     "added_by": "claude",
@@ -931,6 +1027,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "genealogy--buckle--references",
+    "from": "nietzsche-genealogy",
+    "to": "buckle",
+    "type": "references",
+    "locator": "First Essay, §4",
+    "claim": "Nietzsche calls Buckle the notorious case of the democratic prejudice in history, in whom the plebeian spirit of modern England broke out \"like a slimy volcano\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "First Essay, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "genealogy--ree-origin--references",
     "from": "nietzsche-genealogy",
     "to": "ree-origin-moral",
@@ -975,6 +1087,22 @@
       },
       {
         "source": "wiki-idiot"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "idiot--malthus--references",
+    "from": "dostoevsky-idiot",
+    "to": "malthus",
+    "type": "references",
+    "locator": "Part III, ch. 4",
+    "claim": "Lebedeff calls Malthus a friend of humanity with ill-founded moral principles, and says such a friend of humanity ends up its devourer.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-idiot",
+        "locator": "Part III, ch. 4"
       }
     ],
     "added_by": "claude",
@@ -1155,6 +1283,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "kingdom-of-god--darwin--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "darwin",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "In the same letters Vogüé writes that he holds \"with Darwin\" that violent struggle is a law of nature.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "kingdom-of-god--garrison-declaration--references",
     "from": "tolstoy-kingdom-of-god",
     "to": "garrison-declaration",
@@ -1165,6 +1309,22 @@
       {
         "source": "text-tolstoy-kingdom-of-god",
         "locator": "ch. 1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--maistre--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "joseph-de-maistre",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy quotes the Vicomte de Vogüé, who defends war by joining Joseph de Maistre's view of it as a divine law of redemption by sacrifice to Darwin's struggle for existence.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 6"
       }
     ],
     "added_by": "claude",
@@ -1428,6 +1588,22 @@
       },
       {
         "source": "frank-stir"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "notes-underground--buckle--references",
+    "from": "dostoevsky-notes-underground",
+    "to": "buckle",
+    "type": "references",
+    "locator": "Part I, ch. 7",
+    "claim": "The Underground Man compares the theory that people turn good by pursuing their own advantage to Buckle's claim that civilization makes mankind softer and less fit for war. Both follow logically, he says, yet blood flows in streams through the very century Buckle lived in.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-notes-underground",
+        "locator": "Part I, ch. 7"
       }
     ],
     "added_by": "claude",
@@ -1942,6 +2118,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "twilight--buckle--references",
+    "from": "nietzsche-twilight",
+    "to": "buckle",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §44",
+    "claim": "Nietzsche says the English understand the great man in only two ways: democratically, like Buckle, or religiously, like Carlyle.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §44"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--carlyle--references",
     "from": "nietzsche-twilight",
     "to": "carlyle",
@@ -1952,6 +2144,22 @@
       {
         "source": "text-nietzsche-twilight",
         "locator": "\"Skirmishes of an Untimely Man\", §12; §44"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--comte--references",
+    "from": "nietzsche-twilight",
+    "to": "comte",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §4",
+    "claim": "Nietzsche calls Comte the most intelligent of Jesuits, who wanted to lead the French back to Rome by way of science, and says he drew on The Imitation of Christ.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §4"
       }
     ],
     "added_by": "claude",
@@ -2016,6 +2224,22 @@
       {
         "source": "text-nietzsche-twilight",
         "locator": "\"Reason\" in Philosophy, §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--malthus--references",
+    "from": "nietzsche-twilight",
+    "to": "malthus",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §14",
+    "claim": "In \"Anti-Darwin\" Nietzsche says life is usually abundance, not want, and warns against confusing Malthus with nature.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §14"
       }
     ],
     "added_by": "claude",
@@ -2107,6 +2331,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "untimely--hume--references",
+    "from": "nietzsche-untimely",
+    "to": "hume",
+    "type": "references",
+    "locator": "\"On the Use and Abuse of History\", §1",
+    "claim": "Nietzsche cites David Hume's satire on people who console themselves that the next twenty years of life will be better than the last.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"On the Use and Abuse of History\", §1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "untimely--philosophy-unconscious--references",
     "from": "nietzsche-untimely",
     "to": "hartmann-philosophy-unconscious",
@@ -2149,6 +2389,22 @@
       {
         "source": "text-nietzsche-untimely",
         "locator": "\"David Strauss, the Confessor and the Writer\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "war-and-peace--buckle--references",
+    "from": "tolstoy-war-and-peace",
+    "to": "buckle",
+    "type": "references",
+    "locator": "Second Epilogue, ch. 1; ch. 3",
+    "claim": "Tolstoy says modern historians \"from Gibbon to Buckle\" still assume that individuals guide nations toward a known aim, and that Buckle threw out the idea of power without finding another way to handle history.",
+    "sources": [
+      {
+        "source": "text-tolstoy-war-and-peace",
+        "locator": "Second Epilogue, ch. 1; ch. 3"
       }
     ],
     "added_by": "claude",
@@ -2254,6 +2510,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "what-is-art--grant-allen--references",
+    "from": "tolstoy-what-is-art",
+    "to": "grant-allen",
+    "type": "references",
+    "locator": "ch. 3; ch. 5",
+    "claim": "Tolstoy summarises Grant Allen, a follower of Spencer, for whom beauty has a physical origin, and later files him under the \"physiological-evolutionary\" definitions of art.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3; ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "what-is-art--kant--references",
     "from": "tolstoy-what-is-art",
     "to": "kant",
@@ -2264,6 +2536,22 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 3; ch. 4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--malthus-essay--references",
+    "from": "tolstoy-what-is-art",
+    "to": "malthus-essay-population",
+    "type": "references",
+    "locator": "ch. 7",
+    "claim": "Tolstoy gives Malthus's theory of population growing geometrically and food arithmetically as an example of an unfounded theory accepted because it justifies the position of those who hold it.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 7"
       }
     ],
     "added_by": "claude",

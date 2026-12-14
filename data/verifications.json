@@ -4079,5 +4079,641 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 157,
+    "link": "notes-underground--buckle--references",
+    "kind": "text",
+    "patterns": [
+      "following Buckle",
+      "softer"
+    ],
+    "expected": "Part I, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg600",
+    "source_url": "https://www.gutenberg.org/ebooks/600",
+    "edition": "Notes from the Underground, tr. Constance Garnett (Project Gutenberg #600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 7",
+        "excerpt": "… is to my mind almost the same thing ... as to affirm, for instance,  following Buckle, that through civilisation mankind becomes softer, and consequently less bloodthirsty and less fitted for warfare. Logically it does seem to follow from his …",
+        "where": {
+          "part": 1,
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 158,
+    "link": "notes-underground--buckle--references",
+    "kind": "text",
+    "patterns": [
+      "nineteenth century in which Buckle lived"
+    ],
+    "expected": "Part I, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg600",
+    "source_url": "https://www.gutenberg.org/ebooks/600",
+    "edition": "Notes from the Underground, tr. Constance Garnett (Project Gutenberg #600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 7",
+        "excerpt": "… in the merriest way, as though it were champagne. Take the whole of the  nineteenth century in which Buckle lived. Take Napoleon—the Great and also the present one. Take North America—the eternal union. Take the farce of Schleswig-Holstein.... And …",
+        "where": {
+          "part": 1,
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 159,
+    "link": "idiot--malthus--references",
+    "kind": "text",
+    "patterns": [
+      "Malthus was a friend of humanity",
+      "devourer"
+    ],
+    "expected": "Part III, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2638",
+    "source_url": "https://www.gutenberg.org/ebooks/2638",
+    "edition": "The Idiot, tr. Eva Martin (Project Gutenberg #2638)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 4",
+        "excerpt": "“That has been seen already,” continued Lebedeff, not deigning to notice the interruption. “ Malthus was a friend of humanity, but, with ill-founded moral principles, the friend of humanity is the devourer of humanity, without mentioning his pride; for, touch …",
+        "where": {
+          "part": 3,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 160,
+    "link": "anna-karenina--mill--references",
+    "kind": "text",
+    "patterns": [
+      "Bentham and Mill"
+    ],
+    "expected": "Part I, ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 3",
+        "excerpt": "… progress,” etc., etc. He read another article, too, a financial one, which alluded to  Bentham and Mill, and dropped some innuendoes reflecting on the ministry. With his characteristic quickwittedness he caught the drift of each innuendo, divined whence it …",
+        "where": {
+          "part": 1,
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 161,
+    "link": "anna-karenina--mill--references",
+    "kind": "text",
+    "patterns": [
+      "in Mill, for instance",
+      "political economy"
+    ],
+    "expected": "Part III, ch. 29",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 29",
+        "excerpt": "… found nothing bearing on the scheme he had undertaken. In the books on political economy— in Mill, for instance, whom he studied first with great ardor, hoping every minute to find an answer to the questions that were engrossing him—he …",
+        "where": {
+          "part": 3,
+          "chapter": 29
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 162,
+    "link": "war-and-peace--buckle--references",
+    "kind": "text",
+    "patterns": [
+      "from Gibbon to Buckle"
+    ],
+    "expected": "Second Epilogue, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2600",
+    "source_url": "https://www.gutenberg.org/ebooks/2600",
+    "edition": "War and Peace, tr. Louise and Aylmer Maude (Project Gutenberg #2600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Second Epilogue, ch. 1",
+        "excerpt": "At the basis of the works of all the modern historians  from Gibbon to Buckle, despite their seeming disagreements and the apparent novelty of their outlooks, lie those two old, unavoidable assumptions.",
+        "where": {
+          "epilogue": "SECOND",
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 163,
+    "link": "war-and-peace--buckle--references",
+    "kind": "text",
+    "patterns": [
+      "as Buckle did",
+      "handle"
+    ],
+    "expected": "Second Epilogue, ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2600",
+    "source_url": "https://www.gutenberg.org/ebooks/2600",
+    "edition": "War and Peace, tr. Louise and Aylmer Maude (Project Gutenberg #2600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Second Epilogue, ch. 3",
+        "excerpt": "… at present expounded, can be dealt with, and anyone who breaks that handle off,  as Buckle did, without finding some other method of treating historical material, merely deprives himself of the one possible way of dealing with it. The …",
+        "where": {
+          "epilogue": "SECOND",
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 164,
+    "link": "what-is-art--malthus-essay--references",
+    "kind": "text",
+    "patterns": [
+      "theory expounded by Malthus",
+      "geometrical progression"
+    ],
+    "expected": "ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 7",
+        "excerpt": "… faith to that section of society. Such, for instance, was the celebrated and unfounded  theory expounded by Malthus, of the tendency of the population of the world to increase in geometrical progression, but of the means of sustenance to …",
+        "where": {
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 165,
+    "link": "what-is-art--grant-allen--references",
+    "kind": "text",
+    "patterns": [
+      "Grant Allen is a follower of Spencer",
+      "physical origin"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "Grant Allen is a follower of Spencer, and in his _Physiological Æsthetics_ (1877) he says that beauty has a physical origin. Æsthetic pleasures come from the contemplation of the beautiful, but the conception of beauty is obtained by a …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 166,
+    "link": "what-is-art--grant-allen--references",
+    "kind": "text",
+    "patterns": [
+      "Grant Allen",
+      "physiological-evolutionary"
+    ],
+    "expected": "ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5",
+        "excerpt": "… Darwin, Spencer), and (1 _b_) accompanied by a pleasurable excitement of the nervous system ( Grant Allen). This is the physiological-evolutionary definition. (2) Art is the external manifestation, by means of lines, colours, movements, sounds, or words, of emotions felt …",
+        "where": {
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 167,
+    "link": "kingdom-of-god--maistre--references",
+    "kind": "text",
+    "patterns": [
+      "revealed to Joseph de Maistre",
+      "sacrifice"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… union of the nations. Natural science has ratified in our day the mysterious law  revealed to Joseph de Maistre by the intuition of his genius and by meditation on fundamental truths; he saw the world redeeming itself from hereditary …",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 168,
+    "link": "kingdom-of-god--maistre--references",
+    "kind": "text",
+    "patterns": [
+      "I hold with Joseph de Maistre",
+      "divine law"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… Darwin that violent struggle is a law of nature which overrules all other laws;  I hold with Joseph de Maistre that it is a divine law; two different ways of describing the same thing. If by some impossible chance …",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 169,
+    "link": "kingdom-of-god--darwin--references",
+    "kind": "text",
+    "patterns": [
+      "I hold with Darwin",
+      "law of nature"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… me my view as to the possible success of the Universal Congress of Peace.  I hold with Darwin that violent struggle is a law of nature which overrules all other laws; I hold with Joseph de Maistre that it …",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 170,
+    "link": "twilight--malthus--references",
+    "kind": "text",
+    "patterns": [
+      "confound Malthus with nature"
+    ],
+    "expected": "Skirmishes, §14",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §14",
+        "excerpt": "… prodigality,—where there is a struggle, it is a struggle for power. We should not  confound Malthus with nature.—Supposing, however, that this struggle exists,—and it does indeed occur,—its result is unfortunately the very reverse of that which the Darwinian school …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 14
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 171,
+    "link": "twilight--buckle--references",
+    "kind": "text",
+    "patterns": [
+      "in the style of Buckle",
+      "Carlyle"
+    ],
+    "expected": "Skirmishes, §44",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §44",
+        "excerpt": "… knows only two ways of understanding the genius and the “great man”: either _democratically_  in the style of Buckle, or religiously after the manner of Carlyle.—The danger which great men and great ages represent, is simply extraordinary; every kind …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 44
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 172,
+    "link": "genealogy--buckle--references",
+    "kind": "text",
+    "patterns": [
+      "notorious case of Buckle",
+      "plebeianism"
+    ],
+    "expected": "First Essay, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"First Essay\", §4",
+        "excerpt": "… those of its own malice), particularly to Ethics and History, is shown by the  notorious case of Buckle: it was in Buckle that that _plebeianism_ of the modern spirit, which is of English origin, broke out once again from …",
+        "where": {
+          "chapter": "FIRST ESSAY",
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 173,
+    "link": "twilight--comte--references",
+    "kind": "text",
+    "patterns": [
+      "Auguste Comte",
+      "Jesuits"
+    ],
+    "expected": "Skirmishes, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §4",
+        "excerpt": "… even Parisiennes feel a little curious.—I am told that that _most intelligent_ of Jesuits,  Auguste Comte, who wished to lead his compatriots back to Rome by the circuitous route of science, drew his inspiration from this book. And I …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 174,
+    "link": "bge--comte--references",
+    "kind": "text",
+    "patterns": [
+      "Auguste Comte.s Sociology",
+      "Catholic"
+    ],
+    "expected": "Ch. III, §48",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3, §48",
+        "excerpt": "… whenever there is any Celtic blood in their origin! How Catholic, how un-German does  Auguste Comte's Sociology seem to us, with the Roman logic of its instincts! How Jesuitical, that amiable and shrewd cicerone of Port Royal, Sainte-Beuve, in …",
+        "where": {
+          "chapter": 3,
+          "section": 48
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 175,
+    "link": "bge--hume--references",
+    "kind": "text",
+    "patterns": [
+      "AGAINST Hume that Kant",
+      "Hobbes, Hume, and Locke"
+    ],
+    "expected": "Ch. VIII, §252",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §252",
+        "excerpt": "… depreciation of the idea of a \"philosopher\" for more than a century. It was  AGAINST Hume that Kant uprose and raised himself; it was Locke of whom Schelling RIGHTLY said, \"JE MEPRISE LOCKE\"; in the struggle against the English …",
+        "where": {
+          "chapter": 8,
+          "section": 252
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 176,
+    "link": "bge--locke--references",
+    "kind": "text",
+    "patterns": [
+      "Locke.s superficiality",
+      "origin of ideas"
+    ],
+    "expected": "Ch. I, §20",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §20",
+        "excerpt": "… also the spell of PHYSIOLOGICAL valuations and racial conditions.--So much by way of rejecting  Locke's superficiality with regard to the origin of ideas.",
+        "where": {
+          "chapter": 1,
+          "section": 20
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 177,
+    "link": "bge--locke--references",
+    "kind": "text",
+    "patterns": [
+      "MEPRISE LOCKE"
+    ],
+    "expected": "Ch. VIII, §252",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §252",
+        "excerpt": "… Kant uprose and raised himself; it was Locke of whom Schelling RIGHTLY said, \"JE  MEPRISE LOCKE\"; in the struggle against the English mechanical stultification of the world, Hegel and Schopenhauer (along with Goethe) were of one accord; the two …",
+        "where": {
+          "chapter": 8,
+          "section": 252
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 178,
+    "link": "bge--bentham--references",
+    "kind": "text",
+    "patterns": [
+      "footsteps of Bentham",
+      "utilitarians"
+    ],
+    "expected": "Ch. VII, §228",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 7, §228",
+        "excerpt": "… respectably they stalk on, stalk along (a Homeric metaphor expresses it better) in the  footsteps of Bentham, just as he had already stalked in the footsteps of the respectable Helvetius! (no, he was not a dangerous man, Helvetius, CE …",
+        "where": {
+          "chapter": 7,
+          "section": 228
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 179,
+    "link": "bge--mill--references",
+    "kind": "text",
+    "patterns": [
+      "John Stuart Mill",
+      "mediocre"
+    ],
+    "expected": "Ch. VIII, §253",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §253",
+        "excerpt": "… unpleasant conclusion, now that the influence of respectable but mediocre Englishmen--I may mention Darwin,  John Stuart Mill, and Herbert Spencer--begins to gain the ascendancy in the middle-class region of European taste. Indeed, who could doubt that it is a …",
+        "where": {
+          "chapter": 8,
+          "section": 253
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 180,
+    "link": "untimely--hume--references",
+    "kind": "text",
+    "patterns": [
+      "satirically by David Hume"
+    ],
+    "expected": "\"The Use and Abuse of History\", §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"The Use and Abuse of History\", §1",
+        "excerpt": "… consolation that the next twenty will be better: they are the men referred to  satirically by David Hume:--",
+        "where": {
+          "chapter": "THE USE AND ABUSE OF HISTORY",
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]
