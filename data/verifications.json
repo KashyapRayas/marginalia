@@ -10774,5 +10774,1314 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 405,
+    "link": "twilight--goethe--references",
+    "kind": "text",
+    "patterns": [
+      "No mere German, but a European event",
+      "return to nature",
+      "totality"
+    ],
+    "expected": "\"Skirmishes of an Untimely Man\", §49",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §49",
+        "excerpt": "_Goethe_.— No mere German, but a European event: a magnificent attempt to overcome the eighteenth century by means of a return to nature, by means of an ascent to the naturalness of the Renaissance, a kind of self-overcoming on the …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 49
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 406,
+    "link": "twilight--goethe--references",
+    "kind": "text",
+    "patterns": [
+      "Goethe is the last German whom I respect"
+    ],
+    "expected": "\"Skirmishes of an Untimely Man\", §51",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §51",
+        "excerpt": "Goethe is the last German whom I respect: he had understood three things as I understand them. We also agree as to the “cross.”[9] People often ask me why on earth I write in _German:_ nowhere am I less …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 51
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 407,
+    "link": "twilight--goethe--references",
+    "kind": "text",
+    "patterns": [
+      "Goethe did not understand the Greeks",
+      "orgiasm"
+    ],
+    "expected": "\"What I Owe to the Ancients\", §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Things I Owe to the Ancients\", §4",
+        "excerpt": "… have completely excluded any such thing from the potentialities of the Greek soul. _Consequently  Goethe did not understand the Greeks._ For it is only in the Dionysian mysteries, in the psychology of the Dionysian state, that the _fundamental fact_ …",
+        "where": {
+          "chapter": "THINGS I OWE TO THE ANCIENTS",
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 408,
+    "link": "twilight--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "Schopenhauer, the last German who is to be reckoned with",
+      "denial",
+      "Christian interpretation"
+    ],
+    "expected": "\"Skirmishes of an Untimely Man\", §21",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §21",
+        "excerpt": "_Schopenhauer._— Schopenhauer, the last German who is to be reckoned with (—who is a European event like Goethe, Hegel, or Heinrich Heine, and who is not merely local, national), is for a psychologist a case of the first rank: I …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 21
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 409,
+    "link": "twilight--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "Schopenhauer speaks of beauty",
+      "procreat",
+      "Plato"
+    ],
+    "expected": "\"Skirmishes of an Untimely Man\", §22",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §22",
+        "excerpt": "Let me point to one single instance.  Schopenhauer speaks of beauty with melancholy ardour,—why in sooth does he do this? Because in beauty he sees a bridge on which one can travel further, or which stimulates one’s desire to …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 22
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 410,
+    "link": "twilight--rousseau--references",
+    "kind": "text",
+    "patterns": [
+      "But Rousseau.whither did he want to return",
+      "canaille",
+      "doctrine of equality"
+    ],
+    "expected": "\"Skirmishes of an Untimely Man\", §48",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §48",
+        "excerpt": "… (for instance _in rebus tacticis,_ and still more, as military experts know, in strategy).  But Rousseau—whither did he want to return? Rousseau this first modern man, idealist and _canaille_ in one person; who was in need of moral “dignity,” …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 48
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 411,
+    "link": "twilight--kant--references",
+    "kind": "text",
+    "patterns": [
+      "Kant \\(after all a Christian in disguise\\)",
+      "apparent",
+      "decadence"
+    ],
+    "expected": "\"Reason\" in Philosophy, §6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"“reason” in Philosophy\", §6",
+        "excerpt": "… a “true” and an “apparent” world, whether after the manner of Christianity or of  Kant (after all a Christian in disguise), is only a sign of decadence,—a symptom of _degenerating_ life. The fact that the artist esteems the appearance …",
+        "where": {
+          "chapter": "“REASON” IN PHILOSOPHY",
+          "section": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 412,
+    "link": "twilight--kant--references",
+    "kind": "text",
+    "patterns": [
+      "Kant, the antipodes of Goethe",
+      "sundering of reason"
+    ],
+    "expected": "\"Skirmishes of an Untimely Man\", §49",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §49",
+        "excerpt": "… sundering of reason, sensuality, feeling and will (as preached with most repulsive scholasticism by  Kant, the antipodes of Goethe); he disciplined himself into a harmonious whole, he _created_ himself. Goethe in the midst of an age of unreal sentiment, …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 49
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 413,
+    "link": "twilight--renan--references",
+    "kind": "text",
+    "patterns": [
+      "Renan who, even in those rare cases",
+      "gospel of the humble",
+      "priest"
+    ],
+    "expected": "\"Skirmishes of an Untimely Man\", §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §2",
+        "excerpt": "_Renan._—Theology, or the corruption of reason by original sin (Christianity). Proof of this,— Renan who, even in those rare cases where he ventures to say either Yes or No on a general question, invariably misses the point with painful regularity. …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 414,
+    "link": "twilight--george-eliot--references",
+    "kind": "text",
+    "patterns": [
+      "G\\. Eliot",
+      "Christian morality",
+      "Christianity is a system"
+    ],
+    "expected": "\"Skirmishes of an Untimely Man\", §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §5",
+        "excerpt": "_ G. Eliot._—They are rid of the Christian God and therefore think it all the more incumbent upon them to hold tight to Christian morality: this is an English way of reasoning; but let us not take it ill in …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 415,
+    "link": "genealogy--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "Richard Wagner paying homage to chastity",
+      "Luther.s Wedding"
+    ],
+    "expected": "Third Essay, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §2",
+        "excerpt": "… have often been consulted, what is the meaning, for example, of an artist like  Richard Wagner paying homage to chastity in his old age? He had always done so, of course, in a certain sense, but it was not …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 416,
+    "link": "genealogy--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "Wagnerian Parsifal",
+      "seriously"
+    ],
+    "expected": "Third Essay, §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §3",
+        "excerpt": "… _seriously_? One might be tempted to suppose the contrary, even to wish it--that the  Wagnerian Parsifal was meant joyously, like a concluding play of a trilogy or satyric drama, in which Wagner the tragedian wished to take farewell of …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 417,
+    "link": "genealogy--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "Richard Wagner_? take",
+      "Schopenhauer for his covering man"
+    ],
+    "expected": "Third Essay, §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §5",
+        "excerpt": "… by themselves, standing alone is opposed to their deepest instincts. So, for example, did _ Richard Wagner_ take, \"when the time had come,\" the philosopher Schopenhauer for his covering man in front, for his rampart. Who would consider it even …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 418,
+    "link": "genealogy--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "Schopenhauer has made use of the Kantian treatment"
+    ],
+    "expected": "Third Essay, §6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §6",
+        "excerpt": "Schopenhauer has made use of the Kantian treatment of the æsthetic problem--though he certainly did not regard it with the Kantian eyes. Kant thought that he showed honour to art when he favoured and placed in the foreground those …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 419,
+    "link": "genealogy--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "Schopenhauer, who in practice treated sexuality as a personal enemy",
+      "needed enemies",
+      "without Hegel, woman, sensuality"
+    ],
+    "expected": "Third Essay, §7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §7",
+        "excerpt": "… even something to laugh at. For we must certainly not underestimate the fact that  Schopenhauer, who in practice treated sexuality as a personal enemy (including its tool, woman, that \"_instrumentum diaboli_\"), needed enemies to keep him in a good …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 420,
+    "link": "genealogy--kant--references",
+    "kind": "text",
+    "patterns": [
+      "Kant.s famous definition of the beautiful",
+      "pleases without interesting",
+      "promesse de bonheur"
+    ],
+    "expected": "Third Essay, §6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §6",
+        "excerpt": "… personal experience squats like a fat worm of crass error, as it does on  Kant's famous definition of the beautiful. \"That is beautiful,\" says Kant, \"which pleases without interesting.\" Without interesting! Compare this definition with this other one, made …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 421,
+    "link": "genealogy--spinoza--references",
+    "kind": "text",
+    "patterns": [
+      "This truth came insidiously enough to the consciousness of Spinoza",
+      "morsus conscienti",
+      "contrary to all expectation"
+    ],
+    "expected": "Second Essay, §15",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Second Essay\", §15",
+        "excerpt": "This truth came insidiously enough to the consciousness of Spinoza (to the disgust of his commentators, who (like Kuno Fischer, for instance) give themselves no end of _trouble_ to misunderstand him on this point), when one afternoon (as he …",
+        "where": {
+          "chapter": "SECOND ESSAY",
+          "section": 15
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 422,
+    "link": "genealogy--luther--references",
+    "kind": "text",
+    "patterns": [
+      "recollect Luther, the most",
+      "insolent peasant",
+      "with his God"
+    ],
+    "expected": "Third Essay, §22",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §22",
+        "excerpt": "… is _too_ delicate, and not only for primitive Christians; to take a contrast, just  recollect Luther, the most \"eloquent\" and insolent peasant whom Germany has had, think of the Lutherian tone, in which he felt quite the most in …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 22
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 423,
+    "link": "genealogy--plato--references",
+    "kind": "text",
+    "patterns": [
+      "Plato.s instinct felt this",
+      "greatest enemy of art",
+      "Plato _?versus_? Homer"
+    ],
+    "expected": "Third Essay, §25",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §25",
+        "excerpt": "… its side, is much more fundamentally opposed to the ascetic ideal than is science:  Plato's instinct felt this––Plato, the greatest enemy of art which Europe has produced up to the present. Plato _versus_ Homer, that is the complete, the …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 25
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 424,
+    "link": "antichrist--kant--references",
+    "kind": "text",
+    "patterns": [
+      "The success of Kant is merely a theological success",
+      "appearance"
+    ],
+    "expected": "§10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§10",
+        "excerpt": "… made \"appearance\"; an absolutely false world, that of being, had been turned into reality....  The success of Kant is merely a theological success; he was, like Luther and Leibnitz, but one more impediment to German integrity, already far from …",
+        "where": {
+          "section": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 425,
+    "link": "antichrist--kant--references",
+    "kind": "text",
+    "patterns": [
+      "Kant.s categorical imperative as _?dangerous to life"
+    ],
+    "expected": "§11",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§11",
+        "excerpt": "… every sacrifice before the Moloch of abstraction.--To think that no one has thought of  Kant's categorical imperative as _dangerous to life_!... The theological instinct alone took it under protection!--An action prompted by the life-instinct proves that it is a …",
+        "where": {
+          "section": 11
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 426,
+    "link": "antichrist--kant--references",
+    "kind": "text",
+    "patterns": [
+      "Kant tried to give a scientific flavour",
+      "practical reason"
+    ],
+    "expected": "§12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§12",
+        "excerpt": "… divine inspiration, conviction as the _criterion_ of truth. In the end, with \"German\" innocence,  Kant tried to give a scientific flavour to this form of corruption, this dearth of intellectual conscience, by calling it \"practical reason.\" He deliberately invented …",
+        "where": {
+          "section": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 427,
+    "link": "antichrist--luther--references",
+    "kind": "text",
+    "patterns": [
+      "A German monk, Luther, came to Rome",
+      "Renaissance",
+      "restored the church"
+    ],
+    "expected": "§61",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§61",
+        "excerpt": "… alone am longing for today--: by it Christianity would have been _swept away_!--What happened?  A German monk, Luther, came to Rome. This monk, with all the vengeful instincts of an unsuccessful priest in him, raised a rebellion _against_ the …",
+        "where": {
+          "section": 61
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 428,
+    "link": "antichrist--epicurus--references",
+    "kind": "text",
+    "patterns": [
+      "Epicurus was a _?typical d.cadent"
+    ],
+    "expected": "§30",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§30",
+        "excerpt": "… admixture of Greek vitality and nerve-force, is epicureanism, the theory of salvation of paganism.  Epicurus was a _typical décadent_: I was the first to recognize him.--The fear of pain, even of infinitely slight pain--the end of this _can_ be …",
+        "where": {
+          "section": 30
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 429,
+    "link": "antichrist--epicurus--references",
+    "kind": "text",
+    "patterns": [
+      "Epicurus made war upon",
+      "immortality",
+      "when Paul appeared"
+    ],
+    "expected": "§58",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§58",
+        "excerpt": "… pre-existent form, Epicurus had combatted. One has but to read Lucretius to know _what_  Epicurus made war upon--_not_ paganism, but \"Christianity,\" which is to say, the corruption of souls by means of the concepts of guilt, punishment and immortality.--He …",
+        "where": {
+          "section": 58
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 430,
+    "link": "antichrist--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "Schopenhauer was hostile to life",
+      "pity"
+    ],
+    "expected": "§7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§7",
+        "excerpt": "… upon the tendency that it conceals beneath sublime words: the tendency to _destroy life_.  Schopenhauer was hostile to life: that is why pity appeared to him as a virtue.... Aristotle, as every one knows, saw in pity a sickly …",
+        "where": {
+          "section": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 431,
+    "link": "antichrist--descartes--references",
+    "kind": "text",
+    "patterns": [
+      "it was Descartes who first",
+      "machina",
+      "illogical to set man apart"
+    ],
+    "expected": "§14",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§14",
+        "excerpt": "… all that, to be sure, he remains the most _interesting_!--As regards the lower animals,  it was Descartes who first had the really admirable daring to describe them as _machina_; the whole of our physiology is directed toward proving the …",
+        "where": {
+          "section": 14
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 432,
+    "link": "bge--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "Richard Wagner.s overture to the Mastersinger",
+      "German in the best and worst sense"
+    ],
+    "expected": "Ch. VIII, §240",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §240",
+        "excerpt": "I HEARD, once again for the first time,  Richard Wagner's overture to the Mastersinger: it is a piece of magnificent, gorgeous, heavy, latter-day art, which has the pride to presuppose two centuries of music as still living, in order …",
+        "where": {
+          "chapter": 8,
+          "section": 240
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 433,
+    "link": "bge--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "count Richard Wagner among them",
+      "later French romanticism",
+      "way to Rome"
+    ],
+    "expected": "Ch. VIII, §256",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §256",
+        "excerpt": "… Beethoven, Stendhal, Heinrich Heine, Schopenhauer: it must not be taken amiss if I also  count Richard Wagner among them, about whom one must not let oneself be deceived by his own misunderstandings (geniuses like him have seldom the right …",
+        "where": {
+          "chapter": 8,
+          "section": 256
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 434,
+    "link": "bge--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "Schopenhauer has given us to understand that the will alone",
+      "popular prejudice"
+    ],
+    "expected": "Ch. I, §19",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §19",
+        "excerpt": "… of the will as though it were the best-known thing in the world; indeed,  Schopenhauer has given us to understand that the will alone is really known to us, absolutely and completely known, without deduction or addition. But it …",
+        "where": {
+          "chapter": 1,
+          "section": 19
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 435,
+    "link": "bge--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "neminem laede",
+      "played the flute"
+    ],
+    "expected": "Ch. V, §186",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5, §186",
+        "excerpt": "… M.A. (1903).] \"the axiom about the purport of which all moralists are PRACTICALLY agreed:  neminem laede, immo omnes quantum potes juva--is REALLY the proposition which all moral teachers strive to establish, ... the REAL basis of ethics which has …",
+        "where": {
+          "chapter": 5,
+          "section": 186
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 436,
+    "link": "bge--plato--references",
+    "kind": "text",
+    "patterns": [
+      "something in the morality of Plato which does not really belong to Plato",
+      "Socratism",
+      "too noble"
+    ],
+    "expected": "Ch. V, §190",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5, §190",
+        "excerpt": "There is  something in the morality of Plato which does not really belong to Plato, but which only appears in his philosophy, one might say, in spite of him: namely, Socratism, for which he himself was too noble. \"No …",
+        "where": {
+          "chapter": 5,
+          "section": 190
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 437,
+    "link": "bge--plato--references",
+    "kind": "text",
+    "patterns": [
+      "joke Epicurus took the liberty of making on Plato",
+      "Dionysiokolakes",
+      "ACTORS"
+    ],
+    "expected": "Ch. I, §7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §7",
+        "excerpt": "How malicious philosophers can be! I know of nothing more stinging than the  joke Epicurus took the liberty of making on Plato and the Platonists; he called them Dionysiokolakes. In its original sense, and on the face of it, …",
+        "where": {
+          "chapter": 1,
+          "section": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 438,
+    "link": "bge--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "first appeared in the person of Socrates",
+      "laughed also at himself"
+    ],
+    "expected": "Ch. V, §191",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5, §191",
+        "excerpt": "… say, in conformity to purpose and utility--it is always the old moral problem that  first appeared in the person of Socrates, and had divided men's minds long before Christianity. Socrates himself, following, of course, the taste of his talent--that …",
+        "where": {
+          "chapter": 5,
+          "section": 191
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 439,
+    "link": "bge--epicurus--references",
+    "kind": "text",
+    "patterns": [
+      "the joke Epicurus took",
+      "Dionysiokolakes",
+      "school-teacher of Samos"
+    ],
+    "expected": "Ch. I, §7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §7",
+        "excerpt": "How malicious philosophers can be! I know of nothing more stinging than  the joke Epicurus took the liberty of making on Plato and the Platonists; he called them Dionysiokolakes. In its original sense, and on the face of it, …",
+        "where": {
+          "chapter": 1,
+          "section": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 440,
+    "link": "bge--descartes--references",
+    "kind": "text",
+    "patterns": [
+      "Since Descartes",
+      "conception of the soul",
+      "subject and predicate"
+    ],
+    "expected": "Ch. III, §54",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3, §54",
+        "excerpt": "What does all modern philosophy mainly do?  Since Descartes--and indeed more in defiance of him than on the basis of his procedure--an ATTENTAT has been made on the part of all philosophers on the old conception of the soul, …",
+        "where": {
+          "chapter": 3,
+          "section": 54
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 441,
+    "link": "bge--descartes--references",
+    "kind": "text",
+    "patterns": [
+      "Descartes, the father of rationalism",
+      "Descartes was superficial"
+    ],
+    "expected": "Ch. V, §191",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5, §191",
+        "excerpt": "… herd\") has hitherto triumphed. Unless one should make an exception in the case of  Descartes, the father of rationalism (and consequently the grandfather of the Revolution), who recognized only the authority of reason: but reason is only a tool, …",
+        "where": {
+          "chapter": 5,
+          "section": 191
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 442,
+    "link": "bge--goethe--references",
+    "kind": "text",
+    "patterns": [
+      "what Goethe really thought about the Germans",
+      "Napoleon",
+      "Indulgence towards its own and others. weaknesses"
+    ],
+    "expected": "Ch. VIII, §244",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 8, §244",
+        "excerpt": "… he acknowledged him to be right with regard to Fichte. It is a question  what Goethe really thought about the Germans?--But about many things around him he never spoke explicitly, and all his life he knew how to keep …",
+        "where": {
+          "chapter": 8,
+          "section": 244
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 443,
+    "link": "bge--renan--references",
+    "kind": "text",
+    "patterns": [
+      "even Ernest Renan",
+      "PRODUIT DE L.HOMME NORMAL",
+      "NIAISERIE RELIGIEUSE"
+    ],
+    "expected": "Ch. III, §48",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3, §48",
+        "excerpt": "… cicerone of Port Royal, Sainte-Beuve, in spite of all his hostility to Jesuits! And  even Ernest Renan: how inaccessible to us Northerners does the language of such a Renan appear, in whom every instant the merest touch of religious …",
+        "where": {
+          "chapter": 3,
+          "section": 48
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 444,
+    "link": "untimely--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "what is now taking place in Bayreuth",
+      "Wagner"
+    ],
+    "expected": "\"Richard Wagner in Bayreuth\", §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg5652",
+    "source_url": "https://www.gutenberg.org/ebooks/5652",
+    "edition": "Thoughts out of Season, Part I, tr. Anthony M. Ludovici (Project Gutenberg #5652)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Richard Wagner in Bayreuth\", §1",
+        "excerpt": "… discerning the proper time for action, to be concerned and anxious as to whether  what is now taking place in Bayreuth is really opportune and necessary. To us who are more confident, it is clear that he believes as …",
+        "where": {
+          "chapter": "RICHARD WAGNER IN BAYREUTH",
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 445,
+    "link": "untimely--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "dithyrambic dramatist before Wagner",
+      "schylus"
+    ],
+    "expected": "\"Richard Wagner in Bayreuth\", §7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg5652",
+    "source_url": "https://www.gutenberg.org/ebooks/5652",
+    "edition": "Thoughts out of Season, Part I, tr. Anthony M. Ludovici (Project Gutenberg #5652)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Richard Wagner in Bayreuth\", §7",
+        "excerpt": "… necessarily borrowed from Æschylus and the contemporary Greek artists--the only perfect examples of the  dithyrambic dramatist before Wagner. If attempts have been made to trace the most wonderful developments to inner obstacles or deficiencies, if, for instance, in Goethe's …",
+        "where": {
+          "chapter": "RICHARD WAGNER IN BAYREUTH",
+          "section": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 446,
+    "link": "untimely--goethe--references",
+    "kind": "text",
+    "patterns": [
+      "Goethe.s man is no such threatening force",
+      "sedative",
+      "Faust"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §4",
+        "excerpt": "Goethe's man is no such threatening force; in a certain sense he is a corrective and a sedative to those dangerous agitations of which Rousseau's man is a prey. Goethe himself in his youth followed the \"gospel of kindly …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 447,
+    "link": "untimely--rousseau--references",
+    "kind": "text",
+    "patterns": [
+      "three Images of Man",
+      "Rousseau",
+      "revolution",
+      "holy mother Nature"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §4",
+        "excerpt": "There are  three Images of Man fashioned by our modern time, which for a long while yet will urge mortal men to transfigure their own lives; they are the men of Rousseau, Goethe, and Schopenhauer. The first has the …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 448,
+    "link": "untimely--kant--references",
+    "kind": "text",
+    "patterns": [
+      "Kant held to his university",
+      "religious faith"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §3",
+        "excerpt": "… a formative limiting of one's self--is not embodied anew in every look and movement.  Kant held to his university, submitted to its regulations, and belonged, as his colleagues and students thought, to a definite religious faith: and naturally his …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 449,
+    "link": "untimely--kant--references",
+    "kind": "text",
+    "patterns": [
+      "effect of the Kantian philosophy on Heinrich von Kleist"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §3",
+        "excerpt": "… of truth itself could take the place of doubt. This was, for example, the  effect of the Kantian philosophy on Heinrich von Kleist. \"It was only a short time ago,\" he writes in his poignant way, \"that I became …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 450,
+    "link": "untimely--plato--references",
+    "kind": "text",
+    "patterns": [
+      "Plato even thought a new ideal state necessary",
+      "Niebuhr did Plato"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §8",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §8",
+        "excerpt": "… mere perversity; Socrates was sacrificed to the fathers' anger, for \"corrupting the youth,\" and  Plato even thought a new ideal state necessary to prevent the philosophers' growth from being dependent on the fathers' folly. It looks at present as …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 8
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 451,
+    "link": "untimely--hegel--references",
+    "kind": "text",
+    "patterns": [
+      "History understood in this Hegelian way",
+      "God.s sojourn upon earth",
+      "idolatry of the actual"
+    ],
+    "expected": "\"On the Use and Abuse of History\", §8",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"The Use and Abuse of History\", §8",
+        "excerpt": "History understood in this Hegelian way has been contemptuously called God's sojourn upon earth,--though the God was first created by the history. He, at any rate, became transparent and intelligible inside Hegelian skulls, and has risen through all the …",
+        "where": {
+          "chapter": "THE USE AND ABUSE OF HISTORY",
+          "section": 8
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 452,
+    "link": "untimely--hegel--references",
+    "kind": "text",
+    "patterns": [
+      "influence of this Hegelian philosophy",
+      "late-comer"
+    ],
+    "expected": "\"On the Use and Abuse of History\", §8",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"The Use and Abuse of History\", §8",
+        "excerpt": "… century that has not been made more dangerous by the enormous and still living  influence of this Hegelian philosophy. The belief that one is a late-comer in the world is, anyhow, harmful and degrading: but it must appear frightful …",
+        "where": {
+          "chapter": "THE USE AND ABUSE OF HISTORY",
+          "section": 8
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

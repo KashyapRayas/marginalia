@@ -5293,5 +5293,690 @@
    "section": 1
   },
   "expect_label": "Part First, ch. II, \"The Moderns\", §1"
+ },
+ {
+  "link": "twilight--goethe--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "No mere German, but a European event",
+   "return to nature",
+   "totality"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 49
+  },
+  "expect_label": "\"Skirmishes of an Untimely Man\", §49"
+ },
+ {
+  "link": "twilight--goethe--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Goethe is the last German whom I respect"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 51
+  },
+  "expect_label": "\"Skirmishes of an Untimely Man\", §51"
+ },
+ {
+  "link": "twilight--goethe--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Goethe did not understand the Greeks",
+   "orgiasm"
+  ],
+  "expect": {
+   "chapter": "THINGS I OWE",
+   "section": 4
+  },
+  "expect_label": "\"What I Owe to the Ancients\", §4"
+ },
+ {
+  "link": "twilight--schopenhauer--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Schopenhauer, the last German who is to be reckoned with",
+   "denial",
+   "Christian interpretation"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 21
+  },
+  "expect_label": "\"Skirmishes of an Untimely Man\", §21"
+ },
+ {
+  "link": "twilight--schopenhauer--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Schopenhauer speaks of beauty",
+   "procreat",
+   "Plato"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 22
+  },
+  "expect_label": "\"Skirmishes of an Untimely Man\", §22"
+ },
+ {
+  "link": "twilight--rousseau--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "But Rousseau.whither did he want to return",
+   "canaille",
+   "doctrine of equality"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 48
+  },
+  "expect_label": "\"Skirmishes of an Untimely Man\", §48"
+ },
+ {
+  "link": "twilight--kant--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Kant \\(after all a Christian in disguise\\)",
+   "apparent",
+   "decadence"
+  ],
+  "expect": {
+   "chapter": "“REASON” IN PHILOSOPHY",
+   "section": 6
+  },
+  "expect_label": "\"Reason\" in Philosophy, §6"
+ },
+ {
+  "link": "twilight--kant--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Kant, the antipodes of Goethe",
+   "sundering of reason"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 49
+  },
+  "expect_label": "\"Skirmishes of an Untimely Man\", §49"
+ },
+ {
+  "link": "twilight--renan--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Renan who, even in those rare cases",
+   "gospel of the humble",
+   "priest"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 2
+  },
+  "expect_label": "\"Skirmishes of an Untimely Man\", §2"
+ },
+ {
+  "link": "twilight--george-eliot--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "G\\. Eliot",
+   "Christian morality",
+   "Christianity is a system"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 5
+  },
+  "expect_label": "\"Skirmishes of an Untimely Man\", §5"
+ },
+ {
+  "link": "genealogy--wagner--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Richard Wagner paying homage to chastity",
+   "Luther.s Wedding"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 2
+  },
+  "expect_label": "Third Essay, §2"
+ },
+ {
+  "link": "genealogy--wagner--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Wagnerian Parsifal",
+   "seriously"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 3
+  },
+  "expect_label": "Third Essay, §3"
+ },
+ {
+  "link": "genealogy--wagner--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Richard Wagner_? take",
+   "Schopenhauer for his covering man"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 5
+  },
+  "expect_label": "Third Essay, §5"
+ },
+ {
+  "link": "genealogy--schopenhauer--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Schopenhauer has made use of the Kantian treatment"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 6
+  },
+  "expect_label": "Third Essay, §6"
+ },
+ {
+  "link": "genealogy--schopenhauer--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Schopenhauer, who in practice treated sexuality as a personal enemy",
+   "needed enemies",
+   "without Hegel, woman, sensuality"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 7
+  },
+  "expect_label": "Third Essay, §7"
+ },
+ {
+  "link": "genealogy--kant--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Kant.s famous definition of the beautiful",
+   "pleases without interesting",
+   "promesse de bonheur"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 6
+  },
+  "expect_label": "Third Essay, §6"
+ },
+ {
+  "link": "genealogy--spinoza--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "This truth came insidiously enough to the consciousness of Spinoza",
+   "morsus conscienti",
+   "contrary to all expectation"
+  ],
+  "expect": {
+   "chapter": "SECOND ESSAY",
+   "section": 15
+  },
+  "expect_label": "Second Essay, §15"
+ },
+ {
+  "link": "genealogy--luther--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "recollect Luther, the most",
+   "insolent peasant",
+   "with his God"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 22
+  },
+  "expect_label": "Third Essay, §22"
+ },
+ {
+  "link": "genealogy--plato--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Plato.s instinct felt this",
+   "greatest enemy of art",
+   "Plato _?versus_? Homer"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 25
+  },
+  "expect_label": "Third Essay, §25"
+ },
+ {
+  "link": "antichrist--kant--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "The success of Kant is merely a theological success",
+   "appearance"
+  ],
+  "expect": {
+   "section": 10
+  },
+  "expect_label": "§10"
+ },
+ {
+  "link": "antichrist--kant--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "Kant.s categorical imperative as _?dangerous to life"
+  ],
+  "expect": {
+   "section": 11
+  },
+  "expect_label": "§11"
+ },
+ {
+  "link": "antichrist--kant--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "Kant tried to give a scientific flavour",
+   "practical reason"
+  ],
+  "expect": {
+   "section": 12
+  },
+  "expect_label": "§12"
+ },
+ {
+  "link": "antichrist--luther--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "A German monk, Luther, came to Rome",
+   "Renaissance",
+   "restored the church"
+  ],
+  "expect": {
+   "section": 61
+  },
+  "expect_label": "§61"
+ },
+ {
+  "link": "antichrist--epicurus--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "Epicurus was a _?typical d.cadent"
+  ],
+  "expect": {
+   "section": 30
+  },
+  "expect_label": "§30"
+ },
+ {
+  "link": "antichrist--epicurus--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "Epicurus made war upon",
+   "immortality",
+   "when Paul appeared"
+  ],
+  "expect": {
+   "section": 58
+  },
+  "expect_label": "§58"
+ },
+ {
+  "link": "antichrist--schopenhauer--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "Schopenhauer was hostile to life",
+   "pity"
+  ],
+  "expect": {
+   "section": 7
+  },
+  "expect_label": "§7"
+ },
+ {
+  "link": "antichrist--descartes--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "it was Descartes who first",
+   "machina",
+   "illogical to set man apart"
+  ],
+  "expect": {
+   "section": 14
+  },
+  "expect_label": "§14"
+ },
+ {
+  "link": "bge--wagner--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Richard Wagner.s overture to the Mastersinger",
+   "German in the best and worst sense"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 240
+  },
+  "expect_label": "Ch. VIII, §240"
+ },
+ {
+  "link": "bge--wagner--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "count Richard Wagner among them",
+   "later French romanticism",
+   "way to Rome"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 256
+  },
+  "expect_label": "Ch. VIII, §256"
+ },
+ {
+  "link": "bge--schopenhauer--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Schopenhauer has given us to understand that the will alone",
+   "popular prejudice"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 19
+  },
+  "expect_label": "Ch. I, §19"
+ },
+ {
+  "link": "bge--schopenhauer--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "neminem laede",
+   "played the flute"
+  ],
+  "expect": {
+   "chapter": 5,
+   "section": 186
+  },
+  "expect_label": "Ch. V, §186"
+ },
+ {
+  "link": "bge--plato--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "something in the morality of Plato which does not really belong to Plato",
+   "Socratism",
+   "too noble"
+  ],
+  "expect": {
+   "chapter": 5,
+   "section": 190
+  },
+  "expect_label": "Ch. V, §190"
+ },
+ {
+  "link": "bge--plato--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "joke Epicurus took the liberty of making on Plato",
+   "Dionysiokolakes",
+   "ACTORS"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 7
+  },
+  "expect_label": "Ch. I, §7"
+ },
+ {
+  "link": "bge--socrates--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "first appeared in the person of Socrates",
+   "laughed also at himself"
+  ],
+  "expect": {
+   "chapter": 5,
+   "section": 191
+  },
+  "expect_label": "Ch. V, §191"
+ },
+ {
+  "link": "bge--epicurus--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "the joke Epicurus took",
+   "Dionysiokolakes",
+   "school-teacher of Samos"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 7
+  },
+  "expect_label": "Ch. I, §7"
+ },
+ {
+  "link": "bge--descartes--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Since Descartes",
+   "conception of the soul",
+   "subject and predicate"
+  ],
+  "expect": {
+   "chapter": 3,
+   "section": 54
+  },
+  "expect_label": "Ch. III, §54"
+ },
+ {
+  "link": "bge--descartes--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Descartes, the father of rationalism",
+   "Descartes was superficial"
+  ],
+  "expect": {
+   "chapter": 5,
+   "section": 191
+  },
+  "expect_label": "Ch. V, §191"
+ },
+ {
+  "link": "bge--goethe--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "what Goethe really thought about the Germans",
+   "Napoleon",
+   "Indulgence towards its own and others. weaknesses"
+  ],
+  "expect": {
+   "chapter": 8,
+   "section": 244
+  },
+  "expect_label": "Ch. VIII, §244"
+ },
+ {
+  "link": "bge--renan--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "even Ernest Renan",
+   "PRODUIT DE L.HOMME NORMAL",
+   "NIAISERIE RELIGIEUSE"
+  ],
+  "expect": {
+   "chapter": 3,
+   "section": 48
+  },
+  "expect_label": "Ch. III, §48"
+ },
+ {
+  "link": "untimely--wagner--references",
+  "kind": "text",
+  "text": "pg5652",
+  "all": [
+   "what is now taking place in Bayreuth",
+   "Wagner"
+  ],
+  "expect": {
+   "chapter": "RICHARD WAGNER IN BAYREUTH",
+   "section": 1
+  },
+  "expect_label": "\"Richard Wagner in Bayreuth\", §1"
+ },
+ {
+  "link": "untimely--wagner--references",
+  "kind": "text",
+  "text": "pg5652",
+  "all": [
+   "dithyrambic dramatist before Wagner",
+   "schylus"
+  ],
+  "expect": {
+   "chapter": "RICHARD WAGNER IN BAYREUTH",
+   "section": 7
+  },
+  "expect_label": "\"Richard Wagner in Bayreuth\", §7"
+ },
+ {
+  "link": "untimely--goethe--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "Goethe.s man is no such threatening force",
+   "sedative",
+   "Faust"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 4
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §4"
+ },
+ {
+  "link": "untimely--rousseau--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "three Images of Man",
+   "Rousseau",
+   "revolution",
+   "holy mother Nature"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 4
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §4"
+ },
+ {
+  "link": "untimely--kant--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "Kant held to his university",
+   "religious faith"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 3
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §3"
+ },
+ {
+  "link": "untimely--kant--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "effect of the Kantian philosophy on Heinrich von Kleist"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 3
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §3"
+ },
+ {
+  "link": "untimely--plato--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "Plato even thought a new ideal state necessary",
+   "Niebuhr did Plato"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 8
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §8"
+ },
+ {
+  "link": "untimely--hegel--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "History understood in this Hegelian way",
+   "God.s sojourn upon earth",
+   "idolatry of the actual"
+  ],
+  "expect": {
+   "chapter": "THE USE AND ABUSE OF HISTORY",
+   "section": 8
+  },
+  "expect_label": "\"On the Use and Abuse of History\", §8"
+ },
+ {
+  "link": "untimely--hegel--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "influence of this Hegelian philosophy",
+   "late-comer"
+  ],
+  "expect": {
+   "chapter": "THE USE AND ABUSE OF HISTORY",
+   "section": 8
+  },
+  "expect_label": "\"On the Use and Abuse of History\", §8"
  }
 ]

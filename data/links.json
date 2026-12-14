@@ -132,6 +132,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "antichrist--descartes--references",
+    "from": "nietzsche-antichrist",
+    "to": "descartes",
+    "type": "references",
+    "locator": "§14",
+    "claim": "Nietzsche praises Descartes's daring in calling animals machines, which all physiology now works to prove, but finds it illogical that he set man apart: we know man only so far as we treat him as a machine too.",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§14"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "antichrist--dostoevsky--references",
     "from": "nietzsche-antichrist",
     "to": "dostoevsky",
@@ -142,6 +158,54 @@
       {
         "source": "text-nietzsche-antichrist",
         "locator": "§31"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "antichrist--epicurus--references",
+    "from": "nietzsche-antichrist",
+    "to": "epicurus",
+    "type": "references",
+    "locator": "§30; §58",
+    "claim": "Nietzsche calls Epicurus a typical décadent, whose fear of pain points toward a religion of love; yet, as Lucretius shows, Epicurus fought the latent Christianity of guilt, punishment and immortality, and had won in Rome until Paul appeared.",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§30; §58"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "antichrist--kant--references",
+    "from": "nietzsche-antichrist",
+    "to": "kant",
+    "type": "references",
+    "locator": "§10–12",
+    "claim": "Nietzsche calls Kant's success merely theological, a back stair to the old ideal that turned reality into appearance. As a moralist Kant made virtue an impersonal duty, his categorical imperative a danger to life, and \"practical reason\" a scientific gloss on taking feelings and convictions for proofs.",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§10–12"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "antichrist--luther--references",
+    "from": "nietzsche-antichrist",
+    "to": "luther",
+    "type": "references",
+    "locator": "§61",
+    "claim": "In Nietzsche's account the Renaissance had all but conquered Christianity at its seat when Luther, a German monk with the vengefulness of a failed priest, came to Rome, saw only the papacy's corruption, and restored the Church by attacking it.",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§61"
       }
     ],
     "added_by": "claude",
@@ -206,6 +270,22 @@
       {
         "source": "text-nietzsche-antichrist",
         "locator": "§29 (also §§17, 31, 32)"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "antichrist--schopenhauer--references",
+    "from": "nietzsche-antichrist",
+    "to": "schopenhauer",
+    "type": "references",
+    "locator": "§7",
+    "claim": "Against Christianity as the religion of pity, Nietzsche says pity depresses and preserves what life condemns. Schopenhauer was right that pity denies life, and because he was hostile to life, pity seemed to him a virtue.",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§7"
       }
     ],
     "added_by": "claude",
@@ -436,6 +516,38 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--descartes--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "descartes",
+    "type": "references",
+    "locator": "Ch. III, §54; Ch. V, §191",
+    "claim": "Since Descartes, Nietzsche says, modern philosophy has attacked the old idea of the soul, and so Christian doctrine, through the critique of subject and predicate. He also calls Descartes the father of rationalism, who granted authority to reason alone, and superficial.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. III, §54; Ch. V, §191"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--epicurus--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "epicurus",
+    "type": "references",
+    "locator": "Ch. I, §7",
+    "claim": "Nietzsche relishes Epicurus's joke calling Plato and the Platonists \"flatterers of Dionysius\", that is, actors, and pictures him as the old schoolmaster of Samos writing three hundred books in his garden, perhaps out of envy of Plato.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. I, §7"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--galiani--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "galiani",
@@ -462,6 +574,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. VII, §233"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--goethe--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "goethe",
+    "type": "references",
+    "locator": "Ch. VIII, §244",
+    "claim": "Asking what Goethe really thought of the Germans, Nietzsche notes his silence, says the event that made him rethink Faust and the whole problem of man was Napoleon, and cites his definition of the German turn of mind as indulgence toward one's own and others' weaknesses.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §244"
       }
     ],
     "added_by": "claude",
@@ -692,6 +820,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--plato--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "plato",
+    "type": "references",
+    "locator": "Ch. I, §7; Ch. V, §190",
+    "claim": "Nietzsche finds in Plato's morality a Socratism that does not belong to him, the plebeian reasoning that evil is only error, for which Plato was too noble; and he relishes Epicurus's joke calling Plato and his school mere actors.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. I, §7; Ch. V, §190"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--prince--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "machiavelli-prince",
@@ -702,6 +846,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. II, §28"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--renan--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "renan",
+    "type": "references",
+    "locator": "Ch. III, §48",
+    "claim": "As an example of the Catholic piety of French sceptics, Nietzsche quotes Renan's sentences that religion is the product of the normal man and that man sees best when most religious. He first wrote \"religious silliness\" in the margin, then came to cherish them as his antipodes.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. III, §48"
       }
     ],
     "added_by": "claude",
@@ -724,6 +884,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--schopenhauer--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "schopenhauer",
+    "type": "references",
+    "locator": "Ch. I, §19; Ch. V, §186",
+    "claim": "Nietzsche says Schopenhauer adopted a popular prejudice in treating the will as the one thing known directly, though willing is complicated; and he mocks Schopenhauer's basis of ethics, \"injure no one, help everyone as far as you can\", as sentimental, noting that the pessimist played the flute after dinner.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. I, §19; Ch. V, §186"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--schumann--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "schumann",
@@ -734,6 +910,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. VIII, §245"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--socrates--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "socrates",
+    "type": "references",
+    "locator": "Ch. V, §191",
+    "claim": "For Nietzsche the old problem of instinct against reason first appears in Socrates, who took reason's side and laughed at the Athenians for being unable to give reasons for what they did, but in the end secretly laughed at himself, finding the same difficulty in his own case.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. V, §191"
       }
     ],
     "added_by": "claude",
@@ -766,6 +958,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. II, §39"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--wagner--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "wagner",
+    "type": "references",
+    "locator": "Ch. VIII, §240; §256",
+    "claim": "Nietzsche hears the overture to Wagner's Mastersingers as magnificent, heavy, late art, German in the best and worst sense, and counts Wagner among the men who anticipated the European of the future, akin to the French late Romantics of the 1840s, though in old age, with Parsifal, he preached the way to Rome.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VIII, §240; §256"
       }
     ],
     "added_by": "claude",
@@ -2261,6 +2469,38 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "genealogy--kant--references",
+    "from": "nietzsche-genealogy",
+    "to": "kant",
+    "type": "references",
+    "locator": "Third Essay, §6",
+    "claim": "Nietzsche faults Kant's aesthetics for judging beauty from the spectator's side rather than the artist's, and sets Kant's definition of the beautiful as what pleases without interest against Stendhal's \"a promise of happiness\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Third Essay, §6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "genealogy--luther--references",
+    "from": "nietzsche-genealogy",
+    "to": "luther",
+    "type": "references",
+    "locator": "Third Essay, §22",
+    "claim": "Against peoples too delicate to speak their god's name, Nietzsche sets Luther, Germany's most eloquent and insolent peasant, whose fight with the saints and the Pope was a boor's revolt against the Church's etiquette: he wanted to talk to his God directly.",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Third Essay, §22"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "genealogy--pascal--references",
     "from": "nietzsche-genealogy",
     "to": "pascal",
@@ -2271,6 +2511,22 @@
       {
         "source": "text-nietzsche-genealogy",
         "locator": "Third Essay, §17"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "genealogy--plato--references",
+    "from": "nietzsche-genealogy",
+    "to": "plato",
+    "type": "references",
+    "locator": "Third Essay, §25",
+    "claim": "Nietzsche finds the real opponent of the ascetic ideal in art, not science, as Plato's instinct sensed: Plato, Europe's greatest enemy of art, against Homer is the true antagonism, the slanderer of life against its golden panegyrist.",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Third Essay, §25"
       }
     ],
     "added_by": "claude",
@@ -2293,6 +2549,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "genealogy--schopenhauer--references",
+    "from": "nietzsche-genealogy",
+    "to": "schopenhauer",
+    "type": "references",
+    "locator": "Third Essay, §5–7",
+    "claim": "Nietzsche takes Schopenhauer as his case of what the ascetic ideal means to a philosopher: he took over Kant's aesthetics but read beauty as release from the will, above all from sexual interest, and needed his enemies (Hegel, women, sensuality) to keep him in good humour.",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Third Essay, §5–7"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "genealogy--spencer--references",
     "from": "nietzsche-genealogy",
     "to": "spencer",
@@ -2303,6 +2575,22 @@
       {
         "source": "text-nietzsche-genealogy",
         "locator": "First Essay, §3; Second Essay, §12"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "genealogy--spinoza--references",
+    "from": "nietzsche-genealogy",
+    "to": "spinoza",
+    "type": "references",
+    "locator": "Second Essay, §15",
+    "claim": "Nietzsche turns to Spinoza, who had put good and evil down to human imagination, and his definition of the \"sting of conscience\" as sadness at a past event that went against expectation: so, he argues, wrongdoers felt punishment for thousands of years, as something gone wrong, not as guilt.",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Second Essay, §15"
       }
     ],
     "added_by": "claude",
@@ -2335,6 +2623,22 @@
       {
         "source": "text-nietzsche-genealogy",
         "locator": "First Essay, §5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "genealogy--wagner--references",
+    "from": "nietzsche-genealogy",
+    "to": "wagner",
+    "type": "references",
+    "locator": "Third Essay, §2–5",
+    "claim": "Nietzsche opens his inquiry into ascetic ideals with Wagner's homage to chastity in old age: he sets the planned comedy \"Luther's Wedding\" against Parsifal, asks whether Parsifal was meant seriously, and finds that artists like Wagner always serve some morality, philosophy or religion, in Wagner's case Schopenhauer's.",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Third Essay, §2–5"
       }
     ],
     "added_by": "claude",
@@ -4072,6 +4376,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "twilight--george-eliot--references",
+    "from": "nietzsche-twilight",
+    "to": "george-eliot",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §5",
+    "claim": "With George Eliot as his example, Nietzsche mocks the English who give up the Christian God yet hold all the tighter to Christian morality: Christianity is one system, he argues, and whoever gives up the faith gives up the right to its morality.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--george-sand--references",
     "from": "nietzsche-twilight",
     "to": "george-sand",
@@ -4082,6 +4402,22 @@
       {
         "source": "text-nietzsche-twilight",
         "locator": "\"Skirmishes of an Untimely Man\", §6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--goethe--references",
+    "from": "nietzsche-twilight",
+    "to": "goethe",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §49–51; \"What I Owe to the Ancients\", §4",
+    "claim": "Nietzsche's Goethe is a European event rather than a German one: he overcame the eighteenth century by a return to nature, made himself whole against the sundering of reason, sense, feeling and will, and is the last German Nietzsche respects. Yet Goethe did not understand the Greeks, since his idea of the Hellenic left out the orgiastic.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §49–51; \"What I Owe to the Ancients\", §4"
       }
     ],
     "added_by": "claude",
@@ -4114,6 +4450,22 @@
       {
         "source": "text-nietzsche-twilight",
         "locator": "\"What I Owe to the Ancients\", §1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--kant--references",
+    "from": "nietzsche-twilight",
+    "to": "kant",
+    "type": "references",
+    "locator": "\"Reason\" in Philosophy, §6; \"Skirmishes of an Untimely Man\", §49",
+    "claim": "Nietzsche calls Kant a Christian in disguise, for whom, as for Christianity, the split into a true and an apparent world is a sign of decadence, and makes him the antipodes of Goethe, preaching the sundering of reason, sense, feeling and will.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Reason\" in Philosophy, §6; \"Skirmishes of an Untimely Man\", §49"
       }
     ],
     "added_by": "claude",
@@ -4205,6 +4557,38 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "twilight--renan--references",
+    "from": "nietzsche-twilight",
+    "to": "renan",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §2",
+    "claim": "Nietzsche's sketch of Renan: a free spirit who misses the point whenever he says yes or no, who would join science to nobility while kneeling to the gospel of the humble, and who in his belly is still a Catholic and a priest.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--rousseau--references",
+    "from": "nietzsche-twilight",
+    "to": "rousseau",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §48",
+    "claim": "Nietzsche's own \"return to nature\" is an ascent, as in Napoleon. Rousseau, \"idealist and canaille in one\", wanted to go back, and Nietzsche hates him even in the Revolution, whose moral \"truths\", above all the doctrine of equality, still work through him.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §48"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--sallust--references",
     "from": "nietzsche-twilight",
     "to": "sallust",
@@ -4215,6 +4599,22 @@
       {
         "source": "text-nietzsche-twilight",
         "locator": "\"What I Owe to the Ancients\", §1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--schopenhauer--references",
+    "from": "nietzsche-twilight",
+    "to": "schopenhauer",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §21–22",
+    "claim": "Nietzsche calls Schopenhauer the last German worth reckoning with and, for a psychologist, a case of the first rank: heir to the Christian reading, he took art, genius, beauty, knowledge and tragedy as fruits of the denial of the will. His view of beauty as release from sexuality is contradicted by nature and by Plato.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §21–22"
       }
     ],
     "added_by": "claude",
@@ -4301,6 +4701,38 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "untimely--goethe--references",
+    "from": "nietzsche-untimely",
+    "to": "goethe",
+    "type": "references",
+    "locator": "\"Schopenhauer as Educator\", §4",
+    "claim": "Of the three images of man the modern age has made (Rousseau's, Goethe's and Schopenhauer's), Goethe's is the contemplative man for the few, a corrective and sedative to the agitations of Rousseau's man, though Goethe's Faust was the boldest picture of Rousseau's man.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"Schopenhauer as Educator\", §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--hegel--references",
+    "from": "nietzsche-untimely",
+    "to": "hegel",
+    "type": "references",
+    "locator": "\"On the Use and Abuse of History\", §8",
+    "claim": "Nietzsche blames Hegel's philosophy for every dangerous turn in German culture that century: it made the latecomer the goal of history, turned history into \"God's sojourn on earth\", and taught an idolatry of success and of the actual.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"On the Use and Abuse of History\", §8"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "untimely--holderlin--references",
     "from": "nietzsche-untimely",
     "to": "holderlin",
@@ -4327,6 +4759,22 @@
       {
         "source": "text-nietzsche-untimely",
         "locator": "\"On the Use and Abuse of History\", §1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--kant--references",
+    "from": "nietzsche-untimely",
+    "to": "kant",
+    "type": "references",
+    "locator": "\"Schopenhauer as Educator\", §3",
+    "claim": "Nietzsche sets Kant, who stayed in his university, kept its rules and passed for a man of definite faith, against Schopenhauer, and describes the despair of truth that Kant's philosophy brought to Heinrich von Kleist.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"Schopenhauer as Educator\", §3"
       }
     ],
     "added_by": "claude",
@@ -4381,6 +4829,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "untimely--plato--references",
+    "from": "nietzsche-untimely",
+    "to": "plato",
+    "type": "references",
+    "locator": "\"Schopenhauer as Educator\", §8",
+    "claim": "On philosophers and the state, Nietzsche recalls Niebuhr calling Plato a bad citizen, and Plato's ideal state, devised so that philosophers would not depend on their fathers' folly.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"Schopenhauer as Educator\", §8"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "untimely--plutarch--references",
     "from": "nietzsche-untimely",
     "to": "plutarch",
@@ -4391,6 +4855,22 @@
       {
         "source": "text-nietzsche-untimely",
         "locator": "\"On the Use and Abuse of History\", §6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--rousseau--references",
+    "from": "nietzsche-untimely",
+    "to": "rousseau",
+    "type": "references",
+    "locator": "\"Schopenhauer as Educator\", §4",
+    "claim": "Rousseau's man, the first of Nietzsche's three modern images of man, has the greatest fire and the widest appeal: from him came fearful revolution, and in every socialist upheaval he is the one crying to \"holy mother Nature\" against caste and wealth.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"Schopenhauer as Educator\", §4"
       }
     ],
     "added_by": "claude",
@@ -4423,6 +4903,22 @@
       {
         "source": "text-nietzsche-untimely",
         "locator": "\"David Strauss, the Confessor and the Writer\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--wagner--references",
+    "from": "nietzsche-untimely",
+    "to": "wagner",
+    "type": "references",
+    "locator": "\"Richard Wagner in Bayreuth\", §1, §7",
+    "claim": "The fourth Untimely Meditation is given over to Wagner: it greets what was taking place at Bayreuth as a great event and presents Wagner as a dithyrambic dramatist, the first since Aeschylus and the Greeks.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"Richard Wagner in Bayreuth\", §1, §7"
       }
     ],
     "added_by": "claude",

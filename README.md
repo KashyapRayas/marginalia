@@ -4,7 +4,7 @@ A checked reading map of philosophy and literature. For any book in it, Marginal
 
 The site is **static and read-only**: no forms, no editing. Claude adds records and checks them, and the site shows exactly how each reference was checked. To add something, ask Claude in chat.
 
-As of the last build: 173 thinkers, 101 works, 13 movements and 314 references. 261 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
+As of the last build: 173 thinkers, 101 works, 13 movements and 345 references. 292 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
 
 ```bash
 npm run build         # writes dist/index.html: one self-contained file that opens from disk
@@ -80,8 +80,9 @@ The catalog grows breadth-first, one ring at a time, as recorded in `data/fronti
 | 17 | Tolstoy's canon in What Is Art?: Harriet Beecher Stowe, George Eliot, Mallarmé, Verlaine |
 | 18 | Tolstoy's and Chekhov's remaining references: Diogenes, Shaftesbury, Montesquieu, Hutcheson, Winckelmann, Burke, Victor Cousin, Jonathan Dymond, Daniel Musser, Camille Doucet, Max Schasler, Maxime Du Camp, Eugène Véron, Taine, F. W. Farrar, Jules Claretie, James Sully, E.-M. de Vogüé, Édouard Rod |
 | 19 | Stirner's and Feuerbach's interlocutors: Jakob Böhme, Descartes, Bettina von Arnim, Wilhelm Weitling, Bruno Bauer |
+| 20 | Nietzsche's moderns in the books that did not yet link them: no new thinkers; references to Goethe, Schopenhauer, Wagner, Kant, Rousseau, Descartes, Plato, Socrates, Epicurus, Spinoza, Luther, Hegel, Renan, George Eliot |
 
-Next: Nietzsche's moderns in the books that do not yet link them (Goethe, Schopenhauer, Wagner, Kant, Rousseau; Descartes, Leibniz, Schleiermacher).
+Next: The Birth of Tragedy's Greeks and Germans (Socrates, Sophocles, Plato, Schiller, Goethe, Lessing), Paul in The Antichrist, and the last names in War and Peace, What Is Art? and Fathers and Sons.
 
 ## Adding to it
 

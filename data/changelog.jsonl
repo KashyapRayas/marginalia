@@ -718,3 +718,34 @@
 {"at":"2026-12-14T14:28:54.574Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"jakob-bohme"}
 {"at":"2026-12-14T14:28:57.328Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"wilhelm-weitling"}
 {"at":"2026-12-14T14:30:11.956Z","by":"claude","action":"update","collection":"links","id":"ego--essence-christianity--responds","note":"Ring 19: locator added now that pg34580 has its heading structure; the critique of Feuerbach's \"Our Essence\" is in §1 of \"The Moderns\""}
+{"at":"2026-12-14T14:37:26.066Z","by":"claude","action":"create","collection":"links","id":"twilight--goethe--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.077Z","by":"claude","action":"create","collection":"links","id":"twilight--schopenhauer--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.087Z","by":"claude","action":"create","collection":"links","id":"twilight--rousseau--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.096Z","by":"claude","action":"create","collection":"links","id":"twilight--kant--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.104Z","by":"claude","action":"create","collection":"links","id":"twilight--renan--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.112Z","by":"claude","action":"create","collection":"links","id":"twilight--george-eliot--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.120Z","by":"claude","action":"create","collection":"links","id":"genealogy--wagner--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.127Z","by":"claude","action":"create","collection":"links","id":"genealogy--schopenhauer--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.135Z","by":"claude","action":"create","collection":"links","id":"genealogy--kant--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.143Z","by":"claude","action":"create","collection":"links","id":"genealogy--spinoza--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.151Z","by":"claude","action":"create","collection":"links","id":"genealogy--luther--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.159Z","by":"claude","action":"create","collection":"links","id":"genealogy--plato--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.167Z","by":"claude","action":"create","collection":"links","id":"antichrist--kant--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.174Z","by":"claude","action":"create","collection":"links","id":"antichrist--luther--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.185Z","by":"claude","action":"create","collection":"links","id":"antichrist--epicurus--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.192Z","by":"claude","action":"create","collection":"links","id":"antichrist--schopenhauer--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.201Z","by":"claude","action":"create","collection":"links","id":"antichrist--descartes--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.208Z","by":"claude","action":"create","collection":"links","id":"bge--wagner--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.217Z","by":"claude","action":"create","collection":"links","id":"bge--schopenhauer--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.225Z","by":"claude","action":"create","collection":"links","id":"bge--plato--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.232Z","by":"claude","action":"create","collection":"links","id":"bge--socrates--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.242Z","by":"claude","action":"create","collection":"links","id":"bge--epicurus--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.249Z","by":"claude","action":"create","collection":"links","id":"bge--descartes--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.257Z","by":"claude","action":"create","collection":"links","id":"bge--goethe--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.265Z","by":"claude","action":"create","collection":"links","id":"bge--renan--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.275Z","by":"claude","action":"create","collection":"links","id":"untimely--wagner--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.282Z","by":"claude","action":"create","collection":"links","id":"untimely--goethe--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.290Z","by":"claude","action":"create","collection":"links","id":"untimely--rousseau--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.298Z","by":"claude","action":"create","collection":"links","id":"untimely--kant--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.306Z","by":"claude","action":"create","collection":"links","id":"untimely--plato--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
+{"at":"2026-12-14T14:37:26.313Z","by":"claude","action":"create","collection":"links","id":"untimely--hegel--references","note":"Ring 20 (Nietzsche's moderns in the books that did not yet link them)"}
