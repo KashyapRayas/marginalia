@@ -1791,6 +1791,54 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "ego--bettina-von-arnim--references",
+    "from": "stirner-ego",
+    "to": "bettina-von-arnim",
+    "type": "references",
+    "locator": "Part Second, ch. II (\"The Owner\"), \"My Power\"",
+    "claim": "Stirner takes up Bettina von Arnim's This Book Belongs to the King. He accepts, in his own sense, her line that the criminal is the State's own crime, but finds her a good-natured patriot and philanthropist who thinks the State is only sick and can be cured.",
+    "sources": [
+      {
+        "source": "text-stirner-ego",
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Power\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ego--bruno-bauer--references",
+    "from": "stirner-ego",
+    "to": "bruno-bauer",
+    "type": "references",
+    "locator": "Part Second, ch. II (\"The Owner\"); \"My Power\"",
+    "claim": "Stirner takes up Bruno Bauer's Jewish Question. Bauer finds \"Man\" to be the truth that Christian history was seeking, and would have Jew and Christian give up their privileges; Stirner answers that Man is only the newest spook, and that everyone keeps one advantage over the rest: himself.",
+    "sources": [
+      {
+        "source": "text-stirner-ego",
+        "locator": "Part Second, ch. II (\"The Owner\"); \"My Power\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ego--descartes--references",
+    "from": "stirner-ego",
+    "to": "descartes",
+    "type": "references",
+    "locator": "Part First, ch. II, \"The Moderns\", §3",
+    "claim": "Stirner reads Descartes's doubt and his cogito as the principle of modern philosophy and the genuinely Christian principle: only mind is, and one lives only in thinking.",
+    "sources": [
+      {
+        "source": "text-stirner-ego",
+        "locator": "Part First, ch. II, \"The Moderns\", §3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "ego--essence-christianity--responds",
     "from": "stirner-ego",
     "to": "feuerbach-essence-christianity",
@@ -1798,10 +1846,188 @@
     "claim": "Stirner attacks Feuerbach's \"Man\" as just another spook replacing God.",
     "sources": [
       {
-        "source": "text-stirner-ego"
+        "source": "text-stirner-ego",
+        "locator": "Part First, ch. II, \"The Moderns\", §1"
       },
       {
         "source": "sep-stirner"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "locator": "Part First, ch. II, \"The Moderns\", §1"
+  },
+  {
+    "id": "ego--fichte--references",
+    "from": "stirner-ego",
+    "to": "fichte",
+    "type": "references",
+    "locator": "Part Second, ch. II (\"The Owner\"); \"My Self-Enjoyment\"",
+    "claim": "Fichte's \"the ego is all\" seems to agree with Stirner, who answers that Fichte means an absolute ego, an essence that belongs to everyone and so stands outside me, while he means himself: the finite, transitory ego that dissolves everything.",
+    "sources": [
+      {
+        "source": "text-stirner-ego",
+        "locator": "Part Second, ch. II (\"The Owner\"); \"My Self-Enjoyment\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ego--hegel--references",
+    "from": "stirner-ego",
+    "to": "hegel",
+    "type": "references",
+    "locator": "Part First, ch. II, \"The Moderns\", §3; Part Second, ch. II, \"My Self-Enjoyment\"",
+    "claim": "Stirner calls Hegel the thinker who gave the religious rule of concepts its systematic form, and later sets his own thinking against Hegel's \"absolute thinking\", which forgets that it is someone's own thinking.",
+    "sources": [
+      {
+        "source": "text-stirner-ego",
+        "locator": "Part First, ch. II, \"The Moderns\", §3; Part Second, ch. II, \"My Self-Enjoyment\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ego--luther--references",
+    "from": "stirner-ego",
+    "to": "luther",
+    "type": "references",
+    "locator": "Part First, ch. II, \"The Moderns\", §3",
+    "claim": "In Stirner's history of the hierarchy, Luther closes the Middle Ages by seeing that truth, being a thought, exists only for the thinking man. Stirner sets Luther's \"he who believes is a God\" beside Descartes's cogito: man is now believing or thinking mind, not flesh.",
+    "sources": [
+      {
+        "source": "text-stirner-ego",
+        "locator": "Part First, ch. II, \"The Moderns\", §3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ego--proudhon--references",
+    "from": "stirner-ego",
+    "to": "proudhon",
+    "type": "references",
+    "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\"",
+    "claim": "Stirner turns Proudhon's \"property is theft\" around: theft presupposes property, so property is not theft. Since Proudhon wants possessors in place of proprietors, he denies only one kind of property, not property itself, and like the Communists he fights egoism as a Christian would.",
+    "sources": [
+      {
+        "source": "text-stirner-ego",
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ego--socrates--references",
+    "from": "stirner-ego",
+    "to": "socrates",
+    "type": "references",
+    "locator": "Part First, ch. II, \"The Ancients\"; Part Second, ch. II, \"My Intercourse\"",
+    "claim": "Stirner makes Socrates the founder of ethics, with whom the sifting of the heart began. Later he calls him a fool for refusing to escape from prison: by staying he granted the Athenians a right to judge him.",
+    "sources": [
+      {
+        "source": "text-stirner-ego",
+        "locator": "Part First, ch. II, \"The Ancients\"; Part Second, ch. II, \"My Intercourse\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ego--weitling--references",
+    "from": "stirner-ego",
+    "to": "wilhelm-weitling",
+    "type": "references",
+    "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\"",
+    "claim": "Stirner argues with Weitling's communism: the hope that crime will vanish once social disorder and money are gone, the \"curative means\" for those who still offend (punishment under another name, says Stirner), labour as the new means of payment, and the \"welfare of all\" that such a society would decree for everyone.",
+    "sources": [
+      {
+        "source": "text-stirner-ego",
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "essence-christianity--augustine--references",
+    "from": "feuerbach-essence-christianity",
+    "to": "augustine",
+    "type": "references",
+    "locator": "ch. 1, §2; Part II, ch. 26",
+    "claim": "Feuerbach argues that Augustinianism says in religious form what Pelagianism says in rational form, since both vindicate the goodness of man. Later he cites Augustine's defence of persecuting heretics as the sophistry into which love falls when faith limits it.",
+    "sources": [
+      {
+        "source": "text-feuerbach-essence-christianity",
+        "locator": "ch. 1, §2; Part II, ch. 26"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "essence-christianity--hegel--references",
+    "from": "feuerbach-essence-christianity",
+    "to": "hegel",
+    "type": "references",
+    "locator": "Preface to the second edition; Part II, ch. 23",
+    "claim": "In the preface Feuerbach sets his realism in direct opposition to the Hegelian philosophy. In ch. 23 he finds that Hegel's speculative doctrine, by which man's consciousness of God is God's self-consciousness, rests on the same outward projection of human nature that gives God his personality.",
+    "sources": [
+      {
+        "source": "text-feuerbach-essence-christianity",
+        "locator": "Preface to the second edition; Part II, ch. 23"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "essence-christianity--jakob-bohme--references",
+    "from": "feuerbach-essence-christianity",
+    "to": "jakob-bohme",
+    "type": "references",
+    "locator": "Part I, ch. 9",
+    "claim": "Feuerbach traces the doctrine of Nature in God to Jacob Böhme, a deeply religious mind troubled by the good and evil he saw throughout nature, and calls him a mystical natural philosopher for whom all things arose from fire and water.",
+    "sources": [
+      {
+        "source": "text-feuerbach-essence-christianity",
+        "locator": "Part I, ch. 9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "essence-christianity--kant--references",
+    "from": "feuerbach-essence-christianity",
+    "to": "kant",
+    "type": "references",
+    "locator": "Part II, ch. 20",
+    "claim": "Feuerbach agrees with Kant that God's existence cannot be proved from reason and defends him against Hegel's blame, faulting him only for treating as remarkable what is self-evident: existence is given to the senses, not to thought.",
+    "sources": [
+      {
+        "source": "text-feuerbach-essence-christianity",
+        "locator": "Part II, ch. 20"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "essence-christianity--luther--references",
+    "from": "feuerbach-essence-christianity",
+    "to": "luther",
+    "type": "references",
+    "locator": "Appendix, §12",
+    "claim": "Luther is the authority Feuerbach quotes most often in the appendix of illustrative citations, in nearly every section. In §12, on faith against reason, he quotes Luther saying that the articles of faith look foolish to reason and that what God has said must be believed even if it is impossible.",
+    "sources": [
+      {
+        "source": "text-feuerbach-essence-christianity",
+        "locator": "Appendix, §12"
       }
     ],
     "added_by": "claude",
@@ -1819,6 +2045,38 @@
       },
       {
         "source": "sep-feuerbach"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "essence-christianity--schelling--references",
+    "from": "feuerbach-essence-christianity",
+    "to": "schelling",
+    "type": "references",
+    "locator": "Part I, ch. 9",
+    "claim": "Feuerbach treats the doctrine of eternal Nature in God, which Schelling revived from Böhme, as materialism in mystical dress: the dark ground in God stands for nature, matter and the body.",
+    "sources": [
+      {
+        "source": "text-feuerbach-essence-christianity",
+        "locator": "Part I, ch. 9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "essence-christianity--spinoza--references",
+    "from": "feuerbach-essence-christianity",
+    "to": "spinoza",
+    "type": "references",
+    "locator": "ch. 1, §2",
+    "claim": "Feuerbach takes Spinoza's substance, credited with infinitely many attributes though only Thought and Extension are named, as his example of a being whose countless predicates come to no real predicate at all.",
+    "sources": [
+      {
+        "source": "text-feuerbach-essence-christianity",
+        "locator": "ch. 1, §2"
       }
     ],
     "added_by": "claude",

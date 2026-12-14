@@ -147,6 +147,24 @@
     "wikidata": "Q184656"
   },
   {
+    "id": "bettina-von-arnim",
+    "name": "Bettina von Arnim",
+    "born": 1785,
+    "died": 1859,
+    "origin": "Frankfurt am Main",
+    "summary": "German writer of the Romantic circle, sister of Clemens Brentano. Goethe's Correspondence with a Child (1835) made her name; This Book Belongs to the King (1843) urged Frederick William IV to relieve the Berlin poor.",
+    "wikidata": "Q57236"
+  },
+  {
+    "id": "bruno-bauer",
+    "name": "Bruno Bauer",
+    "born": 1809,
+    "died": 1882,
+    "origin": "Eisenberg (Saxe-Altenburg)",
+    "summary": "German theologian and Young Hegelian who turned to radical criticism of the Gospels and lost his post at Bonn in 1842. His essay The Jewish Question (1843), which held that Jews and Christians must give up religion to be free, was answered by Marx and by Stirner.",
+    "wikidata": "Q76878"
+  },
+  {
     "id": "buchner",
     "name": "Ludwig Büchner",
     "born": 1824,
@@ -326,6 +344,15 @@
     "origin": "Russia",
     "summary": "The leading Russian poet of Catherine the Great's reign. His ode \"God\" (1784) contains the famous line \"I am a tsar, I am a slave, I am a worm, I am a god\".",
     "wikidata": "Q270275"
+  },
+  {
+    "id": "descartes",
+    "name": "René Descartes",
+    "born": 1596,
+    "died": 1650,
+    "origin": "La Haye (Touraine, France)",
+    "summary": "French philosopher and mathematician. The Discourse on Method (1637) and the Meditations (1641) begin from methodical doubt, find certainty in \"I think, therefore I am\", and divide the world into thinking mind and extended matter.",
+    "wikidata": "Q9191"
   },
   {
     "id": "dickens",
@@ -688,6 +715,15 @@
     "origin": "Ireland (Ulster)",
     "summary": "Irish-born philosopher who taught moral philosophy at Glasgow. His Inquiry into the Original of Our Ideas of Beauty and Virtue (1725) traced both to inner senses, and found beauty in uniformity amid variety.",
     "wikidata": "Q316367"
+  },
+  {
+    "id": "jakob-bohme",
+    "name": "Jakob Böhme",
+    "born": 1575,
+    "died": 1624,
+    "origin": "Alt Seidenberg (Upper Lusatia)",
+    "summary": "German shoemaker and mystic of Görlitz. His Aurora (1612) and later writings find in God a dark, wrathful ground as well as light and love, and derive the world from the strife of these principles. Schelling and Hegel drew on him.",
+    "wikidata": "Q77017"
   },
   {
     "id": "james-sully",
@@ -1565,6 +1601,15 @@
     "origin": "Germany (Saxony)",
     "summary": "German composer of the Ring cycle, Tristan and Parsifal, and author of essays on art and politics. Nietzsche's close friend in the early 1870s and, after their break, his chief target.",
     "wikidata": "Q1511"
+  },
+  {
+    "id": "wilhelm-weitling",
+    "name": "Wilhelm Weitling",
+    "born": 1808,
+    "died": 1871,
+    "origin": "Magdeburg",
+    "summary": "German tailor and early communist whose Guarantees of Harmony and Freedom (1842) called for a society of common property and labour built on Christian brotherhood. He later emigrated to the United States.",
+    "wikidata": "Q215808"
   },
   {
     "id": "winckelmann",

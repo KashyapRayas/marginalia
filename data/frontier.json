@@ -294,9 +294,21 @@
     },
     {
       "label": "Stirner’s and Feuerbach’s interlocutors",
+      "state": "done",
+      "thinkers": [
+        "jakob-bohme",
+        "descartes",
+        "bettina-von-arnim",
+        "wilhelm-weitling",
+        "bruno-bauer"
+      ],
+      "note": "Added Jakob Böhme, Descartes, Bettina von Arnim, Wilhelm Weitling and Bruno Bauer. First the two texts were given their heading structure (Stirner: opening section, Parts First and Second, chapters, the divisions such as “The Moderns” and “My Intercourse”, and their §§; Feuerbach: the preface, ch. I, Parts I–II, and the appendix §§). The publisher’s preface, J. L. Walker’s introduction and the translator’s preface stay front matter; the notes, index and advertisements after the end are dropped; no existing check moved. From The Ego and His Own: Bruno Bauer’s Jewish Question (Part Second, ch. II and “My Power”); Weitling’s communism and Proudhon’s “property is theft” (“My Intercourse”); Hegel (the systematic form of the rule of concepts in §3 of “The Moderns”, and “absolute thinking” in “My Self-Enjoyment”); Fichte’s absolute ego; Luther and Descartes in the history of the hierarchy; Socrates as founder of ethics and as a fool for staying in prison; and Bettina von Arnim’s book for the King (“My Power”). Stirner on Feuerbach now has its locator, §1 of “The Moderns”. From The Essence of Christianity: Luther, the authority most quoted in the appendix (§12); Augustine (ch. 1, §2; ch. 26); Spinoza’s substance (ch. 1, §2); Böhme and Schelling on Nature in God (ch. 9); Kant on the proofs of God’s existence (ch. 20); and Hegel (the preface; ch. 23). Every link is confirmed in a public-domain translation at the place it cites. Not added: Edgar Bauer, whose Liberale Bestrebungen Stirner criticizes in “My Intercourse”, because the text and its index give only “E. Bauer” and no fetched page ties that book to Edgar; Moses Hess (one paragraph on his “absolute liberty”); Goethe and Schiller (quoted lines, and Goethe as the bourgeoisie’s poet in one sentence); George Sand (in a list); Kotzebue (one sentence); Robespierre, Saint-Just and Mirabeau (examples of the idea-possessed and of the Revolution’s speeches); Eugène Sue (one paragraph on Prince Rudolph); Jacobi (two sentences in ch. 9, and named in the preface beside Schleiermacher as alluded to in ch. 1); Leibniz (an aside in ch. 9) and Descartes in Feuerbach (named only in the preface); and Bernard of Clairvaux, Ambrose, Tertullian, Origen, Jerome, Buddeus and Peter Lombard, quoted only in the appendix’s strings of citations."
+    },
+    {
+      "label": "Nietzsche’s moderns in the books that do not yet link them",
       "state": "next",
       "thinkers": [],
-      "note": "Queued: the Young Hegelians and socialists Stirner argues with in The Ego and Its Own (Bruno Bauer, Weitling, Moses Hess, and Hegel, Proudhon and Fichte, who are in the catalog but not linked from it), and the authorities Feuerbach quotes in The Essence of Christianity (Luther, Augustine, Tertullian, Jacobi, Bayle, Spinoza). After that: the moderns Nietzsche discusses at length in books that do not yet link them (Goethe, Schopenhauer, Wagner, Kant, Rousseau), with Descartes, Leibniz and Schleiermacher; and the remaining names in War and Peace (Chateaubriand, Metternich), What Is Art? (Milton, Musset, Chopin, Bach) and Fathers and Sons (Liebig)."
+      "note": "Queued: Goethe, Schopenhauer and Wagner where Nietzsche discusses them at length in Twilight of the Idols, the Genealogy, Beyond Good and Evil and the Untimely Meditations (“Richard Wagner in Bayreuth” does not yet link Wagner); Kant and Rousseau; Descartes, Leibniz and Schleiermacher. After that: the remaining names in War and Peace (Chateaubriand, Metternich), What Is Art? (Milton, Musset, Chopin, Bach) and Fathers and Sons (Liebig)."
     }
   ]
 }

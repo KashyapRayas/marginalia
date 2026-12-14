@@ -310,7 +310,63 @@
   "translator": "Steven T. Byington",
   "url": "https://www.gutenberg.org/cache/epub/34580/pg34580.txt",
   "page": "https://www.gutenberg.org/ebooks/34580",
-  "levels": [],
+  "levels": [
+   {
+    "name": "part",
+    "re": "^Part (First|Second)$",
+    "label": true,
+    "prefix": "Part "
+   },
+   {
+    "name": "chapter",
+    "re": "^(A HUMAN LIFE|MEN OF THE OLD TIME AND THE NEW|OWNNESS|THE OWNER|THE UNIQUE ONE)(?:\\[\\d+\\])?$",
+    "label": true
+   },
+   {
+    "name": "division",
+    "re": "^(?:[IVX]+\\.--)?(THE ANCIENTS|THE MODERNS|THE FREE|POSTSCRIPT|MY POWER|MY INTERCOURSE|MY SELF-ENJOYMENT)$",
+    "label": true,
+    "prefix": ""
+   },
+   {
+    "name": "section",
+    "re": "^§ (\\d+)\\.--"
+   },
+   {
+    "name": "topic",
+    "re": "^(THE SPOOK|WHEELS IN THE HEAD)\\.?$",
+    "label": true,
+    "prefix": ""
+   }
+  ],
+  "start": {
+   "re": "^All Things are Nothing to Me",
+   "nth": 1
+  },
+  "start_where": {
+   "part": "OPENING"
+  },
+  "end": {
+   "re": "^THE END$",
+   "nth": 1
+  },
+  "aliases": {
+   "OPENING": "Opening section (\"All Things are Nothing to Me\")",
+   "A HUMAN LIFE": "ch. I (\"A Human Life\")",
+   "MEN OF THE OLD TIME AND THE NEW": "ch. II (\"Men of the Old Time and the New\")",
+   "OWNNESS": "ch. I (\"Ownness\")",
+   "THE OWNER": "ch. II (\"The Owner\")",
+   "THE UNIQUE ONE": "ch. III (\"The Unique One\")",
+   "THE ANCIENTS": "\"The Ancients\"",
+   "THE MODERNS": "\"The Moderns\"",
+   "THE FREE": "\"The Free\"",
+   "POSTSCRIPT": "Postscript",
+   "MY POWER": "\"My Power\"",
+   "MY INTERCOURSE": "\"My Intercourse\"",
+   "MY SELF-ENJOYMENT": "\"My Self-Enjoyment\"",
+   "THE SPOOK": "\"The Spook\"",
+   "WHEELS IN THE HEAD": "\"Wheels in the Head\""
+  },
   "no_map": true
  },
  {
@@ -320,7 +376,45 @@
   "translator": "George Eliot",
   "url": "https://www.gutenberg.org/cache/epub/47025/pg47025.txt",
   "page": "https://www.gutenberg.org/ebooks/47025",
-  "levels": [],
+  "levels": [
+   {
+    "name": "appendix",
+    "re": "^(EXPLANATIONS)--REMARKS--ILLUSTRATIVE CITATIONS\\.$",
+    "label": true,
+    "prefix": ""
+   },
+   {
+    "name": "part",
+    "re": "^PART ([IVX]+)\\.$"
+   },
+   {
+    "name": "chapter",
+    "re": "^CHAPTER ([IVXL]+)\\.$"
+   },
+   {
+    "name": "section",
+    "re": "^§ (\\d+)\\.(?:\\s.*\\.)?$"
+   },
+   {
+    "name": "preface",
+    "re": "^(PREFACE(?= TO THE SECOND EDITION)|CONTENTS(?=\\.$))",
+    "label": true,
+    "prefix": ""
+   }
+  ],
+  "start": {
+   "re": "^PREFACE TO THE SECOND EDITION",
+   "nth": 1
+  },
+  "end": {
+   "re": "^\\s*THE END\\.\\s*$",
+   "nth": 1
+  },
+  "aliases": {
+   "EXPLANATIONS": "Appendix",
+   "PREFACE": "Preface to the second edition",
+   "CONTENTS": "Table of contents"
+  },
   "no_map": true
  },
  {

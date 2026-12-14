@@ -691,3 +691,30 @@
 {"at":"2026-12-14T14:15:01.085Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"edouard-rod"}
 {"at":"2026-12-14T14:15:03.870Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"jules-claretie"}
 {"at":"2026-12-14T14:15:06.767Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"maxime-du-camp"}
+{"at":"2026-12-14T14:28:29.018Z","by":"claude","action":"create","collection":"thinkers","id":"jakob-bohme","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.033Z","by":"claude","action":"create","collection":"thinkers","id":"descartes","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.043Z","by":"claude","action":"create","collection":"thinkers","id":"bettina-von-arnim","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.056Z","by":"claude","action":"create","collection":"thinkers","id":"wilhelm-weitling","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.064Z","by":"claude","action":"create","collection":"thinkers","id":"bruno-bauer","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.073Z","by":"claude","action":"create","collection":"links","id":"ego--bruno-bauer--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.082Z","by":"claude","action":"create","collection":"links","id":"ego--weitling--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.097Z","by":"claude","action":"create","collection":"links","id":"ego--proudhon--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.105Z","by":"claude","action":"create","collection":"links","id":"ego--hegel--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.115Z","by":"claude","action":"create","collection":"links","id":"ego--fichte--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.124Z","by":"claude","action":"create","collection":"links","id":"ego--luther--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.133Z","by":"claude","action":"create","collection":"links","id":"ego--descartes--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.142Z","by":"claude","action":"create","collection":"links","id":"ego--socrates--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.150Z","by":"claude","action":"create","collection":"links","id":"ego--bettina-von-arnim--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.159Z","by":"claude","action":"create","collection":"links","id":"essence-christianity--luther--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.167Z","by":"claude","action":"create","collection":"links","id":"essence-christianity--augustine--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.176Z","by":"claude","action":"create","collection":"links","id":"essence-christianity--spinoza--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.183Z","by":"claude","action":"create","collection":"links","id":"essence-christianity--jakob-bohme--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.194Z","by":"claude","action":"create","collection":"links","id":"essence-christianity--schelling--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.202Z","by":"claude","action":"create","collection":"links","id":"essence-christianity--kant--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:29.209Z","by":"claude","action":"create","collection":"links","id":"essence-christianity--hegel--references","note":"Ring 19 (Stirner's and Feuerbach's interlocutors)"}
+{"at":"2026-12-14T14:28:45.662Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"bettina-von-arnim"}
+{"at":"2026-12-14T14:28:48.502Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"bruno-bauer"}
+{"at":"2026-12-14T14:28:51.656Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"descartes"}
+{"at":"2026-12-14T14:28:54.574Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"jakob-bohme"}
+{"at":"2026-12-14T14:28:57.328Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"wilhelm-weitling"}
+{"at":"2026-12-14T14:30:11.956Z","by":"claude","action":"update","collection":"links","id":"ego--essence-christianity--responds","note":"Ring 19: locator added now that pg34580 has its heading structure; the critique of Feuerbach's \"Our Essence\" is in §1 of \"The Moderns\""}

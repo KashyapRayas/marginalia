@@ -4842,5 +4842,456 @@
    "chapter": 6
   },
   "expect_label": "ch. 6"
+ },
+ {
+  "link": "ego--bruno-bauer--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Br\\. Bauer",
+   "Judenfrage",
+   "Jew and Christian"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER"
+  },
+  "expect_label": "Part Second, ch. II (\"The Owner\")"
+ },
+ {
+  "link": "ego--bruno-bauer--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Bruno Bauer disposes of the Jew question",
+   "privilege",
+   "himself or his individuality"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY POWER"
+  },
+  "expect_label": "Part Second, ch. II, \"My Power\""
+ },
+ {
+  "link": "ego--weitling--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Weitling lays crime",
+   "social disorder",
+   "curative means"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY INTERCOURSE"
+  },
+  "expect_label": "Part Second, ch. II, \"My Intercourse\""
+ },
+ {
+  "link": "ego--weitling--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "cries Weitling",
+   "welfare of all"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY INTERCOURSE"
+  },
+  "expect_label": "Part Second, ch. II, \"My Intercourse\""
+ },
+ {
+  "link": "ego--weitling--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Weitling has thought out a new means of payment"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY INTERCOURSE"
+  },
+  "expect_label": "Part Second, ch. II, \"My Intercourse\""
+ },
+ {
+  "link": "ego--proudhon--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Proudhon \\(Weitling too\\)",
+   "theft",
+   "property is not theft"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY INTERCOURSE"
+  },
+  "expect_label": "Part Second, ch. II, \"My Intercourse\""
+ },
+ {
+  "link": "ego--proudhon--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Proudhon wants not the",
+   "possesseur",
+   "denies only such and such property"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY INTERCOURSE"
+  },
+  "expect_label": "Part Second, ch. II, \"My Intercourse\""
+ },
+ {
+  "link": "ego--proudhon--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Proudhon, like the Communists, fights against",
+   "egoism",
+   "Christian"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY INTERCOURSE"
+  },
+  "expect_label": "Part Second, ch. II, \"My Intercourse\""
+ },
+ {
+  "link": "ego--hegel--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Hegel gave a systematic expression",
+   "religious world",
+   "concepts"
+  ],
+  "expect": {
+   "part": "First",
+   "division": "THE MODERNS",
+   "section": 3
+  },
+  "expect_label": "Part First, ch. II, \"The Moderns\", §3"
+ },
+ {
+  "link": "ego--hegel--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Hegel condemns the own",
+   "Absolute thinking",
+   "my_? thinking"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY SELF-ENJOYMENT"
+  },
+  "expect_label": "Part Second, ch. II, \"My Self-Enjoyment\""
+ },
+ {
+  "link": "ego--fichte--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "When Fichte says",
+   "The ego is all",
+   "transitory ego"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER"
+  },
+  "expect_label": "Part Second, ch. II (\"The Owner\")"
+ },
+ {
+  "link": "ego--fichte--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Fichte's ego too is the same essence outside me"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY SELF-ENJOYMENT"
+  },
+  "expect_label": "Part Second, ch. II, \"My Self-Enjoyment\""
+ },
+ {
+  "link": "ego--luther--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "With Luther, accordingly",
+   "thinking_? man",
+   "Luther and Descartes"
+  ],
+  "expect": {
+   "part": "First",
+   "division": "THE MODERNS",
+   "section": 3
+  },
+  "expect_label": "Part First, ch. II, \"The Moderns\", §3"
+ },
+ {
+  "link": "ego--descartes--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Descartes's _?dubitare",
+   "only mind is",
+   "genuine Christian principle"
+  ],
+  "expect": {
+   "part": "First",
+   "division": "THE MODERNS",
+   "section": 3
+  },
+  "expect_label": "Part First, ch. II, \"The Moderns\", §3"
+ },
+ {
+  "link": "ego--descartes--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Luther and Descartes",
+   "cogito, ergo sum",
+   "thinking mind \\(according to Descartes\\)"
+  ],
+  "expect": {
+   "part": "First",
+   "division": "THE MODERNS",
+   "section": 3
+  },
+  "expect_label": "Part First, ch. II, \"The Moderns\", §3"
+ },
+ {
+  "link": "ego--socrates--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Socrates is the founder of ethics"
+  ],
+  "expect": {
+   "part": "First",
+   "division": "THE ANCIENTS"
+  },
+  "expect_label": "Part First, ch. II, \"The Ancients\""
+ },
+ {
+  "link": "ego--socrates--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "The examination of the heart takes its start with Socrates"
+  ],
+  "expect": {
+   "part": "First",
+   "division": "THE ANCIENTS"
+  },
+  "expect_label": "Part First, ch. II, \"The Ancients\""
+ },
+ {
+  "link": "ego--socrates--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "praise Socrates for his conscientiousness",
+   "dungeon",
+   "right to condemn him"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY INTERCOURSE"
+  },
+  "expect_label": "Part Second, ch. II, \"My Intercourse\""
+ },
+ {
+  "link": "ego--bettina-von-arnim--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "says Bettina",
+   "State's own crime",
+   "good-natured enough to regard the State as only sick"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY POWER"
+  },
+  "expect_label": "Part Second, ch. II, \"My Power\""
+ },
+ {
+  "link": "ego--bettina-von-arnim--references",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "In this book Bettina is a patriot",
+   "philanthropist"
+  ],
+  "expect": {
+   "part": "Second",
+   "chapter": "THE OWNER",
+   "division": "MY POWER"
+  },
+  "expect_label": "Part Second, ch. II, \"My Power\""
+ },
+ {
+  "link": "essence-christianity--luther--references",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "--Luther \\(T\\. xvi",
+   "foolish and ridiculous to reason",
+   "make the impossible possible"
+  ],
+  "expect": {
+   "appendix": "EXPLANATIONS",
+   "section": 12
+  },
+  "expect_label": "Appendix, §12"
+ },
+ {
+  "link": "essence-christianity--augustine--references",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "distinction between Augustinianism and Pelagianism",
+   "goodness of man"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 2
+  },
+  "expect_label": "ch. 1 (Introduction), §2"
+ },
+ {
+  "link": "essence-christianity--augustine--references",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "Augustine's apology for the persecution of heretics",
+   "limited by faith"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 26
+  },
+  "expect_label": "Part II, ch. 26"
+ },
+ {
+  "link": "essence-christianity--spinoza--references",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "Thus it is in the system of Spinoza",
+   "Thought and Extension",
+   "infinite number of attributes"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 2
+  },
+  "expect_label": "ch. 1 (Introduction), §2"
+ },
+ {
+  "link": "essence-christianity--jakob-bohme--references",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "doctrine of Nature in God is borrowed from Jacob Böhme",
+   "profoundly religious mind",
+   "fire and water"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 9
+  },
+  "expect_label": "Part I, ch. 9"
+ },
+ {
+  "link": "essence-christianity--schelling--references",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "revived by Schelling and drawn from Jacob Böhme",
+   "eternal Nature in God",
+   "materialistic doctrine"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 9
+  },
+  "expect_label": "Part I, ch. 9"
+ },
+ {
+  "link": "essence-christianity--kant--references",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "Kant is well known to have maintained",
+   "not susceptible of proof from reason",
+   "blame which was cast on him by Hegel"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 20
+  },
+  "expect_label": "Part II, ch. 20"
+ },
+ {
+  "link": "essence-christianity--hegel--references",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "in direct opposition to the Hegelian philosophy"
+  ],
+  "expect": {
+   "preface": "PREFACE"
+  },
+  "expect_label": "Preface to the second edition"
+ },
+ {
+  "link": "essence-christianity--hegel--references",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "Hegelian speculative doctrine",
+   "self-consciousness of God",
+   "projecting self outwards"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 23
+  },
+  "expect_label": "Part II, ch. 23"
+ },
+ {
+  "link": "ego--essence-christianity--responds",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "theological is the liberation that Feuerbach",
+   "Our Essence"
+  ],
+  "expect": {
+   "part": "First",
+   "division": "THE MODERNS",
+   "section": 1
+  },
+  "expect_label": "Part First, ch. II, \"The Moderns\", §1"
  }
 ]

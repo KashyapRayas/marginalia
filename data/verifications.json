@@ -1209,22 +1209,33 @@
     "outcome": "confirmed",
     "found": [
       {
-        "locator": "Whole text",
+        "locator": "Part First",
         "excerpt": "_Man is to man the supreme being_, says  Feuerbach.",
-        "where": {}
+        "where": {
+          "part": "First"
+        }
       },
       {
-        "locator": "Whole text",
+        "locator": "Part First, ch. II (\"Men of the Old Time and the New\"), \"The Ancients\"",
         "excerpt": "\"To the ancients the world was a truth,\" says  Feuerbach, but he forgets to make the important addition, \"a truth whose untruth they tried to get back of, and at last really did.\" What is meant by those words …",
-        "where": {}
+        "where": {
+          "part": "First",
+          "chapter": "MEN OF THE OLD TIME AND THE NEW",
+          "division": "THE ANCIENTS"
+        }
       },
       {
-        "locator": "Whole text",
+        "locator": "Part First, ch. II (\"Men of the Old Time and the New\"), \"The Moderns\", §1",
         "excerpt": "But from this it also appears how thoroughly theological is the liberation that  Feuerbach[14] is laboring to give us. What he says is that we had only mistaken our own essence, and therefore looked for it in the other …",
-        "where": {}
+        "where": {
+          "part": "First",
+          "chapter": "MEN OF THE OLD TIME AND THE NEW",
+          "division": "THE MODERNS",
+          "section": 1
+        }
       }
     ],
-    "total_hits": 26
+    "total_hits": 22
   },
   {
     "check": 41,
@@ -1242,19 +1253,25 @@
     "outcome": "confirmed",
     "found": [
       {
-        "locator": "Whole text",
+        "locator": "Preface to the second edition",
         "excerpt": "… the sphere of strictly theoretical philosophy, I attach myself, in direct opposition to the  Hegelian philosophy, only to realism, to materialism in the sense above indicated. The maxim hitherto adopted by speculative philosophy: All that is mine I carry …",
-        "where": {}
+        "where": {
+          "preface": "PREFACE"
+        }
       },
       {
-        "locator": "Whole text",
+        "locator": "Preface to the second edition",
         "excerpt": "… Kant and Fichte, not the Absolute Identity of Schelling, not the Absolute Mind of  Hegel, in short, no abstract, merely conceptional being, but a real being, the true Ens realissimum--man; its principle, therefore, is in the highest degree positive …",
-        "where": {}
+        "where": {
+          "preface": "PREFACE"
+        }
       },
       {
-        "locator": "Whole text",
+        "locator": "Preface to the second edition",
         "excerpt": "… obvious that I do not take the word anthropology in the sense of the  Hegelian or of any other philosophy, but in an infinitely higher and more general sense.",
-        "where": {}
+        "where": {
+          "preface": "PREFACE"
+        }
       }
     ],
     "total_hits": 7
@@ -9897,6 +9914,862 @@
         "excerpt": "The opinion of another well-known  academician, Jules Claretie, is of the same kind.",
         "where": {
           "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 375,
+    "link": "ego--bruno-bauer--references",
+    "kind": "text",
+    "patterns": [
+      "Br\\. Bauer",
+      "Judenfrage",
+      "Jew and Christian"
+    ],
+    "expected": "Part Second, ch. II (\"The Owner\")",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\")",
+        "excerpt": "Br. Bauer states (_e. g._ \"_Judenfrage_,\" p. 84) that the truth of criticism is the final truth, and in fact the truth sought for by Christianity itself,--to wit, \"Man.\" He says, \"The history of the Christian world is the …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER"
+        }
+      },
+      {
+        "locator": "Part Second, ch. II (\"The Owner\")",
+        "excerpt": "… is not that they exclude each other, but that this is done only _half-way_.  Br. Bauer, on the contrary, thinks Jews and Christians cannot regard and treat each other as \"men\" till they give up the separate essence which …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER"
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 376,
+    "link": "ego--bruno-bauer--references",
+    "kind": "text",
+    "patterns": [
+      "Bruno Bauer disposes of the Jew question",
+      "privilege",
+      "himself or his individuality"
+    ],
+    "expected": "Part Second, ch. II, \"My Power\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Power\"",
+        "excerpt": "Bruno Bauer disposes of the Jew question from the standpoint that \"privilege\" is not justified. Because Jew and Christian have each some point of advantage over the other, and in having this point of advantage are exclusive, therefore before …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY POWER"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 377,
+    "link": "ego--weitling--references",
+    "kind": "text",
+    "patterns": [
+      "Weitling lays crime",
+      "social disorder",
+      "curative means"
+    ],
+    "expected": "Part Second, ch. II, \"My Intercourse\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\"",
+        "excerpt": "Weitling lays crime at the door of \"social disorder,\" and lives in the expectation that under Communistic arrangements crimes will become impossible, because the temptations to them, _e. g._ money, fall away. As, however, his organized society is also …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY INTERCOURSE"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 378,
+    "link": "ego--weitling--references",
+    "kind": "text",
+    "patterns": [
+      "cries Weitling",
+      "welfare of all"
+    ],
+    "expected": "Part Second, ch. II, \"My Intercourse\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\"",
+        "excerpt": "… For it is to aim at the \"welfare of all,\" oh, yes, of all,  cries Weitling innumerable times, of all! That does really look as if in it no one needed to take a back seat. But what then …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY INTERCOURSE"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 379,
+    "link": "ego--weitling--references",
+    "kind": "text",
+    "patterns": [
+      "Weitling has thought out a new means of payment"
+    ],
+    "expected": "Part Second, ch. II, \"My Intercourse\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\"",
+        "excerpt": "Weitling has thought out a new means of payment,--work. But the true means of payment remains, as always, _competence_. With what you have \"within your competence\" you pay. Therefore think on the enlargement of your competence.",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY INTERCOURSE"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 380,
+    "link": "ego--proudhon--references",
+    "kind": "text",
+    "patterns": [
+      "Proudhon \\(Weitling too\\)",
+      "theft",
+      "property is not theft"
+    ],
+    "expected": "Part Second, ch. II, \"My Intercourse\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\"",
+        "excerpt": "Proudhon (Weitling too) thinks he is telling the worst about property when he calls it theft (_vol_). Passing quite over the embarrassing question, what well-founded objection could be made against theft, we only ask: Is the concept \"theft\" at …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY INTERCOURSE"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 381,
+    "link": "ego--proudhon--references",
+    "kind": "text",
+    "patterns": [
+      "Proudhon wants not the",
+      "possesseur",
+      "denies only such and such property"
+    ],
+    "expected": "Part Second, ch. II, \"My Intercourse\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\"",
+        "excerpt": "Proudhon wants not the _propriétaire_ but the _possesseur_ or _usufruitier_.[179] What does that mean? He wants no one to own the land; but the benefit of it--even though one were allowed only the hundredth part of this benefit, this …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY INTERCOURSE"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 382,
+    "link": "ego--proudhon--references",
+    "kind": "text",
+    "patterns": [
+      "Proudhon, like the Communists, fights against",
+      "egoism",
+      "Christian"
+    ],
+    "expected": "Part Second, ch. II, \"My Intercourse\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\"",
+        "excerpt": "Proudhon, like the Communists, fights against _egoism_. Therefore they are continuations and consistent carryings-out of the Christian principle, the principle of love, of sacrifice for something general, something alien. They complete in property, _e. g._, only what has long …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY INTERCOURSE"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 383,
+    "link": "ego--hegel--references",
+    "kind": "text",
+    "patterns": [
+      "Hegel gave a systematic expression",
+      "religious world",
+      "concepts"
+    ],
+    "expected": "Part First, ch. II, \"The Moderns\", §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part First, ch. II (\"Men of the Old Time and the New\"), \"The Moderns\", §3",
+        "excerpt": "… concepts to regulate life, concepts to _rule_. This is the religious world, to which  Hegel gave a systematic expression, bringing method into the nonsense and completing the conceptual precepts into a rounded, firmly-based dogmatic. Everything is sung according to …",
+        "where": {
+          "part": "First",
+          "chapter": "MEN OF THE OLD TIME AND THE NEW",
+          "division": "THE MODERNS",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 384,
+    "link": "ego--hegel--references",
+    "kind": "text",
+    "patterns": [
+      "Hegel condemns the own",
+      "Absolute thinking",
+      "my_? thinking"
+    ],
+    "expected": "Part Second, ch. II, \"My Self-Enjoyment\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Self-Enjoyment\"",
+        "excerpt": "… mere thought, but at the same time I am full of thoughts, a thought-world.  Hegel condemns the own, mine,[225]--\"opinion.\"[226] \"Absolute thinking\" is that thinking which forgets that it is _my_ thinking, that I think, and that it exists only …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY SELF-ENJOYMENT"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 385,
+    "link": "ego--fichte--references",
+    "kind": "text",
+    "patterns": [
+      "When Fichte says",
+      "The ego is all",
+      "transitory ego"
+    ],
+    "expected": "Part Second, ch. II (\"The Owner\")",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\")",
+        "excerpt": "When Fichte says, \"The ego is all,\" this seems to harmonize perfectly with my theses. But it is not that the ego _is_ all, but the ego _destroys_ all, and only the self-dissolving ego, the never-being ego, the--_finite_ ego …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 386,
+    "link": "ego--fichte--references",
+    "kind": "text",
+    "patterns": [
+      "Fichte's ego too is the same essence outside me"
+    ],
+    "expected": "Part Second, ch. II, \"My Self-Enjoyment\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Self-Enjoyment\"",
+        "excerpt": "… to the human because I am = man. This is the Christian magic circle.  Fichte's ego too is the same essence outside me, for every one is ego; and, if only this ego has rights, then it is \"the …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY SELF-ENJOYMENT"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 387,
+    "link": "ego--luther--references",
+    "kind": "text",
+    "patterns": [
+      "With Luther, accordingly",
+      "thinking_? man",
+      "Luther and Descartes"
+    ],
+    "expected": "Part First, ch. II, \"The Moderns\", §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part First, ch. II (\"Men of the Old Time and the New\"), \"The Moderns\", §3",
+        "excerpt": "With Luther, accordingly, dawns the perception that truth, because it is a _thought_, is only for the _thinking_ man. And this is to say that man must henceforth take an utterly different standpoint, viz., the heavenly, believing, scientific standpoint, …",
+        "where": {
+          "part": "First",
+          "chapter": "MEN OF THE OLD TIME AND THE NEW",
+          "division": "THE MODERNS",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 388,
+    "link": "ego--descartes--references",
+    "kind": "text",
+    "patterns": [
+      "Descartes's _?dubitare",
+      "only mind is",
+      "genuine Christian principle"
+    ],
+    "expected": "Part First, ch. II, \"The Moderns\", §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part First, ch. II (\"Men of the Old Time and the New\"), \"The Moderns\", §3",
+        "excerpt": "Descartes's _dubitare_ contains the decided statement that only _cogitare_, thought, mind--_is_. A complete break with \"common\" consciousness, which ascribes reality to _irrational_ things! Only the rational is, only mind is! This is the principle of modern philosophy, the genuine …",
+        "where": {
+          "part": "First",
+          "chapter": "MEN OF THE OLD TIME AND THE NEW",
+          "division": "THE MODERNS",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 389,
+    "link": "ego--descartes--references",
+    "kind": "text",
+    "patterns": [
+      "Luther and Descartes",
+      "cogito, ergo sum",
+      "thinking mind \\(according to Descartes\\)"
+    ],
+    "expected": "Part First, ch. II, \"The Moderns\", §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part First, ch. II (\"Men of the Old Time and the New\"), \"The Moderns\", §3",
+        "excerpt": "Luther and Descartes have been appropriately put side by side in their \"He who believes is a God\" and \"I think, therefore I am\" (_cogito, ergo sum_). Man's heaven is _thought_,--mind. Everything can be wrested from him, except thought, …",
+        "where": {
+          "part": "First",
+          "chapter": "MEN OF THE OLD TIME AND THE NEW",
+          "division": "THE MODERNS",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 390,
+    "link": "ego--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "Socrates is the founder of ethics"
+    ],
+    "expected": "Part First, ch. II, \"The Ancients\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part First, ch. II (\"Men of the Old Time and the New\"), \"The Ancients\"",
+        "excerpt": "… one must serve the \"good cause.\" But serving the good cause is--being moral. Hence  Socrates is the founder of ethics.",
+        "where": {
+          "part": "First",
+          "chapter": "MEN OF THE OLD TIME AND THE NEW",
+          "division": "THE ANCIENTS"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 391,
+    "link": "ego--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "The examination of the heart takes its start with Socrates"
+    ],
+    "expected": "Part First, ch. II, \"The Ancients\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part First, ch. II (\"Men of the Old Time and the New\"), \"The Ancients\"",
+        "excerpt": "The examination of the heart takes its start with Socrates, and all the contents of the heart are sifted. In their last and extremest struggles the ancients threw all contents out of the heart and let it no longer …",
+        "where": {
+          "part": "First",
+          "chapter": "MEN OF THE OLD TIME AND THE NEW",
+          "division": "THE ANCIENTS"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 392,
+    "link": "ego--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "praise Socrates for his conscientiousness",
+      "dungeon",
+      "right to condemn him"
+    ],
+    "expected": "Part Second, ch. II, \"My Intercourse\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Intercourse\"",
+        "excerpt": "How they do  praise Socrates for his conscientiousness, which makes nun resist the advice to get away from the dungeon! He is a fool that he concedes to the Athenians a right to condemn him. Therefore it certainly serves …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY INTERCOURSE"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 393,
+    "link": "ego--bettina-von-arnim--references",
+    "kind": "text",
+    "patterns": [
+      "says Bettina",
+      "State's own crime",
+      "good-natured enough to regard the State as only sick"
+    ],
+    "expected": "Part Second, ch. II, \"My Power\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Power\"",
+        "excerpt": "\"The criminal is in the utmost degree the State's own crime!\"  says Bettina.[139] One may let this sentiment pass, even if Bettina herself does not understand it exactly so. For in the State the unbridled I--I, as I belong …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY POWER"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 394,
+    "link": "ego--bettina-von-arnim--references",
+    "kind": "text",
+    "patterns": [
+      "In this book Bettina is a patriot",
+      "philanthropist"
+    ],
+    "expected": "Part Second, ch. II, \"My Power\"",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part Second, ch. II (\"The Owner\"), \"My Power\"",
+        "excerpt": "In this book Bettina is a patriot, or, what is little more, a philanthropist, a worker for human happiness. She is discontented with the existing order in quite the same way as is the title-ghost of her book, along …",
+        "where": {
+          "part": "Second",
+          "chapter": "THE OWNER",
+          "division": "MY POWER"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 395,
+    "link": "essence-christianity--luther--references",
+    "kind": "text",
+    "patterns": [
+      "--Luther \\(T\\. xvi",
+      "foolish and ridiculous to reason",
+      "make the impossible possible"
+    ],
+    "expected": "Appendix, §12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Appendix, §12",
+        "excerpt": "… the Lord can make the impossible possible, and out of nothing can make all things.\" --Luther (T. xvi. pp. 148, 149, 570). \"What is more miraculous than that God and man is one Person? that he is the Son of …",
+        "where": {
+          "appendix": "EXPLANATIONS",
+          "section": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 396,
+    "link": "essence-christianity--augustine--references",
+    "kind": "text",
+    "patterns": [
+      "distinction between Augustinianism and Pelagianism",
+      "goodness of man"
+    ],
+    "expected": "ch. 1 (Introduction), §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §2",
+        "excerpt": "The  distinction between Augustinianism and Pelagianism consists only in this, that the former expresses after the manner of religion what the latter expresses after the manner of Rationalism. Both say the same thing, both vindicate the goodness of man; …",
+        "where": {
+          "chapter": 1,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 397,
+    "link": "essence-christianity--augustine--references",
+    "kind": "text",
+    "patterns": [
+      "Augustine's apology for the persecution of heretics",
+      "limited by faith"
+    ],
+    "expected": "Part II, ch. 26",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 26",
+        "excerpt": "… semblance of love, it falls into the most diabolical sophisms, as we see in  Augustine's apology for the persecution of heretics. Love is limited by faith; hence it does not regard even the uncharitable actions which faith suggests as …",
+        "where": {
+          "part": 2,
+          "chapter": 26
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 398,
+    "link": "essence-christianity--spinoza--references",
+    "kind": "text",
+    "patterns": [
+      "Thus it is in the system of Spinoza",
+      "Thought and Extension",
+      "infinite number of attributes"
+    ],
+    "expected": "ch. 1 (Introduction), §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §2",
+        "excerpt": "… and must have in common that which constitutes every single predicate a divine attribute.  Thus it is in the system of Spinoza. He speaks of an infinite number of attributes of the divine substance, but he specifies none except …",
+        "where": {
+          "chapter": 1,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 399,
+    "link": "essence-christianity--jakob-bohme--references",
+    "kind": "text",
+    "patterns": [
+      "doctrine of Nature in God is borrowed from Jacob Böhme",
+      "profoundly religious mind",
+      "fire and water"
+    ],
+    "expected": "Part I, ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 9",
+        "excerpt": "The  doctrine of Nature in God is borrowed from Jacob Böhme. But in the original it has a far deeper and more interesting significance than in its second modernised and emasculated edition. Jacob Böhme has a profoundly religious mind. …",
+        "where": {
+          "part": 1,
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 400,
+    "link": "essence-christianity--schelling--references",
+    "kind": "text",
+    "patterns": [
+      "revived by Schelling and drawn from Jacob Böhme",
+      "eternal Nature in God",
+      "materialistic doctrine"
+    ],
+    "expected": "Part I, ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 9",
+        "excerpt": "Interesting material for the criticism of cosmogonic and theogonic fancies is furnished in the doctrine-- revived by Schelling and drawn from Jacob Böhme--of eternal Nature in God.",
+        "where": {
+          "part": 1,
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 401,
+    "link": "essence-christianity--kant--references",
+    "kind": "text",
+    "patterns": [
+      "Kant is well known to have maintained",
+      "not susceptible of proof from reason",
+      "blame which was cast on him by Hegel"
+    ],
+    "expected": "Part II, ch. 20",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 20",
+        "excerpt": "Kant is well known to have maintained, in his critique of the proofs of the existence of God, that that existence is not susceptible of proof from reason. He did not merit, on this account, the blame which was …",
+        "where": {
+          "part": 2,
+          "chapter": 20
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 402,
+    "link": "essence-christianity--hegel--references",
+    "kind": "text",
+    "patterns": [
+      "in direct opposition to the Hegelian philosophy"
+    ],
+    "expected": "Preface to the second edition",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Preface to the second edition",
+        "excerpt": "… and moral significance; for in the sphere of strictly theoretical philosophy, I attach myself,  in direct opposition to the Hegelian philosophy, only to realism, to materialism in the sense above indicated. The maxim hitherto adopted by speculative philosophy: All …",
+        "where": {
+          "preface": "PREFACE"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 403,
+    "link": "essence-christianity--hegel--references",
+    "kind": "text",
+    "patterns": [
+      "Hegelian speculative doctrine",
+      "self-consciousness of God",
+      "projecting self outwards"
+    ],
+    "expected": "Part II, ch. 23",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 23",
+        "excerpt": "On this process of projecting self outwards rests also the  Hegelian speculative doctrine, according to which man's consciousness of God is the self-consciousness of God. God is thought, cognised by us. According to speculation, God, in being thought by …",
+        "where": {
+          "part": 2,
+          "chapter": 23
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 404,
+    "link": "ego--essence-christianity--responds",
+    "kind": "text",
+    "patterns": [
+      "theological is the liberation that Feuerbach",
+      "Our Essence"
+    ],
+    "expected": "Part First, ch. II, \"The Moderns\", §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part First, ch. II (\"Men of the Old Time and the New\"), \"The Moderns\", §1",
+        "excerpt": "But from this it also appears how thoroughly  theological is the liberation that Feuerbach[14] is laboring to give us. What he says is that we had only mistaken our own essence, and therefore looked for it in the other …",
+        "where": {
+          "part": "First",
+          "chapter": "MEN OF THE OLD TIME AND THE NEW",
+          "division": "THE MODERNS",
+          "section": 1
         }
       }
     ],

@@ -4,7 +4,7 @@ A checked reading map of philosophy and literature. For any book in it, Marginal
 
 The site is **static and read-only**: no forms, no editing. Claude adds records and checks them, and the site shows exactly how each reference was checked. To add something, ask Claude in chat.
 
-As of the last build: 168 thinkers, 101 works, 13 movements and 298 references. 245 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
+As of the last build: 173 thinkers, 101 works, 13 movements and 314 references. 261 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
 
 ```bash
 npm run build         # writes dist/index.html: one self-contained file that opens from disk
@@ -79,8 +79,9 @@ The catalog grows breadth-first, one ring at a time, as recorded in `data/fronti
 | 16 | Composers, and Nietzsche's remaining moderns: Machiavelli, Bacon, Hobbes, Lessing, Mozart, Beethoven, Hölderlin, Mendelssohn, Schumann |
 | 17 | Tolstoy's canon in What Is Art?: Harriet Beecher Stowe, George Eliot, Mallarmé, Verlaine |
 | 18 | Tolstoy's and Chekhov's remaining references: Diogenes, Shaftesbury, Montesquieu, Hutcheson, Winckelmann, Burke, Victor Cousin, Jonathan Dymond, Daniel Musser, Camille Doucet, Max Schasler, Maxime Du Camp, Eugène Véron, Taine, F. W. Farrar, Jules Claretie, James Sully, E.-M. de Vogüé, Édouard Rod |
+| 19 | Stirner's and Feuerbach's interlocutors: Jakob Böhme, Descartes, Bettina von Arnim, Wilhelm Weitling, Bruno Bauer |
 
-Next: Stirner's and Feuerbach's interlocutors (Bruno Bauer, Weitling, Moses Hess; the authorities of The Essence of Christianity).
+Next: Nietzsche's moderns in the books that do not yet link them (Goethe, Schopenhauer, Wagner, Kant, Rousseau; Descartes, Leibniz, Schleiermacher).
 
 ## Adding to it
 
