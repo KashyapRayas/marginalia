@@ -148,6 +148,38 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "antichrist--petronius--references",
+    "from": "nietzsche-antichrist",
+    "to": "petronius",
+    "type": "references",
+    "locator": "§46",
+    "claim": "After reading Paul, Nietzsche says, he turned with delight to Petronius, \"immortally healthy, immortally cheerful and sound\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§46"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "antichrist--pindar--references",
+    "from": "nietzsche-antichrist",
+    "to": "pindar",
+    "type": "references",
+    "locator": "§1",
+    "claim": "The book opens with Pindar's line that neither by land nor by water will you find the road to the Hyperboreans: \"even Pindar, in his day, knew that much about us\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "antichrist--renan--references",
     "from": "nietzsche-antichrist",
     "to": "renan",
@@ -276,6 +308,22 @@
     ]
   },
   {
+    "id": "bge--aristophanes--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "aristophanes",
+    "type": "references",
+    "locator": "Ch. II, §28",
+    "claim": "Nietzsche says Aristophanes is untranslatable for a German, and dwells on the story that under Plato's pillow at his death was found a book of Aristophanes.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. II, §28"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--balzac--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "balzac",
@@ -366,6 +414,38 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. VII, §233"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--homer--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "homer",
+    "type": "references",
+    "locator": "Ch. VII, §224",
+    "claim": "Nietzsche counts the ability to enjoy Homer again among the gains of the modern \"historical sense\", which the French of the seventeenth century lacked.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. VII, §224"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--horace--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "horace",
+    "type": "references",
+    "locator": "Ch. IX, §264",
+    "claim": "Nietzsche borrows Horace's pitchfork for the educator who preaches \"Be natural!\": drive nature out, and the inherited \"plebeianism\" always comes back.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. IX, §264"
       }
     ],
     "added_by": "claude",
@@ -484,6 +564,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "bge--petronius--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "petronius",
+    "type": "references",
+    "locator": "Ch. II, §28",
+    "claim": "Petronius is named with Aristophanes as untranslatable for a German, whose language cannot manage presto.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. II, §28"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "bge--schelling--references",
     "from": "nietzsche-beyond-good-evil",
     "to": "schelling",
@@ -532,6 +628,54 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "birth-tragedy--aeschylus--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "aeschylus",
+    "type": "references",
+    "locator": "§9; §12",
+    "claim": "Nietzsche reads the Prometheus of Aeschylus as a Dionysian mask that also shows an Apollonian yearning for justice, and says Euripides combated and vanquished Aeschylean tragedy.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§9; §12"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--archilochus--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "archilochus",
+    "type": "references",
+    "locator": "§§5–6",
+    "claim": "Archilochus, \"the first lyrist of the Greeks\", is Nietzsche's case for the lyric poet as a Dionysian artist rather than a subjective one; §6 credits him with bringing the folk-song into literature.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§§5–6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--aristophanes--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "aristophanes",
+    "type": "references",
+    "locator": "§13; §17",
+    "claim": "Nietzsche notes that Aristophanic comedy speaks of Socrates and Euripides together, with Socrates as the head sophist, and praises \"the unerring instinct of Aristophanes\" for hating Socrates, Euripides and the new dithyramb alike.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§13; §17"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "birth-tragedy--aristotle--references",
     "from": "nietzsche-birth-tragedy",
     "to": "aristotle",
@@ -542,6 +686,70 @@
       {
         "source": "text-nietzsche-birth-tragedy",
         "locator": "§22"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--bacchae--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "euripides-bacchae",
+    "type": "references",
+    "locator": "§5; §12",
+    "claim": "Nietzsche reads the Bacchae, written at the end of Euripides' life, as the poet's own question whether the Dionysian has a right to exist: the god is too strong, and Pentheus, his most intelligent adversary, is enchanted and destroyed.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§5; §12"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--euripides--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "euripides",
+    "type": "references",
+    "locator": "§§11–12",
+    "claim": "Nietzsche blames Euripides for the death of tragedy: he brought the spectator onto the stage, and is \"the poet of æsthetic Socratism\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§§11–12"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--homer--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "homer",
+    "type": "references",
+    "locator": "§5",
+    "claim": "Nietzsche sets Homer, \"the aged dreamer\" and type of the Apollonian naïve artist, beside Archilochus as the two forefathers of Greek poetry.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--pindar--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "pindar",
+    "type": "references",
+    "locator": "§6",
+    "claim": "Nietzsche contrasts the language of Homer with that of Pindar: between them, he says, the orgiastic flute music of Olympus must have sounded and driven poetry to imitate music.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§6"
       }
     ],
     "added_by": "claude",
@@ -1619,6 +1827,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "genealogy--homer--references",
+    "from": "nietzsche-genealogy",
+    "to": "homer",
+    "type": "references",
+    "locator": "Second Essay, §7; Third Essay, §25",
+    "claim": "Nietzsche asks in what mood Homer's gods look down on the fates of men, and later sets \"Plato versus Homer\" as the true antagonism between the defamer of life and its panegyrist.",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Second Essay, §7; Third Essay, §25"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "genealogy--pascal--references",
     "from": "nietzsche-genealogy",
     "to": "pascal",
@@ -1677,6 +1901,22 @@
       {
         "source": "text-nietzsche-genealogy",
         "locator": "Third Essay, §6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "genealogy--theognis--references",
+    "from": "nietzsche-genealogy",
+    "to": "theognis",
+    "type": "references",
+    "locator": "First Essay, §5",
+    "claim": "Nietzsche finds in Theognis, \"the Megarian poet\", the mouthpiece of a Greek nobility that called itself the truthful, and traces his word for the noble, esthlos, to \"one who is\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "First Essay, §5"
       }
     ],
     "added_by": "claude",
@@ -3286,6 +3526,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "twilight--horace--references",
+    "from": "nietzsche-twilight",
+    "to": "horace",
+    "type": "references",
+    "locator": "\"What I Owe to the Ancients\", §1",
+    "claim": "No poet, Nietzsche says, has given him the artistic rapture of a Horatian ode, a \"mosaic of words\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"What I Owe to the Ancients\", §1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--malthus--references",
     "from": "nietzsche-twilight",
     "to": "malthus",
@@ -3355,6 +3611,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "twilight--sallust--references",
+    "from": "nietzsche-twilight",
+    "to": "sallust",
+    "type": "references",
+    "locator": "\"What I Owe to the Ancients\", §1",
+    "claim": "Nietzsche says his sense of style, of the epigram as style, woke at once when he first read Sallust.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"What I Owe to the Ancients\", §1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--socrates--references",
     "from": "nietzsche-twilight",
     "to": "socrates",
@@ -3365,6 +3637,22 @@
       {
         "source": "text-nietzsche-twilight",
         "locator": "The Problem of Socrates"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--thucydides--references",
+    "from": "nietzsche-twilight",
+    "to": "thucydides",
+    "type": "references",
+    "locator": "\"What I Owe to the Ancients\", §2",
+    "claim": "Nietzsche calls Thucydides his \"cure\" after all Platonism: with Machiavelli's Prince, the closest to him in refusing to deceive himself.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"What I Owe to the Ancients\", §2"
       }
     ],
     "added_by": "claude",
@@ -3445,6 +3733,22 @@
       {
         "source": "text-nietzsche-untimely",
         "locator": "\"On the Use and Abuse of History\", §9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--plutarch--references",
+    "from": "nietzsche-untimely",
+    "to": "plutarch",
+    "type": "references",
+    "locator": "\"On the Use and Abuse of History\", §6",
+    "claim": "Nietzsche tells the young to look for biographies of fighters against their time: \"Feast your souls on Plutarch.\"",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"On the Use and Abuse of History\", §6"
       }
     ],
     "added_by": "claude",

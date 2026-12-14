@@ -222,9 +222,28 @@
     },
     {
       "label": "Nietzsche’s Greeks and Romans",
+      "state": "done",
+      "thinkers": [
+        "homer",
+        "archilochus",
+        "theognis",
+        "pindar",
+        "aeschylus",
+        "euripides",
+        "aristophanes",
+        "thucydides",
+        "sallust",
+        "horace",
+        "petronius",
+        "plutarch"
+      ],
+      "note": "Added Homer, Archilochus, Theognis, Pindar, Aeschylus, Euripides, Aristophanes, Thucydides, Sallust, Horace, Petronius and Plutarch, and Euripides’ Bacchae. They come from The Birth of Tragedy (Homer and Archilochus as the forefathers of Greek poetry; the Aeschylean Prometheus; Euripides and “æsthetic Socratism”; the Bacchae; Aristophanes on Socrates), Beyond Good and Evil (Aristophanes under Plato’s pillow; Petronius; Homer and the historical sense; Horace’s pitchfork), The Genealogy of Morals (Theognis; Plato versus Homer), Twilight of the Idols (“What I Owe to the Ancients”: Sallust, Horace, Thucydides), The Antichrist (Pindar’s Hyperboreans; Petronius after Paul) and the Untimely Meditations (“Feast your souls on Plutarch”). Every link is confirmed in a public-domain translation at the place it cites. Ancient dates follow Wikidata within its stated precision; Homer’s are a convention, and his summary says so. Not added: Hesiod (Genealogy, First Essay §11), because Wikidata gives him a year-precise birth date (776 BC) that the scholarship does not support, so his dates cannot be checked; Seneca and Dante in Twilight’s one-line “impossible people”."
+    },
+    {
+      "label": "Composers, and Nietzsche’s remaining moderns",
       "state": "next",
       "thinkers": [],
-      "note": "Queued: the ancient authors Nietzsche names in the registered texts and the catalog lacks: Homer, Hesiod, Archilochus, Aeschylus, Euripides, Aristophanes, Thucydides, Sallust, Horace and Plutarch (The Birth of Tragedy; Twilight of the Idols, “What I Owe to the Ancients”; Beyond Good and Evil; The Genealogy of Morals). After that: Nietzsche’s Germans and musicians (Lessing, Hölderlin, Beethoven, Mozart), and the remaining references in Tolstoy and Chekhov."
+      "note": "Queued: Beethoven (The Kreutzer Sonata; What Is Art?; The Birth of Tragedy), Mozart, Haydn, Schumann and Mendelssohn (Beyond Good and Evil §245 and the Untimely Meditations), and the moderns Nietzsche names that the catalog lacks: Machiavelli (Twilight, “What I Owe to the Ancients” §2), Bacon and Hobbes (Beyond Good and Evil §252, now readable since heading-line text is kept), Lessing and Hölderlin (the Untimely Meditations)."
     }
   ]
 }

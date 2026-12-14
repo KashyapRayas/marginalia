@@ -96,12 +96,11 @@ async function wikidataEntities(ids) {
   }
   return res;
 }
-const wdYear = (ent, prop) => {
-  const claims = ent?.claims?.[prop];
-  if (!claims?.length) return null;
-  const years = claims.map((cl) => cl.mainsnak?.datavalue?.value?.time).filter(Boolean).map((t) => parseInt(t.slice(0, t.indexOf('-', 1)), 10));
-  return years.length ? Math.min(...years) : null;
-};
+// Every date Wikidata states for a property, with the span its precision covers:
+// 0 for a year (or finer), 10 for a decade, 100 for a century. Coarser dates are skipped.
+const wdDates = (claims) => (claims || []).map((cl) => cl.mainsnak?.datavalue?.value).filter((v) => v?.time)
+  .map((v) => ({ y: parseInt(v.time.slice(0, v.time.indexOf('-', 1)), 10), span: v.precision >= 9 ? 0 : v.precision === 8 ? 10 : v.precision === 7 ? 100 : -1 }))
+  .filter((d) => d.span >= 0);
 
 async function checkWikidata(db) {
   const out = [];
@@ -117,11 +116,12 @@ async function checkWikidata(db) {
     const pairs = col === 'thinkers' ? [['born', 'P569'], ['died', 'P570']] : [['year', 'P577'], ['year', 'P571']];
     let compared = false;
     for (const [field, prop] of pairs) {
-      const y = wdYear(e, prop);
-      if (y == null || r[field] == null || compared) continue;
+      const ds = wdDates(e?.claims?.[prop]);
+      if (!ds.length || r[field] == null || compared) continue;
       compared = true;
-      // Julian/Gregorian and serialization dates can differ by a year.
-      if (Math.abs(y - r[field]) > 1) out.push({ level: 'warning', collection: col, id: r.id, field, message: `Wikidata (${label}) says ${y}, catalog says ${r[field]}` });
+      // Agrees if any stated date is within its precision: a year (Julian/Gregorian and serialization
+      // dates can differ by one), a decade or a century.
+      if (!ds.some((d) => Math.abs(d.y - r[field]) <= Math.max(d.span, 1))) out.push({ level: 'warning', collection: col, id: r.id, field, message: `Wikidata (${label}) says ${[...new Set(ds.map((d) => d.y))].join(' or ')}, catalog says ${r[field]}` });
     }
   }
   console.log(c.dim(`compared ${recs.length} records with Wikidata`));
@@ -158,13 +158,8 @@ async function wikidataFind() {
       if (!hit && j.search?.length) {
         const ids = j.search.map((h) => h.id).join('|');
         const ent = await wikidataJson(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=claims&format=json`);
-        const fits = (claims, want) => want == null || (claims || []).some((cl) => {
-          const v = cl.mainsnak.datavalue?.value; if (!v) return false;
-          const y = parseInt(v.time.slice(0, v.time.indexOf('-', 1)), 10);
-          const span = v.precision >= 9 ? 0 : v.precision === 8 ? 10 : v.precision === 7 ? 100 : -1;
-          if (span < 0) return false;
-          return span === 0 ? y === want : Math.floor(Math.abs(y) / span) === Math.floor(Math.abs(want) / span) && Math.sign(y) === Math.sign(want);
-        });
+        // A year claim must match exactly; a decade or century claim, to within that span.
+        const fits = (claims, want) => want == null || wdDates(claims).some((d) => Math.abs(d.y - want) <= d.span);
         hit = j.search.find((h) => { const e = ent.entities?.[h.id]; return e && fits(e.claims.P569, r.born) && fits(e.claims.P570, r.died); });
         if (hit) console.log(c.dim(`   matched on birth/death claims, within Wikidata's stated precision`));
       }

@@ -367,7 +367,7 @@ function viewLineage(tid) {
 // ---------- Timeline ----------
 // Piecewise scale: antiquity and the early modern period are compressed so the
 // 19th and 20th centuries, where most of the catalog lives, get the room.
-const BREAKS = [[100, 0], [1540, 0.05], [1690, 0.12], [1760, 0.2], [1990, 1]];
+const BREAKS = [[-900, 0], [100, 0.07], [1540, 0.1], [1690, 0.15], [1760, 0.2], [1990, 1]];
 function makeX(x0, x1) {
   return (y) => {
     for (let i = 1; i < BREAKS.length; i++) {
@@ -463,10 +463,10 @@ function drawTimeline() {
     const cx = Math.min(Math.max(x1, x2) + bulge, W - 8);
     return `<path class="arc ${cls}" d="M${x1},${y1} C${cx},${y1} ${cx},${y2} ${x2},${y2}"/>`;
   };
-  const ticks = [100, 1550, 1700, 1760, 1780, 1800, 1820, 1840, 1860, 1880, 1900, 1920, 1940, 1960, 1980];
+  const ticks = [-400, 1550, 1700, 1760, 1780, 1800, 1820, 1840, 1860, 1880, 1900, 1920, 1940, 1960, 1980];
   const axis = `<div class="tl-axis tl-body"><svg width="${W}" height="26" aria-hidden="true"><g class="axis">
     <rect class="compressed" x="${labelW + 10}" y="0" width="${x(1760) - labelW - 10}" height="26"/>
-        ${ticks.map((y) => `<text x="${x(y)}" y="17" text-anchor="middle">${y === 100 ? 'c. 100' : y}</text>`).join('')}</g></svg><div class="tl-labels tl-year" style="width:${labelW + 10}px">Year</div></div>`;
+        ${ticks.map((y) => `<text x="${x(y)}" y="17" text-anchor="middle">${y < 0 ? `${-y} BCE` : y}</text>`).join('')}</g></svg><div class="tl-labels tl-year" style="width:${labelW + 10}px">Year</div></div>`;
   const names = `<svg class="tl-labels" width="${labelW + 10}" height="${H}"><rect class="tl-label-bg" width="${labelW + 10}" height="${H}"/>${thinkers.map((t) => { const y = rowY.get(t.id); const dim = on && !hitRows.has(t.id) ? 'dim' : ''; return `<g class="${dim}"><a href="#/lineage/${t.id}" aria-label="${esc(t.name)}, lineage"><text class="row-label ${hitRows.has(t.id) ? 'on' : ''}" x="12" y="${y + 4}">${esc(rowName(t))}</text></a></g>`; }).join('')}</svg>`;
   const svg = `${axis}<div class="tl-body"><svg width="${W}" height="${H}" role="img" aria-label="Timeline of ${thinkers.length} thinkers and ${db.works.length} works. The catalog lists the same data as a table.">
     <rect class="compressed" x="${labelW + 10}" y="0" width="${x(1760) - labelW - 10}" height="${H}"/>

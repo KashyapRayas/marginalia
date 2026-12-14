@@ -7439,5 +7439,664 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 282,
+    "link": "birth-tragedy--homer--references",
+    "kind": "text",
+    "patterns": [
+      "Homer, the aged dreamer",
+      "Apollonian"
+    ],
+    "expected": "§5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§5",
+        "excerpt": "… of fire flows over the whole of Greek posterity, should be taken into consideration.  Homer, the aged dreamer sunk in himself, the type of the Apollonian naïve artist, beholds now with astonishment the impassioned genius of the warlike votary …",
+        "where": {
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 283,
+    "link": "birth-tragedy--archilochus--references",
+    "kind": "text",
+    "patterns": [
+      "Archilochus, the first lyrist of the Greeks"
+    ],
+    "expected": "§5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§5",
+        "excerpt": "… being: its \"subjectivity,\" in the sense of the modern æsthetes, is a fiction. When  Archilochus, the first lyrist of the Greeks, makes known both his mad love and his contempt to the daughters of Lycambes, it is not his …",
+        "where": {
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 284,
+    "link": "birth-tragedy--archilochus--references",
+    "kind": "text",
+    "patterns": [
+      "Archilochus",
+      "introduced the _?folk-song"
+    ],
+    "expected": "§6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§6",
+        "excerpt": "With reference to  Archilochus, it has been established by critical research that he introduced the _folk-song_ into literature, and, on account thereof, deserved, according to the general estimate of the Greeks, his unique position alongside of Homer. But what …",
+        "where": {
+          "section": 6
+        }
+      },
+      {
+        "locator": "§6",
+        "excerpt": "… its utmost _to imitate music;_ and hence a new world of poetry begins with  Archilochus, which is fundamentally opposed to the Homeric. And in saying this we have pointed out the only possible relation between poetry and music, between …",
+        "where": {
+          "section": 6
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 285,
+    "link": "birth-tragedy--pindar--references",
+    "kind": "text",
+    "patterns": [
+      "between Homer and Pindar",
+      "flute"
+    ],
+    "expected": "§6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§6",
+        "excerpt": "… of this contrast; indeed, it becomes palpably clear to us that in the period  between Homer and Pindar the _orgiastic flute tones of Olympus_ must have sounded forth, which, in an age as late as Aristotle's, when music was …",
+        "where": {
+          "section": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 286,
+    "link": "birth-tragedy--aeschylus--references",
+    "kind": "text",
+    "patterns": [
+      "Æschylean Prometheus is a Dionysian mask",
+      "justice"
+    ],
+    "expected": "§9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§9",
+        "excerpt": "… is what the Promethean and the Dionysian have in common. In this respect the  Æschylean Prometheus is a Dionysian mask, while, in the afore-mentioned profound yearning for justice, Æschylus betrays to the intelligent observer his paternal descent from Apollo, …",
+        "where": {
+          "section": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 287,
+    "link": "birth-tragedy--aeschylus--references",
+    "kind": "text",
+    "patterns": [
+      "Euripides combated and vanquished Æschylean tragedy"
+    ],
+    "expected": "§12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§12",
+        "excerpt": "Let us now approach this _Socratic_ tendency with which  Euripides combated and vanquished Æschylean tragedy.",
+        "where": {
+          "section": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 288,
+    "link": "birth-tragedy--euripides--references",
+    "kind": "text",
+    "patterns": [
+      "Euripides introduced the spectator on the stage"
+    ],
+    "expected": "§11",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§11",
+        "excerpt": "The assertion made a moment ago, that  Euripides introduced the spectator on the stage to qualify him the better to pass judgment on the drama, will make it appear as if the old tragic art was always in a …",
+        "where": {
+          "section": 11
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 289,
+    "link": "birth-tragedy--euripides--references",
+    "kind": "text",
+    "patterns": [
+      "poet of æsthetic Socratism"
+    ],
+    "expected": "§12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§12",
+        "excerpt": "… \"to be good everything must be known.\" Accordingly we may regard Euripides as the  poet of æsthetic Socratism. Socrates, however, was that _second spectator_ who did not comprehend and therefore did not esteem the Old Tragedy; in alliance with …",
+        "where": {
+          "section": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 290,
+    "link": "birth-tragedy--bacchae--references",
+    "kind": "text",
+    "patterns": [
+      "Pentheus in the .Bacchæ",
+      "Dionysus"
+    ],
+    "expected": "§12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§12",
+        "excerpt": "… it were possible: but the god Dionysus is too powerful; his most intelligent adversary--like  Pentheus in the \"Bacchæ\"--is unwittingly enchanted by him, and in this enchantment meets his fate. The judgment of the two old sages, Cadmus and Tiresias, …",
+        "where": {
+          "section": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 291,
+    "link": "birth-tragedy--bacchae--references",
+    "kind": "text",
+    "patterns": [
+      "Euripides depicts it in the Bacchæ"
+    ],
+    "expected": "§5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§5",
+        "excerpt": "… Dionysus and the Mænads, we see the drunken reveller Archilochus sunk down to sleep--as  Euripides depicts it in the Bacchæ, the sleep on the high Alpine pasture, in the noonday sun:--and now Apollo approaches and touches him with the …",
+        "where": {
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 292,
+    "link": "birth-tragedy--aristophanes--references",
+    "kind": "text",
+    "patterns": [
+      "Socrates should appear in Aristophanes",
+      "Euripides"
+    ],
+    "expected": "§13",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§13",
+        "excerpt": "… indeed be willing enough to give up Euripides, but cannot suppress their amazement that  Socrates should appear in Aristophanes as the first and head _sophist,_ as the mirror and epitome of all sophistical tendencies; in connection with which it …",
+        "where": {
+          "section": 13
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 293,
+    "link": "birth-tragedy--aristophanes--references",
+    "kind": "text",
+    "patterns": [
+      "unerring instinct of Aristophanes"
+    ],
+    "expected": "§17",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§17",
+        "excerpt": "… with the same repugnance that they felt for the art-destroying tendency of Socrates. The  unerring instinct of Aristophanes surely did the proper thing when it comprised Socrates himself, the tragedy of Euripides, and the music of the new Dithyrambic …",
+        "where": {
+          "section": 17
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 294,
+    "link": "bge--aristophanes--references",
+    "kind": "text",
+    "patterns": [
+      "pillow",
+      "book of Aristophanes"
+    ],
+    "expected": "Ch. II, §28",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2, §28",
+        "excerpt": "… PLATO'S secrecy and sphinx-like nature, than the happily preserved petit fait that under the  pillow of his death-bed there was found no \"Bible,\" nor anything Egyptian, Pythagorean, or Platonic--but a book of Aristophanes. How could even Plato have endured …",
+        "where": {
+          "chapter": 2,
+          "section": 28
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 295,
+    "link": "bge--petronius--references",
+    "kind": "text",
+    "patterns": [
+      "Aristophanes and Petronius are untranslatable",
+      "PRESTO"
+    ],
+    "expected": "Ch. II, §28",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 2, §28",
+        "excerpt": "… as the buffoon and satyr are foreign to him in body and conscience, so  Aristophanes and Petronius are untranslatable for him. Everything ponderous, viscous, and pompously clumsy, all long-winded and wearying species of style, are developed in profuse variety …",
+        "where": {
+          "chapter": 2,
+          "section": 28
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 296,
+    "link": "bge--homer--references",
+    "kind": "text",
+    "patterns": [
+      "appreciate Homer",
+      "Voltaire"
+    ],
+    "expected": "Ch. VII, §224",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 7, §224",
+        "excerpt": "… Homer once more: it is perhaps our happiest acquisition that we know how to  appreciate Homer, whom men of distinguished culture (as the French of the seventeenth century, like Saint-Evremond, who reproached him for his ESPRIT VASTE, and even …",
+        "where": {
+          "chapter": 7,
+          "section": 224
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 297,
+    "link": "bge--horace--references",
+    "kind": "text",
+    "patterns": [
+      "FURCA of Horace",
+      "RECURRET"
+    ],
+    "expected": "Ch. IX, §264",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 9, §264",
+        "excerpt": "… and sincere ass would learn in a short time to have recourse to the  FURCA of Horace, NATURAM EXPELLERE: with what results? \"Plebeianism\" USQUE RECURRET. [FOOTNOTE: Horace's \"Epistles,\" I. x. 24.]",
+        "where": {
+          "chapter": 9,
+          "section": 264
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 298,
+    "link": "genealogy--theognis--references",
+    "kind": "text",
+    "patterns": [
+      "Theognis, the Megarian poet",
+      "truthful"
+    ],
+    "expected": "First Essay, §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"First Essay\", §5",
+        "excerpt": "… truthful\": this is first done by the Greek nobility whose mouthpiece is found in  Theognis, the Megarian poet. The word ἐσθλος, which is coined for the purpose, signifies etymologically \"one who _is_,\" who has reality, who is real, who …",
+        "where": {
+          "chapter": "FIRST ESSAY",
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 299,
+    "link": "genealogy--homer--references",
+    "kind": "text",
+    "patterns": [
+      "Homer makes his gods look down"
+    ],
+    "expected": "Second Essay, §7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Second Essay\", §7",
+        "excerpt": "… than the joys of cruelty. What, do you think, was the mood with which  Homer makes his gods look down upon the fates of men? What final meaning have at bottom the Trojan War and similar tragic horrors? It …",
+        "where": {
+          "chapter": "SECOND ESSAY",
+          "section": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 300,
+    "link": "genealogy--homer--references",
+    "kind": "text",
+    "patterns": [
+      "Plato _?versus_? Homer"
+    ],
+    "expected": "Third Essay, §25",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Third Essay\", §25",
+        "excerpt": "… this––Plato, the greatest enemy of art which Europe has produced up to the present.  Plato _versus_ Homer, that is the complete, the true antagonism––on the one side, the whole–hearted \"transcendental,\" the great defamer of life; on the other, its …",
+        "where": {
+          "chapter": "THIRD ESSAY",
+          "section": 25
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 301,
+    "link": "twilight--sallust--references",
+    "kind": "text",
+    "patterns": [
+      "acquaintance with Sallust",
+      "epigram"
+    ],
+    "expected": "\"What I Owe to the Ancients\", §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Things I Owe to the Ancients\", §1",
+        "excerpt": "… sense of style, for the epigram as style, was awakened almost spontaneously upon my  acquaintance with Sallust. I have not forgotten the astonishment of my respected teacher Corssen, when he was forced to give his worst Latin pupil the …",
+        "where": {
+          "chapter": "THINGS I OWE TO THE ANCIENTS",
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 302,
+    "link": "twilight--horace--references",
+    "kind": "text",
+    "patterns": [
+      "Horatian ode",
+      "mosaic of words"
+    ],
+    "expected": "\"What I Owe to the Ancients\", §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Things I Owe to the Ancients\", §1",
+        "excerpt": "… the same artistic raptures as those which from the first I received from an  Horatian ode. In certain languages it would be absurd even to aspire to what is accomplished by this poet. This mosaic of words, in which …",
+        "where": {
+          "chapter": "THINGS I OWE TO THE ANCIENTS",
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 303,
+    "link": "twilight--thucydides--references",
+    "kind": "text",
+    "patterns": [
+      "has always been Thucydides",
+      "Machiavelli"
+    ],
+    "expected": "\"What I Owe to the Ancients\", §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Things I Owe to the Ancients\", §2",
+        "excerpt": "… and the practice of the church!—My recreation, my predilection, my cure, after all Platonism,  has always been Thucydides. Thucydides and perhaps Machiavelli’s _principe_ are most closely related to me owing to the absolute determination which they show of refusing …",
+        "where": {
+          "chapter": "THINGS I OWE TO THE ANCIENTS",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 304,
+    "link": "antichrist--pindar--references",
+    "kind": "text",
+    "patterns": [
+      "road to the Hyperboreans",
+      "Pindar"
+    ],
+    "expected": "§1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§1",
+        "excerpt": "… remote our place is. \"Neither by land nor by water will you find the  road to the Hyperboreans\": even Pindar,[1] in his day, knew _that_ much about us. Beyond the North, beyond the ice, beyond _death_--_our_ life, _our_ happiness.... …",
+        "where": {
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 305,
+    "link": "antichrist--petronius--references",
+    "kind": "text",
+    "patterns": [
+      "Petronius",
+      "immortally healthy"
+    ],
+    "expected": "§46",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§46",
+        "excerpt": "… reading Paul I took up with delight that most charming and wanton of scoffers,  Petronius, of whom one may say what Domenico Boccaccio wrote of Cæsar Borgia to the Duke of Parma: \"_è tutto festo_\"--immortally healthy, immortally cheerful and …",
+        "where": {
+          "section": 46
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 306,
+    "link": "untimely--plutarch--references",
+    "kind": "text",
+    "patterns": [
+      "Feast your souls on Plutarch"
+    ],
+    "expected": "\"On the Use and Abuse of History\", §6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"The Use and Abuse of History\", §6",
+        "excerpt": "… times,\" but for one whose title-page might be inscribed \"a fighter against his time.\"  Feast your souls on Plutarch, and dare to believe in yourselves when you believe in his heroes. A hundred such men--educated against the fashion of …",
+        "where": {
+          "chapter": "THE USE AND ABUSE OF HISTORY",
+          "section": 6
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

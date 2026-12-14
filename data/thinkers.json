@@ -9,6 +9,33 @@
     "wikidata": "Q1104729"
   },
   {
+    "id": "aeschylus",
+    "name": "Aeschylus",
+    "born": -525,
+    "died": -456,
+    "origin": "Athens",
+    "summary": "The earliest of the three great Athenian tragedians, author of the Oresteia and, by tradition, Prometheus Bound. Seven of his plays survive.",
+    "wikidata": "Q40939"
+  },
+  {
+    "id": "archilochus",
+    "name": "Archilochus",
+    "born": -680,
+    "died": -645,
+    "origin": "Paros",
+    "summary": "Greek poet of Paros, among the earliest Greek lyric poets whose verse survives, in fragments. He was notorious for his invective against Lycambes and his daughters. Dates approximate.",
+    "wikidata": "Q201323"
+  },
+  {
+    "id": "aristophanes",
+    "name": "Aristophanes",
+    "born": -446,
+    "died": -386,
+    "origin": "Athens",
+    "summary": "Athenian comic playwright. The Clouds mocks Socrates, and The Frogs stages a contest between Aeschylus and Euripides. Eleven of his plays survive. Dates approximate.",
+    "wikidata": "Q43353"
+  },
+  {
     "id": "aristotle",
     "name": "Aristotle",
     "born": -384,
@@ -326,6 +353,15 @@
     "wikidata": "Q43216"
   },
   {
+    "id": "euripides",
+    "name": "Euripides",
+    "born": -480,
+    "died": -406,
+    "origin": "Athens",
+    "summary": "The youngest of the three great Athenian tragedians. His plays, among them Medea, Hippolytus and the Bacchae, bring argument, everyday speech and psychological realism onto the tragic stage. Birth year approximate.",
+    "wikidata": "Q48305"
+  },
+  {
     "id": "feuerbach",
     "name": "Ludwig Feuerbach",
     "born": 1804,
@@ -496,6 +532,24 @@
     "origin": "Russia",
     "summary": "Writer and socialist who emigrated in 1847 and ran the free Russian press from London, including the newspaper The Bell (1857–67); author of the memoir My Past and Thoughts.",
     "wikidata": "Q201221"
+  },
+  {
+    "id": "homer",
+    "name": "Homer",
+    "born": -850,
+    "died": -750,
+    "origin": "Ionia",
+    "summary": "Greek epic poet to whom antiquity credited the Iliad and the Odyssey. Nothing certain is known of his life: Herodotus put him about four hundred years before his own time, around 850 BC, and most scholars date the poems to the 8th century BC. The dates here follow that convention.",
+    "wikidata": "Q6691"
+  },
+  {
+    "id": "horace",
+    "name": "Horace",
+    "born": -65,
+    "died": -8,
+    "origin": "Venusia, Italy",
+    "summary": "Roman poet of the Odes, Satires and Epistles, including the verse letter known as the Art of Poetry.",
+    "wikidata": "Q6197"
   },
   {
     "id": "hume",
@@ -843,6 +897,24 @@
     "wikidata": "Q62596"
   },
   {
+    "id": "petronius",
+    "name": "Petronius",
+    "born": 27,
+    "died": 66,
+    "origin": "Rome",
+    "summary": "Courtier of the emperor Nero, generally taken to be the author of the Satyricon, a comic novel of low life that survives in fragments. Dates approximate.",
+    "wikidata": "Q47180"
+  },
+  {
+    "id": "pindar",
+    "name": "Pindar",
+    "born": -518,
+    "died": -438,
+    "origin": "Thebes",
+    "summary": "Greek lyric poet of Thebes whose odes celebrate victors at the Olympic and other games. Dates approximate.",
+    "wikidata": "Q134929"
+  },
+  {
     "id": "pisarev",
     "name": "Dmitry Pisarev",
     "born": 1840,
@@ -871,6 +943,15 @@
     "origin": "Roman Egypt",
     "summary": "Founder of Neoplatonism. Taught that everything flows from a single source, the One, and that the soul can return to it. His treatises were collected by his student Porphyry as the Enneads.",
     "wikidata": "Q134189"
+  },
+  {
+    "id": "plutarch",
+    "name": "Plutarch",
+    "born": 46,
+    "died": 120,
+    "origin": "Chaeronea",
+    "summary": "Greek writer and priest at Delphi whose Parallel Lives pair famous Greeks and Romans as studies of character. Born about AD 46; he died after 119.",
+    "wikidata": "Q41523"
   },
   {
     "id": "proudhon",
@@ -973,6 +1054,15 @@
     "origin": "France",
     "summary": "French count who planned a society run by industrialists and scientists for the good of the poorest class. His followers turned the plan into a movement, Saint-Simonianism.",
     "wikidata": "Q82934"
+  },
+  {
+    "id": "sallust",
+    "name": "Sallust",
+    "born": -86,
+    "died": -35,
+    "origin": "Amiternum, Italy",
+    "summary": "Roman historian of the conspiracy of Catiline and the Jugurthine War, known for a terse, compressed style.",
+    "wikidata": "Q7170"
   },
   {
     "id": "sartre",
@@ -1096,6 +1186,15 @@
     "wikidata": "Q76725"
   },
   {
+    "id": "theognis",
+    "name": "Theognis of Megara",
+    "born": -570,
+    "died": -485,
+    "origin": "Megara",
+    "summary": "Greek elegiac poet whose maxims to the young Cyrnus speak for an old aristocracy, dividing people into the noble \"good\" and the base. Nearly 1,400 lines survive under his name. Dates uncertain.",
+    "wikidata": "Q336115"
+  },
+  {
     "id": "thiers",
     "name": "Adolphe Thiers",
     "born": 1797,
@@ -1103,6 +1202,15 @@
     "origin": "France",
     "summary": "French statesman and historian whose admiring History of the Consulate and the Empire (1845–62) told Napoleon's story. As first president of the Third Republic he crushed the Paris Commune.",
     "wikidata": "Q5738"
+  },
+  {
+    "id": "thucydides",
+    "name": "Thucydides",
+    "born": -460,
+    "died": -395,
+    "origin": "Athens",
+    "summary": "Athenian general and historian of the Peloponnesian War between Athens and Sparta, which he left unfinished. Dates approximate: he was still alive after Athens fell in 404 BC.",
+    "wikidata": "Q41683"
   },
   {
     "id": "tocqueville",

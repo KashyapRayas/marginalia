@@ -3611,5 +3611,332 @@
    "section": 1
   },
   "expect_label": "Part III, ch. 1, §1"
+ },
+ {
+  "link": "birth-tragedy--homer--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Homer, the aged dreamer",
+   "Apollonian"
+  ],
+  "expect": {
+   "section": 5
+  },
+  "expect_label": "§5"
+ },
+ {
+  "link": "birth-tragedy--archilochus--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Archilochus, the first lyrist of the Greeks"
+  ],
+  "expect": {
+   "section": 5
+  },
+  "expect_label": "§5"
+ },
+ {
+  "link": "birth-tragedy--archilochus--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Archilochus",
+   "introduced the _?folk-song"
+  ],
+  "expect": {
+   "section": 6
+  },
+  "expect_label": "§6"
+ },
+ {
+  "link": "birth-tragedy--pindar--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "between Homer and Pindar",
+   "flute"
+  ],
+  "expect": {
+   "section": 6
+  },
+  "expect_label": "§6"
+ },
+ {
+  "link": "birth-tragedy--aeschylus--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Æschylean Prometheus is a Dionysian mask",
+   "justice"
+  ],
+  "expect": {
+   "section": 9
+  },
+  "expect_label": "§9"
+ },
+ {
+  "link": "birth-tragedy--aeschylus--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Euripides combated and vanquished Æschylean tragedy"
+  ],
+  "expect": {
+   "section": 12
+  },
+  "expect_label": "§12"
+ },
+ {
+  "link": "birth-tragedy--euripides--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Euripides introduced the spectator on the stage"
+  ],
+  "expect": {
+   "section": 11
+  },
+  "expect_label": "§11"
+ },
+ {
+  "link": "birth-tragedy--euripides--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "poet of æsthetic Socratism"
+  ],
+  "expect": {
+   "section": 12
+  },
+  "expect_label": "§12"
+ },
+ {
+  "link": "birth-tragedy--bacchae--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Pentheus in the .Bacchæ",
+   "Dionysus"
+  ],
+  "expect": {
+   "section": 12
+  },
+  "expect_label": "§12"
+ },
+ {
+  "link": "birth-tragedy--bacchae--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Euripides depicts it in the Bacchæ"
+  ],
+  "expect": {
+   "section": 5
+  },
+  "expect_label": "§5"
+ },
+ {
+  "link": "birth-tragedy--aristophanes--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Socrates should appear in Aristophanes",
+   "Euripides"
+  ],
+  "expect": {
+   "section": 13
+  },
+  "expect_label": "§13"
+ },
+ {
+  "link": "birth-tragedy--aristophanes--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "unerring instinct of Aristophanes"
+  ],
+  "expect": {
+   "section": 17
+  },
+  "expect_label": "§17"
+ },
+ {
+  "link": "bge--aristophanes--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "pillow",
+   "book of Aristophanes"
+  ],
+  "expect": {
+   "chapter": 2,
+   "section": 28
+  },
+  "expect_label": "Ch. II, §28"
+ },
+ {
+  "link": "bge--petronius--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Aristophanes and Petronius are untranslatable",
+   "PRESTO"
+  ],
+  "expect": {
+   "chapter": 2,
+   "section": 28
+  },
+  "expect_label": "Ch. II, §28"
+ },
+ {
+  "link": "bge--homer--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "appreciate Homer",
+   "Voltaire"
+  ],
+  "expect": {
+   "chapter": 7,
+   "section": 224
+  },
+  "expect_label": "Ch. VII, §224"
+ },
+ {
+  "link": "bge--horace--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "FURCA of Horace",
+   "RECURRET"
+  ],
+  "expect": {
+   "chapter": 9,
+   "section": 264
+  },
+  "expect_label": "Ch. IX, §264"
+ },
+ {
+  "link": "genealogy--theognis--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Theognis, the Megarian poet",
+   "truthful"
+  ],
+  "expect": {
+   "chapter": "FIRST ESSAY",
+   "section": 5
+  },
+  "expect_label": "First Essay, §5"
+ },
+ {
+  "link": "genealogy--homer--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Homer makes his gods look down"
+  ],
+  "expect": {
+   "chapter": "SECOND ESSAY",
+   "section": 7
+  },
+  "expect_label": "Second Essay, §7"
+ },
+ {
+  "link": "genealogy--homer--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Plato _?versus_? Homer"
+  ],
+  "expect": {
+   "chapter": "THIRD ESSAY",
+   "section": 25
+  },
+  "expect_label": "Third Essay, §25"
+ },
+ {
+  "link": "twilight--sallust--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "acquaintance with Sallust",
+   "epigram"
+  ],
+  "expect": {
+   "chapter": "THINGS I OWE TO THE ANCIENTS",
+   "section": 1
+  },
+  "expect_label": "\"What I Owe to the Ancients\", §1"
+ },
+ {
+  "link": "twilight--horace--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Horatian ode",
+   "mosaic of words"
+  ],
+  "expect": {
+   "chapter": "THINGS I OWE TO THE ANCIENTS",
+   "section": 1
+  },
+  "expect_label": "\"What I Owe to the Ancients\", §1"
+ },
+ {
+  "link": "twilight--thucydides--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "has always been Thucydides",
+   "Machiavelli"
+  ],
+  "expect": {
+   "chapter": "THINGS I OWE TO THE ANCIENTS",
+   "section": 2
+  },
+  "expect_label": "\"What I Owe to the Ancients\", §2"
+ },
+ {
+  "link": "antichrist--pindar--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "road to the Hyperboreans",
+   "Pindar"
+  ],
+  "expect": {
+   "section": 1
+  },
+  "expect_label": "§1"
+ },
+ {
+  "link": "antichrist--petronius--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "Petronius",
+   "immortally healthy"
+  ],
+  "expect": {
+   "section": 46
+  },
+  "expect_label": "§46"
+ },
+ {
+  "link": "untimely--plutarch--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "Feast your souls on Plutarch"
+  ],
+  "expect": {
+   "chapter": "THE USE AND ABUSE",
+   "section": 6
+  },
+  "expect_label": "\"On the Use and Abuse of History\", §6"
  }
 ]
