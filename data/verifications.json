@@ -1,0 +1,3280 @@
+[
+  {
+    "check": 0,
+    "link": "demons--socialism--embodies",
+    "kind": "text",
+    "patterns": [
+      "Fourierist",
+      "Liputin"
+    ],
+    "expected": "Part I, ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 2, §3",
+        "excerpt": "… the most conspicuous place on the table. \"You don't mean to say you're a  Fourierist! I'm afraid you must be! And isn't this too borrowing from the French?\" he laughed, tapping the book with his finger.",
+        "where": {
+          "part": 1,
+          "chapter": 2,
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 3
+  },
+  {
+    "check": 1,
+    "link": "demons--nouveau-monde--alludes",
+    "kind": "text",
+    "patterns": [
+      "unlimited despotism",
+      "unlimited freedom"
+    ],
+    "expected": "Part II, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 7, §2",
+        "excerpt": "… the original idea with which I start. Starting from unlimited freedom, I arrive at  unlimited despotism. I will add, however, that there can be no solution of the social problem but mine.\"",
+        "where": {
+          "part": 2,
+          "chapter": 7,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 2,
+    "link": "demons--nihilism--embodies",
+    "kind": "text",
+    "patterns": [
+      "Virginsky",
+      "(name.?day|birthday)"
+    ],
+    "expected": "Part II, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 7, §1",
+        "excerpt": "VIRGINSKY LIVED IN HIS OWN house, or rather his wife's, in Muravyin Street. It was a wooden house of one story, and there were no lodgers in it. On the pretext of Virginsky's-name-day party, about fifteen guests were assembled; …",
+        "where": {
+          "part": 2,
+          "chapter": 7,
+          "section": 1
+        }
+      },
+      {
+        "locator": "Part II, ch. 7, §1",
+        "excerpt": "But though she was a nihilist, Madame  Virginsky did not, when occasion arose, disdain social or even old-fashioned superstitions and customs if they could be of any advantage to herself. She would never, for instance, have stayed away from …",
+        "where": {
+          "part": 2,
+          "chapter": 7,
+          "section": 1
+        }
+      },
+      {
+        "locator": "Part II, ch. 7, §1",
+        "excerpt": "The guests who assembled that evening at  Virginsky's (mostly men) had a casual and exceptional air. There was no supper nor cards. In the middle of the large drawing-room, which was papered with extremely old blue paper, two tables …",
+        "where": {
+          "part": 2,
+          "chapter": 7,
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 11
+  },
+  {
+    "check": 3,
+    "link": "demons--turgenev--parodies",
+    "kind": "text",
+    "patterns": [
+      "Merci",
+      "Karmazinov"
+    ],
+    "expected": "Part III, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 1, §1",
+        "excerpt": "… that Karmazinov had consented to increase the subscriptions to the fund by reading his _ Merci_ in the costume of the governesses of the district; that there would be a literary quadrille all in costume, and every costume would symbolise …",
+        "where": {
+          "part": 3,
+          "chapter": 1,
+          "section": 1
+        }
+      },
+      {
+        "locator": "Part III, ch. 1, §2",
+        "excerpt": "… substitutes for the corporeal enjoyments. It was then that Karmazinov finally consented to read _ Merci_ (until then he had only tantalised them by his hesitation) and so eradicate the very idea of victuals from the minds of our incontinent …",
+        "where": {
+          "part": 3,
+          "chapter": 1,
+          "section": 2
+        }
+      },
+      {
+        "locator": "Part III, ch. 1, §2",
+        "excerpt": "… here, in this place, the great writer of Russia and of Europe had read _ Merci_ on laying aside his pen, and so had for the first time taken leave of the Russian public represented by the leading citizens of …",
+        "where": {
+          "part": 3,
+          "chapter": 1,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 10
+  },
+  {
+    "check": 4,
+    "link": "demons--demons--epigraph",
+    "kind": "text",
+    "patterns": [
+      "Demons have bewitched",
+      "Pushkin"
+    ],
+    "expected": "Epigraph",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Front matter (epigraph or dedication)",
+        "excerpt": "\"Strike me dead, the track has vanished, Well, what now? We've lost the way,  Demons have bewitched our horses, Led us in the wilds astray.",
+        "where": {
+          "front": true
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 5,
+    "link": "demons--granovsky--character",
+    "kind": "text",
+    "patterns": [
+      "Granovsky"
+    ],
+    "expected": "Part I, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 1, §1",
+        "excerpt": "… though it were on a level with the names of Tchaadaev, of Byelinsky, of  Granovsky, and of Herzen, who had only just begun to write abroad. But Stepan Trofimovitch's activity ceased almost at the moment it began, owing, so …",
+        "where": {
+          "part": 1,
+          "chapter": 1,
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 6,
+    "link": "demons--granovsky--character",
+    "kind": "web",
+    "patterns": [
+      "Granovsky",
+      "Stepan"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-demons",
+    "source_url": "https://en.wikipedia.org/wiki/Demons_(Dostoevsky_novel)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… who unintentionally contributes to the development of nihilistic forces, centering on his son Pyotr  Stepanovich and former pupil Nikolai Stavrogin, that ultimately bring local society to the brink of collapse. The character is Dostoevsky's rendering of an archetypal liberal idealist of the 1840s Russian …"
+      }
+    ]
+  },
+  {
+    "check": 7,
+    "link": "demons--nechaev--character",
+    "kind": "web",
+    "patterns": [
+      "Nechayev|Nechaev",
+      "Ivanov"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-demons",
+    "source_url": "https://en.wikipedia.org/wiki/Demons_(Dostoevsky_novel)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… organized by young agitator Sergey Nechayev , particularly their murder of a former comrade—Ivan  Ivanov ["
+      }
+    ]
+  },
+  {
+    "check": 8,
+    "link": "demons--catechism--alludes",
+    "kind": "web",
+    "patterns": [
+      "Dostoevsky",
+      "Demons|Possessed"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-catechism",
+    "source_url": "https://en.wikipedia.org/wiki/Catechism_of_a_Revolutionary",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… 11 ] See also [ edit ] Russian nihilist movement Barracks communism Professional revolutionaries  Demons , an 1872 novel by Fyodor Dostoevsky influenced by the events surrounding the publication of the Catechism . Footnotes [ edit ] ↑ Leier, Mark (2006). Bakunin: The Creative …"
+      }
+    ]
+  },
+  {
+    "check": 9,
+    "link": "demons--fathers-sons--alludes",
+    "kind": "web",
+    "patterns": [
+      "Fathers and Sons",
+      "Turgenev"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-demons",
+    "source_url": "https://en.wikipedia.org/wiki/Demons_(Dostoevsky_novel)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… [ 35 ] Semyon Yegorovich Karmazinov is Dostoevsky's literary caricature of his contemporary Ivan  Turgenev , author of the proto-nihilist novel Fathers and Sons (1862). Of the same generation as Stepan Trofimovich, Karmazinov is a vain and pretentious literary has-been who shamelessly seeks to …"
+      }
+    ]
+  },
+  {
+    "check": 10,
+    "link": "karamazov--three-impostors--references",
+    "kind": "text",
+    "patterns": [
+      "invent",
+      "eighteenth century"
+    ],
+    "expected": "Book V, ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, Book V, ch. 3",
+        "excerpt": "… century who declared that, if there were no God, he would have to be  invented. _S’il n’existait pas Dieu, il faudrait l’inventer._ And man has actually invented God. And what’s strange, what would be marvelous, is not that God …",
+        "where": {
+          "part": 2,
+          "book": 5,
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 11,
+    "link": "karamazov--ode-to-joy--references",
+    "kind": "text",
+    "patterns": [
+      "Schiller",
+      "joy"
+    ],
+    "expected": "Book III, ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, Book III, ch. 3",
+        "excerpt": "… Mitya, “you’re the only one who won’t laugh. I should like to begin—my confession—with  Schiller’s _Hymn to Joy_, _An die Freude_! I don’t know German, I only know it’s called that. Don’t think I’m talking nonsense because I’m drunk. …",
+        "where": {
+          "part": 1,
+          "book": 3,
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 12,
+    "link": "karamazov--robbers--references",
+    "kind": "text",
+    "patterns": [
+      "Karl\\s+Moor",
+      "Franz\\s+Moor"
+    ],
+    "expected": "Book II, ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, Book II, ch. 6",
+        "excerpt": "… flesh of my flesh, the dearest of my flesh! He is my most dutiful  Karl Moor, so to speak, while this son who has just come in, Dmitri, against whom I am seeking justice from you, is the undutiful …",
+        "where": {
+          "part": 1,
+          "book": 2,
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 13,
+    "link": "karamazov--faust--alludes",
+    "kind": "text",
+    "patterns": [
+      "Mephistopheles"
+    ],
+    "expected": "Book XI, ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, Book XI, ch. 9",
+        "excerpt": "… mercy on us! I make no claim to be equal to you in intelligence.  Mephistopheles declared to Faust that he desired evil, but did only good. Well, he can say what he likes, it’s quite the opposite with me. …",
+        "where": {
+          "part": 4,
+          "book": 11,
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 14,
+    "link": "karamazov--diderot--references",
+    "kind": "text",
+    "patterns": [
+      "Diderot"
+    ],
+    "expected": "Book II, ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, Book II, ch. 2",
+        "excerpt": "… late. But now I sit and await words of wisdom. I’m like the philosopher,  Diderot, your reverence. Did you ever hear, most Holy Father, how Diderot went to see the Metropolitan Platon, in the time of the Empress Catherine? …",
+        "where": {
+          "part": 1,
+          "book": 2,
+          "chapter": 2
+        }
+      },
+      {
+        "locator": "Part I, Book II, ch. 2",
+        "excerpt": "… tell you the whole truth, gentlemen. Great elder! Forgive me, the last thing about  Diderot’s christening I made up just now. I never thought of it before. I made it up to add piquancy. I play the fool, Pyotr …",
+        "where": {
+          "part": 1,
+          "book": 2,
+          "chapter": 2
+        }
+      },
+      {
+        "locator": "Part I, Book II, ch. 2",
+        "excerpt": "“You mean about  Diderot?”",
+        "where": {
+          "part": 1,
+          "book": 2,
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 7
+  },
+  {
+    "check": 15,
+    "link": "karamazov--socialism--references",
+    "kind": "text",
+    "patterns": [
+      "Tower of Babel",
+      "[Ss]ocialism"
+    ],
+    "expected": "Book I, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, Book I, ch. 5",
+        "excerpt": "… question, the question of the form taken by atheism to-day, the question of the  tower of Babel built without God, not to mount to heaven from earth but to set up heaven on earth. Alyosha would have found it …",
+        "where": {
+          "part": 1,
+          "book": 1,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 16,
+    "link": "crime-punishment--napoleon3-julius-caesar--alludes",
+    "kind": "text",
+    "patterns": [
+      "Napoleon",
+      "article"
+    ],
+    "expected": "Part III, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 5",
+        "excerpt": "… article that all... well, legislators and leaders of men, such as Lycurgus, Solon, Mahomet,  Napoleon, and so on, were all without exception criminals, from the very fact that, making a new law, they transgressed the ancient one, handed down …",
+        "where": {
+          "part": 3,
+          "chapter": 5
+        }
+      },
+      {
+        "locator": "Part III, ch. 5",
+        "excerpt": "… to observe,” he answered dryly, “that I don’t consider myself a Mahomet or a  Napoleon, nor any personage of that kind, and not being one of them I cannot tell you how I should act.”",
+        "where": {
+          "part": 3,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 17,
+    "link": "crime-punishment--what-is-to-be-done--parodies",
+    "kind": "text",
+    "patterns": [
+      "Lebeziatnikov|Lebezyatnikov",
+      "commune"
+    ],
+    "expected": "Part V, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part V, ch. 1",
+        "excerpt": "Though  Lebeziatnikov was so good-natured, he, too, was beginning to dislike Pyotr Petrovitch. This happened on both sides unconsciously. However simple Andrey Semyonovitch might be, he began to see that Pyotr Petrovitch was duping him and secretly despising him, …",
+        "where": {
+          "part": 5,
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 18,
+    "link": "crime-punishment--socialism--references",
+    "kind": "text",
+    "patterns": [
+      "phalanstery"
+    ],
+    "expected": "Part III, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 5",
+        "excerpt": "… to the building of walls and the planning of rooms and passages in a  phalanstery! The phalanstery is ready, indeed, but your human nature is not ready for the phalanstery--it wants life, it hasn’t completed its vital process, it’s …",
+        "where": {
+          "part": 3,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 19,
+    "link": "crime-punishment--nihilism--embodies",
+    "kind": "text",
+    "patterns": [
+      "one death",
+      "hundred lives"
+    ],
+    "expected": "Part I, ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 6",
+        "excerpt": "… of good deeds? For one life thousands would be saved from corruption and decay.  One death, and a hundred lives in exchange--it’s simple arithmetic! Besides, what value has the life of that sickly, stupid, ill-natured old woman in the …",
+        "where": {
+          "part": 1,
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 20,
+    "link": "notes-underground--what-is-to-be-done--responds",
+    "kind": "text",
+    "patterns": [
+      "palace of crystal"
+    ],
+    "expected": "Part I, ch. 7–10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg600",
+    "source_url": "https://www.gutenberg.org/ebooks/600",
+    "edition": "Notes from the Underground, tr. Constance Garnett (Project Gutenberg #600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 7",
+        "excerpt": "… an eye, simply because every possible answer to it will be provided. Then the “ Palace of Crystal” will be built. Then ... In fact, those will be halcyon days. Of course there is no guaranteeing (this is my comment) …",
+        "where": {
+          "part": 1,
+          "chapter": 7
+        }
+      },
+      {
+        "locator": "Part I, ch. 9",
+        "excerpt": "… would be out of place in vaudevilles, for instance; I know that. In the “ Palace of Crystal” it is unthinkable; suffering means doubt, negation, and what would be the good of a “palace of crystal” if there could be …",
+        "where": {
+          "part": 1,
+          "chapter": 9
+        }
+      },
+      {
+        "locator": "Part I, ch. 10",
+        "excerpt": "You believe in a  palace of crystal that can never be destroyed—a palace at which one will not be able to put out one’s tongue or make a long nose on the sly. And perhaps that is just why …",
+        "where": {
+          "part": 1,
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 5
+  },
+  {
+    "check": 21,
+    "link": "notes-underground--anthropological-principle--responds",
+    "kind": "text",
+    "patterns": [
+      "(own|real normal) interests",
+      "(nasty|advantage)"
+    ],
+    "expected": "Part I, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg600",
+    "source_url": "https://www.gutenberg.org/ebooks/600",
+    "edition": "Notes from the Underground, tr. Constance Garnett (Project Gutenberg #600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 7",
+        "excerpt": "… first proclaimed, that man only does nasty things because he does not know his  own interests; and that if he were enlightened, if his eyes were opened to his real normal interests, man would at once cease to do …",
+        "where": {
+          "part": 1,
+          "chapter": 7
+        }
+      },
+      {
+        "locator": "Part I, ch. 7",
+        "excerpt": "… his reason and advantage dictated. And one may choose what is contrary to one’s  own interests, and sometimes one _positively ought_ (that is my idea). One’s own free unfettered choice, one’s own caprice, however wild it may be, one’s …",
+        "where": {
+          "part": 1,
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 3
+  },
+  {
+    "check": 22,
+    "link": "notes-underground--confessions--references",
+    "kind": "text",
+    "patterns": [
+      "Rousseau",
+      "Heine"
+    ],
+    "expected": "Part I, ch. 11",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg600",
+    "source_url": "https://www.gutenberg.org/ebooks/600",
+    "edition": "Notes from the Underground, tr. Constance Garnett (Project Gutenberg #600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 11",
+        "excerpt": "… an impossibility, and that man is bound to lie about himself. He considers that  Rousseau certainly told lies about himself in his confessions, and even intentionally lied, out of vanity. I am convinced that Heine is right; I quite …",
+        "where": {
+          "part": 1,
+          "chapter": 11
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 23,
+    "link": "notes-underground--heine--references",
+    "kind": "text",
+    "patterns": [
+      "Heine",
+      "autobiograph"
+    ],
+    "expected": "Part I, ch. 11",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg600",
+    "source_url": "https://www.gutenberg.org/ebooks/600",
+    "edition": "Notes from the Underground, tr. Constance Garnett (Project Gutenberg #600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 11",
+        "excerpt": "… and not take fright at the whole truth. I will observe, in parenthesis, that  Heine says that a true autobiography is almost an impossibility, and that man is bound to lie about himself. He considers that Rousseau certainly told …",
+        "where": {
+          "part": 1,
+          "chapter": 11
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 24,
+    "link": "notes-underground--what-is-to-be-done--responds",
+    "kind": "web",
+    "patterns": [
+      "Crystal Palace",
+      "Chernyshevsky"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-notes-underground",
+    "source_url": "https://en.wikipedia.org/wiki/Notes_from_Underground",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… a utopia where everyone lives in harmony (symbolized by The Crystal Palace in Nikolai  Chernyshevsky 's What Is to Be Done? ), one cannot avoid the simple fact that anyone, at any time, can decide to act in a way that might not be …"
+      }
+    ]
+  },
+  {
+    "check": 25,
+    "link": "idiot--poor-knight--references",
+    "kind": "text",
+    "patterns": [
+      "poor knight"
+    ],
+    "expected": "Part II, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2638",
+    "source_url": "https://www.gutenberg.org/ebooks/2638",
+    "edition": "The Idiot, tr. Eva Martin (Project Gutenberg #2638)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 7",
+        "excerpt": "… was proceeding, which showed that he, too, was probably in the secret of the ‘ poor knight’ joke. But it had become quite a different matter with Aglaya. All the affectation of manner which she had displayed at the beginning …",
+        "where": {
+          "part": 2,
+          "chapter": 7
+        }
+      },
+      {
+        "locator": "Part II, ch. 7",
+        "excerpt": "… if rather a crude one,—was premeditated. They had evidently talked (and laughed) over the ‘ poor knight’ for more than a month.",
+        "where": {
+          "part": 2,
+          "chapter": 7
+        }
+      },
+      {
+        "locator": "Part II, ch. 7",
+        "excerpt": "“I see the ‘ poor knight’ has come on the scene again,” said Evgenie Pavlovitch, stepping to Aglaya’s side.",
+        "where": {
+          "part": 2,
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 20
+  },
+  {
+    "check": 26,
+    "link": "idiot--don-quixote--influenced",
+    "kind": "web",
+    "patterns": [
+      "Don Quixote",
+      "(beautiful|Myshkin)"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-idiot",
+    "source_url": "https://en.wikipedia.org/wiki/The_Idiot",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "ret  Myshkin's motives leads to fractures in what is otherwise a blossoming of innocent love. When the Epanchins go abroad after the final catastrophe, Aglaya, under the influence of a Roman Catholic priest, abandons her family and elopes with a Polish count. Innocence and …"
+      }
+    ]
+  },
+  {
+    "check": 27,
+    "link": "idiot--pickwick--influenced",
+    "kind": "web",
+    "patterns": [
+      "Pickwick",
+      "(Quixote|beautiful)"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-idiot",
+    "source_url": "https://en.wikipedia.org/wiki/The_Idiot",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… the Prince from other characters of the virtuous type in fiction (such as Don  Quixote and Pickwick ) by emphasizing innocence rather than comicality. [ 25 ] In one sense Myshkin's innocence is an instrument of satire since it brings in to sharp relief …"
+      }
+    ]
+  },
+  {
+    "check": 28,
+    "link": "poor-folk--overcoat--responds",
+    "kind": "text",
+    "patterns": [
+      "(Overcoat|Cloak|Greatcoat)",
+      "(Gogol|clerk|copy|book)"
+    ],
+    "expected": "letters of July",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2302",
+    "source_url": "https://www.gutenberg.org/ebooks/2302",
+    "edition": "Poor Folk, tr. C. J. Hogarth (Project Gutenberg #2302)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "letter of July 1st",
+        "excerpt": "… book of stories; some of which I have read myself, particularly one called “The  Cloak.” ... You invite me to go to the theatre with you. But will it not cost too much? Of course we might sit in …",
+        "where": {
+          "letter": "July 1st"
+        }
+      },
+      {
+        "locator": "letter of July 8th",
+        "excerpt": "… Will my doing of it lead anyone who reads it to give me a  greatcoat, or to buy me a new pair of shoes? No, Barbara. Men only read the documents, and then require me to write more. Sometimes …",
+        "where": {
+          "letter": "July 8th"
+        }
+      }
+    ],
+    "total_hits": 3
+  },
+  {
+    "check": 29,
+    "link": "poor-folk--overcoat--responds",
+    "kind": "text",
+    "patterns": [
+      "cloak while yet he is ALIVE",
+      "(book|author)"
+    ],
+    "expected": "letter of July 8th",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2302",
+    "source_url": "https://www.gutenberg.org/ebooks/2302",
+    "edition": "Poor Folk, tr. C. J. Hogarth (Project Gutenberg #2302)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "letter of July 8th",
+        "excerpt": "… not be better, instead of letting the poor fellow die, to give him a  cloak while yet he is ALIVE--to give it to this same Thedor Thedorovitch (that is to say, to myself)? Yes, ‘twere far better if, on …",
+        "where": {
+          "letter": "July 8th"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 30,
+    "link": "poor-folk--stationmaster--references",
+    "kind": "text",
+    "patterns": [
+      "Station\\s+Overseer"
+    ],
+    "expected": "letters of July",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2302",
+    "source_url": "https://www.gutenberg.org/ebooks/2302",
+    "edition": "Poor Folk, tr. C. J. Hogarth (Project Gutenberg #2302)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "letter of July 1st",
+        "excerpt": "… Bells”, and “Ivik’s Storks”. That is all. But now I have also read “The  Station Overseer” in your little volume; and it is wonderful to think that one may live and yet be ignorant of the fact that under …",
+        "where": {
+          "letter": "July 1st"
+        }
+      },
+      {
+        "locator": "letter of July 1st",
+        "excerpt": "I have spoken of Rataziaev’s “The  Station Overseer”. However, the author has told me that the work is old-fashioned, since, nowadays, books are issued with illustrations and embellishments of different sorts (though I could not make out all that …",
+        "where": {
+          "letter": "July 1st"
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 31,
+    "link": "fathers-sons--force-matter--references",
+    "kind": "text",
+    "patterns": [
+      "(Stoff und Kraft|Kraft und Stoff|B[üu]chner)"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg30723",
+    "source_url": "https://www.gutenberg.org/ebooks/30723",
+    "edition": "Fathers and Children, tr. Constance Garnett (Project Gutenberg #30723)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "'Oh, I think  Büchner's _Stoff und Kraft_ to begin with.'",
+        "where": {
+          "chapter": 10
+        }
+      },
+      {
+        "locator": "ch. 10",
+        "excerpt": "'I think so too,' observed Arkady approving, '_ Stoff und Kraft_ is written in popular language....'",
+        "where": {
+          "chapter": 10
+        }
+      },
+      {
+        "locator": "ch. 10",
+        "excerpt": "And Nikolai Petrovitch pulled the famous treatise of  Büchner, in the ninth edition, out of his coat-tail pocket.",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 4
+  },
+  {
+    "check": 32,
+    "link": "fathers-sons--nihilism--embodies",
+    "kind": "text",
+    "patterns": [
+      "nihilist",
+      "authorit"
+    ],
+    "expected": "ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg30723",
+    "source_url": "https://www.gutenberg.org/ebooks/30723",
+    "edition": "Fathers and Children, tr. Constance Garnett (Project Gutenberg #30723)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5",
+        "excerpt": "'No, it's not the same thing. A  nihilist is a man who does not bow down before any authority, who does not take any principle on faith, whatever reverence that principle may be enshrined in.'",
+        "where": {
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 33,
+    "link": "twilight--dostoevsky--references",
+    "kind": "text",
+    "patterns": [
+      "Dosto[iy]?[ei]?v?w?sky|Dostoiewsky|Dostoievsky|Dostoyevsky"
+    ],
+    "expected": "Skirmishes, §45",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §45",
+        "excerpt": "… Corsican Napoleon is the most celebrated case of this. Concerning the problem before us,  Dostoiewsky’s testimony is of importance—Dostoiewsky who, incidentally, was the only psychologist from whom I had anything to learn: he belongs to the happiest windfalls of …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 45
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 34,
+    "link": "birth-tragedy--world-will--references",
+    "kind": "text",
+    "patterns": [
+      "Schopenhauer",
+      "(Maya|principium individuationis)"
+    ],
+    "expected": "§1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§1",
+        "excerpt": "… altogether different reality lies concealed, and that therefore it is also an appearance; and  Schopenhauer actually designates the gift of occasionally regarding men and things as mere phantoms and dream-pictures as the criterion of philosophical ability. Accordingly, the man …",
+        "where": {
+          "section": 1
+        }
+      },
+      {
+        "locator": "§1",
+        "excerpt": "… still there. And so we might apply to Apollo, in an eccentric sense, what  Schopenhauer says of the man wrapt in the veil of Mâyâ[2]: _Welt als Wille und Vorstellung,_ I. p. 416: \"Just as in a stormy sea, …",
+        "where": {
+          "section": 1
+        }
+      },
+      {
+        "locator": "§1",
+        "excerpt": "In the same work  Schopenhauer has described to us the stupendous _awe_ which seizes upon man, when of a sudden he is at a loss to account for the cognitive forms of a phenomenon, in that the principle of …",
+        "where": {
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 7
+  },
+  {
+    "check": 35,
+    "link": "twilight--notes-underground--influenced",
+    "kind": "web",
+    "patterns": [
+      "Nietzsche",
+      "French translation"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-notes-underground",
+    "source_url": "https://en.wikipedia.org/wiki/Notes_from_Underground",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… ] the writings of Friedrich Nietzsche , who read Notes from Underground in a  French translation The Metamorphosis (1915), a novella by Franz Kafka Invisible Man (1952), by Ralph Ellison Taxi Driver (1976), directed by Martin Scorsese Notes from Underground (1995), a film adaptation …"
+      }
+    ]
+  },
+  {
+    "check": 36,
+    "link": "manifesto--socialism--references",
+    "kind": "text",
+    "patterns": [
+      "Fourier",
+      "Owen"
+    ],
+    "expected": "III.3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg61",
+    "source_url": "https://www.gutenberg.org/ebooks/61",
+    "edition": "The Communist Manifesto, tr. Samuel Moore (1888) (Project Gutenberg #61)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Section III.3",
+        "excerpt": "The Socialist and Communist systems properly so called, those of Saint-Simon,  Fourier, Owen and others, spring into existence in the early undeveloped period, described above, of the struggle between proletariat and bourgeoisie (see Section 1. Bourgeois and Proletarians).",
+        "where": {
+          "section": 3,
+          "sub": 3
+        }
+      },
+      {
+        "locator": "Section III.3",
+        "excerpt": "The Owenites in England, and the  Fourierists in France, respectively, oppose the Chartists and the “Réformistes.”",
+        "where": {
+          "section": 3,
+          "sub": 3
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 37,
+    "link": "ward-6--meditations--references",
+    "kind": "text",
+    "patterns": [
+      "Marcus Aurelius"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13409",
+    "source_url": "https://www.gutenberg.org/ebooks/13409",
+    "edition": "Ward No. 6 (in The Horse-Stealers and Other Stories), tr. Constance Garnett (Project Gutenberg #13409)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "\"No. One can be insensible to cold as to every other pain.  Marcus Aurelius says: 'A pain is a vivid idea of pain; make an effort of will to change that idea, dismiss it, cease to complain, and the …",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 38,
+    "link": "ward-6--stoicism--embodies",
+    "kind": "text",
+    "patterns": [
+      "Stoic"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13409",
+    "source_url": "https://www.gutenberg.org/ebooks/13409",
+    "edition": "Ward No. 6 (in The Horse-Stealers and Other Stories), tr. Constance Garnett (Project Gutenberg #13409)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "\"The  Stoics, whom you are parodying, were remarkable people, but their doctrine crystallized two thousand years ago and has not advanced, and will not advance, an inch forward, since it is not practical or living. It had a success …",
+        "where": {
+          "chapter": 10
+        }
+      },
+      {
+        "locator": "ch. 10",
+        "excerpt": "… \"What was I saying? Oh, yes! This is what I mean: one of the  Stoics sold himself into slavery to redeem his neighbour, so, you see, even a Stoic did react to stimulus, since, for such a generous act …",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 39,
+    "link": "confession--world-will--references",
+    "kind": "text",
+    "patterns": [
+      "Schopenhauer"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg46447",
+    "source_url": "https://www.gutenberg.org/ebooks/46447",
+    "edition": "Ma confession (French), tr. Zoria (Project Gutenberg #46447)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… science théorique est précise, dans la vraie philosophie--et non pas dans la philosophie que  Schopenhauer nomme la philosophie de profession, laquelle ne sert qu'à classifier tous les phénomènes existants d'après de nouvelles bases philosophiques et à les nommer par …",
+        "where": {
+          "chapter": 6
+        }
+      },
+      {
+        "locator": "ch. 6",
+        "excerpt": "Et voici ce que dit  Schopenhauer:",
+        "where": {
+          "chapter": 6
+        }
+      },
+      {
+        "locator": "ch. 6",
+        "excerpt": "… mal; et le passage au néant est le seul bien de la vie,» dit  Schopenhauer.",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 13
+  },
+  {
+    "check": 40,
+    "link": "ego--essence-christianity--responds",
+    "kind": "text",
+    "patterns": [
+      "Feuerbach"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg34580",
+    "source_url": "https://www.gutenberg.org/ebooks/34580",
+    "edition": "The Ego and His Own, tr. Steven T. Byington (Project Gutenberg #34580)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Whole text",
+        "excerpt": "_Man is to man the supreme being_, says  Feuerbach.",
+        "where": {}
+      },
+      {
+        "locator": "Whole text",
+        "excerpt": "\"To the ancients the world was a truth,\" says  Feuerbach, but he forgets to make the important addition, \"a truth whose untruth they tried to get back of, and at last really did.\" What is meant by those words …",
+        "where": {}
+      },
+      {
+        "locator": "Whole text",
+        "excerpt": "But from this it also appears how thoroughly theological is the liberation that  Feuerbach[14] is laboring to give us. What he says is that we had only mistaken our own essence, and therefore looked for it in the other …",
+        "where": {}
+      }
+    ],
+    "total_hits": 26
+  },
+  {
+    "check": 41,
+    "link": "essence-christianity--phenomenology--influenced",
+    "kind": "text",
+    "patterns": [
+      "Hegel"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg47025",
+    "source_url": "https://www.gutenberg.org/ebooks/47025",
+    "edition": "The Essence of Christianity, tr. George Eliot (Project Gutenberg #47025)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Whole text",
+        "excerpt": "… the sphere of strictly theoretical philosophy, I attach myself, in direct opposition to the  Hegelian philosophy, only to realism, to materialism in the sense above indicated. The maxim hitherto adopted by speculative philosophy: All that is mine I carry …",
+        "where": {}
+      },
+      {
+        "locator": "Whole text",
+        "excerpt": "… Kant and Fichte, not the Absolute Identity of Schelling, not the Absolute Mind of  Hegel, in short, no abstract, merely conceptional being, but a real being, the true Ens realissimum--man; its principle, therefore, is in the highest degree positive …",
+        "where": {}
+      },
+      {
+        "locator": "Whole text",
+        "excerpt": "… obvious that I do not take the word anthropology in the sense of the  Hegelian or of any other philosophy, but in an infinitely higher and more general sense.",
+        "where": {}
+      }
+    ],
+    "total_hits": 7
+  },
+  {
+    "check": 42,
+    "link": "what-is-to-be-done--fathers-sons--responds",
+    "kind": "web",
+    "patterns": [
+      "Fathers and Sons",
+      "Turgenev"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-witbd",
+    "source_url": "https://en.wikipedia.org/wiki/What_Is_to_Be_Done%3F_(novel)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… author Nikolay Chernyshevsky , written in response to Fathers and Sons (1862) by Ivan  Turgenev . The chief character is Viéra Pavlovna, a woman who escapes the control of her family and an arranged marriage to seek economic independence . Background [ edit ] …"
+      }
+    ]
+  },
+  {
+    "check": 43,
+    "link": "what-is-to-be-done--nouveau-monde--alludes",
+    "kind": "web",
+    "patterns": [
+      "Fourier",
+      "(dream|phalanst)"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-witbd",
+    "source_url": "https://en.wikipedia.org/wiki/What_Is_to_Be_Done%3F_(novel)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "Chernyshevsky's belief that socioeconomic conditions shape individuals. [ 8 ] Wagner says of this  dream: Chernyshevsky uses Liebig's theories regarding the fertility of different types of soil... to expound his own idea that socioeconomic conditions shape an individual's character, and that therefore the revolutionary …"
+      }
+    ]
+  },
+  {
+    "check": 44,
+    "link": "what-is-to-be-done--essence-christianity--influenced",
+    "kind": "web",
+    "patterns": [
+      "Feuerbach"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-chernyshevsky",
+    "source_url": "https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… . [ 4 ] He was inspired by the works of Hegel , Ludwig  Feuerbach and Charles Fourier and particularly the works of Vissarion Belinsky and Alexander Herzen . By the time he graduated from the Saint Petersburg University in 1850, Chernyshevsky developed revolutionary, …"
+      }
+    ]
+  },
+  {
+    "check": 45,
+    "link": "anthropological-principle--essence-christianity--influenced",
+    "kind": "web",
+    "patterns": [
+      "Feuerbach",
+      "(anthropolog|materialis)"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-chernyshevsky",
+    "source_url": "https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… he graduated from the Saint Petersburg University in 1850, Chernyshevsky developed revolutionary, democratic, and  materialist views. From 1851 to 1853, he taught Russian language and literature at the Saratov Gymnasium. He openly expressed his beliefs to students, some of whom later became revolutionaries. From …"
+      }
+    ]
+  },
+  {
+    "check": 46,
+    "link": "bazarov--fathers-sons--responds",
+    "kind": "web",
+    "patterns": [
+      "Bazarov"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-pisarev",
+    "source_url": "https://en.wikipedia.org/wiki/Dmitry_Pisarev",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… Literary critic, social critic, essayist, journalist Years active 1858–1868 Known for Promoting natural science,  Bazarovism , proto- Nietzscheanism Philosophical work Era 19th-century philosophy Region Russian philosophy School Russian nihilism Notable ideas New types Rational egoism Thinking proletariat Dmitry Ivanovich Pisarev [ nb 1 ] …"
+      }
+    ]
+  },
+  {
+    "check": 47,
+    "link": "letter-to-gogol--selected-passages--responds",
+    "kind": "web",
+    "patterns": [
+      "Correspondence with Friends",
+      "Gogol"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-belinsky",
+    "source_url": "https://en.wikipedia.org/wiki/Vissarion_Belinsky",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… this meant a concern for the dignity of individual people): As he told Nikolai  Gogol (in a famous letter [ 6 ] ) the public \"is always ready to forgive a writer for a bad book [i.e. aesthetically bad], but never for a pernicious …"
+      }
+    ]
+  },
+  {
+    "check": 48,
+    "link": "fear-trembling--hegel--responds",
+    "kind": "text",
+    "patterns": [
+      "go right on",
+      "Descartes"
+    ],
+    "expected": "Preface",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg60333",
+    "source_url": "https://www.gutenberg.org/ebooks/60333",
+    "edition": "Selections from the Writings of Kierkegaard (Fear and Trembling, abridged), tr. Lee M. Hollander (Project Gutenberg #60333)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Preface (Hollander heads it “Introduction II”)",
+        "excerpt": "… every tutor, student, every sticker-and-quitter of philosophy--they are not content with doubting everything, but \" go right on.\" It might, possibly, be ill-timed and inopportune to ask them whither they are bound; but it is no doubt polite and modest …",
+        "where": {
+          "chapter": "INTRODUCTION II"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 49,
+    "link": "fear-trembling--hegel--responds",
+    "kind": "text",
+    "patterns": [
+      "Hegel",
+      "Abraham"
+    ],
+    "expected": "Preliminary Expectoration",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg60333",
+    "source_url": "https://www.gutenberg.org/ebooks/60333",
+    "edition": "Selections from the Writings of Kierkegaard (Fear and Trembling, abridged), tr. Lee M. Hollander (Project Gutenberg #60333)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "“Preliminary Expectoration”",
+        "excerpt": "… it her charms. It is said to be difficult to understand the philosophy of  Hegel; but to understand Abraham, why, that is an easy matter! To proceed further than Hegel is a wonderful feat, but to proceed further than …",
+        "where": {
+          "chapter": "PRELIMINARY EXPECTORATION"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 50,
+    "link": "being-time--kierkegaard--influenced",
+    "kind": "web",
+    "patterns": [
+      "Kierkegaard"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-heidegger",
+    "source_url": "https://plato.stanford.edu/entries/heidegger/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… existence as \"fallenness\". Heidegger’s account of falling draws on the Christian theological tradition (and  Kierkegaard in particular), and the word \"fallen\" is meant to capture the idea that, in everyday existence, Dasein \"surrenders itself to the &lsquo;world’ and lets the &lsquo;world’ &lsquo;matter’ to it …"
+      }
+    ]
+  },
+  {
+    "check": 51,
+    "link": "being-nothingness--being-time--influenced",
+    "kind": "web",
+    "patterns": [
+      "Heidegger",
+      "(Being and Nothingness|Being and Time)"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-sartre",
+    "source_url": "https://plato.stanford.edu/entries/sartre/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… which he would come to develop and systematise in the early dense parts of  Being and Nothingness . While the experience of nausea when confronting the contingency of the chestnut tree does not give us conceptual knowledge, it involves a form of non-conceptual ontological …"
+      }
+    ]
+  },
+  {
+    "check": 52,
+    "link": "dostoevsky-nietzsche--notes-underground--references",
+    "kind": "web",
+    "patterns": [
+      "Dostoevsky and Nietzsche"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-shestov",
+    "source_url": "https://en.wikipedia.org/wiki/Lev_Shestov",
+    "outcome": "partial",
+    "note": "Confirms the book exists; does not by itself confirm it discusses Notes from Underground.",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… Good in the Teaching of Tolstoy and Nietzsche , 1899. The Philosophy of Tragedy,  Dostoevsky and Nietzsche , 1903. All Things are Possible ( Apotheosis of Groundlessness) , 1905. By Faith Alone, written 1910–1914. English translation: By Faith Alone: The Medieval Church and Martin …"
+      }
+    ]
+  },
+  {
+    "check": 53,
+    "link": "myth-sisyphus--demons--references",
+    "kind": "web",
+    "patterns": [
+      "Possessed",
+      "Dostoevsky"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-myth",
+    "source_url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… to even the slightest shadow of hope. He then analyzes the work of Fyodor  Dostoevsky in this light, especially The Diary of a Writer , The Possessed and The Brothers Karamazov . All these works start from the absurd position, and the first two …"
+      }
+    ]
+  },
+  {
+    "check": 54,
+    "link": "myth-sisyphus--demons--references",
+    "kind": "web",
+    "patterns": [
+      "Kirolov|Kirilov|Kirillov",
+      "Possessed"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… of absurdist fictional characters and activities, including Don Juan and Dostoevsky’s Kirolov ( The  Possessed ), theater, and literary creation. And then he concludes with the story of Sisyphus, who fully incarnates a sense of life’s absurdity, its \"futility and hopeless labor\" ( MS …"
+      }
+    ]
+  },
+  {
+    "check": 55,
+    "link": "myth-sisyphus--karamazov--references",
+    "kind": "web",
+    "patterns": [
+      "Karamazov",
+      "Dostoevsky"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-myth",
+    "source_url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… to even the slightest shadow of hope. He then analyzes the work of Fyodor  Dostoevsky in this light, especially The Diary of a Writer , The Possessed and The Brothers Karamazov . All these works start from the absurd position, and the first two …"
+      }
+    ]
+  },
+  {
+    "check": 56,
+    "link": "myth-sisyphus--kierkegaard--references",
+    "kind": "web",
+    "patterns": [
+      "written against existentialists",
+      "Kierkegaard"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… is closest&mdash;existentialism. The Myth of Sisyphus is explicitly written against existentialists such as Shestov,  Kierkegaard, Jaspers, and Heidegger, as well as against the phenomenology of Husserl. Camus shares their starting point, which he regards as the fact that they all somehow testify to the …"
+      }
+    ]
+  },
+  {
+    "check": 57,
+    "link": "myth-sisyphus--shestov--references",
+    "kind": "web",
+    "patterns": [
+      "written against existentialists",
+      "Shestov"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… himself is closest&mdash;existentialism. The Myth of Sisyphus is explicitly written against existentialists such as  Shestov, Kierkegaard, Jaspers, and Heidegger, as well as against the phenomenology of Husserl. Camus shares their starting point, which he regards as the fact that they all somehow testify to …"
+      }
+    ]
+  },
+  {
+    "check": 58,
+    "link": "myth-sisyphus--jaspers--references",
+    "kind": "web",
+    "patterns": [
+      "written against existentialists",
+      "Jaspers"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… closest&mdash;existentialism. The Myth of Sisyphus is explicitly written against existentialists such as Shestov, Kierkegaard,  Jaspers, and Heidegger, as well as against the phenomenology of Husserl. Camus shares their starting point, which he regards as the fact that they all somehow testify to the absurdity …"
+      }
+    ]
+  },
+  {
+    "check": 59,
+    "link": "myth-sisyphus--being-time--references",
+    "kind": "web",
+    "patterns": [
+      "written against existentialists",
+      "Heidegger"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… Myth of Sisyphus is explicitly written against existentialists such as Shestov, Kierkegaard, Jaspers, and  Heidegger, as well as against the phenomenology of Husserl. Camus shares their starting point, which he regards as the fact that they all somehow testify to the absurdity of the …"
+      }
+    ]
+  },
+  {
+    "check": 60,
+    "link": "myth-sisyphus--husserl--references",
+    "kind": "web",
+    "patterns": [
+      "written against existentialists",
+      "Husserl"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… such as Shestov, Kierkegaard, Jaspers, and Heidegger, as well as against the phenomenology of  Husserl. Camus shares their starting point, which he regards as the fact that they all somehow testify to the absurdity of the human condition. But he rejects what he sees …"
+      }
+    ]
+  },
+  {
+    "check": 61,
+    "link": "myth-sisyphus--trial--references",
+    "kind": "web",
+    "patterns": [
+      "Hope and the Absurd",
+      "Kafka"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-myth",
+    "source_url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+    "outcome": "partial",
+    "note": "Confirms the Kafka appendix; the page does not name The Trial.",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… essay contains an appendix titled \"Hope and the Absurd in the work of Franz  Kafka \". While Camus acknowledges that Kafka's work represents an exquisite description of the absurd condition, he claims that Kafka fails as an absurd writer because his work retains a …"
+      }
+    ]
+  },
+  {
+    "check": 62,
+    "link": "myth-sisyphus--castle--references",
+    "kind": "web",
+    "patterns": [
+      "Hope and the Absurd",
+      "Kafka"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-myth",
+    "source_url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+    "outcome": "partial",
+    "note": "Confirms the Kafka appendix; the page does not name The Castle.",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… essay contains an appendix titled \"Hope and the Absurd in the work of Franz  Kafka \". While Camus acknowledges that Kafka's work represents an exquisite description of the absurd condition, he claims that Kafka fails as an absurd writer because his work retains a …"
+      }
+    ]
+  },
+  {
+    "check": 63,
+    "link": "rebel--sade--references",
+    "kind": "web",
+    "patterns": [
+      "Camus focuses on a variety of major figures",
+      "Sade"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… focuses on a variety of major figures, movements, and literary works: the Marquis de  Sade, romanticism, dandyism, The Brothers Karamazov , Hegel, Marx, Nietzsche, surrealism, the Nazis, and above all the Bolsheviks. Camus describes revolt as increasing its force over time and turning into …"
+      }
+    ]
+  },
+  {
+    "check": 64,
+    "link": "rebel--sade--references",
+    "kind": "web",
+    "patterns": [
+      "Albert Camus , writing in 1951",
+      "Sade"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-sade",
+    "source_url": "https://en.wikipedia.org/wiki/Marquis_de_Sade",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… by political excess\". [ 124 ] Albert Camus , writing in 1951, argued that  Sade placed the sex drive at the centre of his thought. The sex drive is natural but a blind force that dominates man. The overthrow, in 1792, of a king …"
+      }
+    ]
+  },
+  {
+    "check": 65,
+    "link": "rebel--karamazov--references",
+    "kind": "web",
+    "patterns": [
+      "Camus focuses on a variety of major figures",
+      "Karamazov"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… major figures, movements, and literary works: the Marquis de Sade, romanticism, dandyism, The Brothers  Karamazov , Hegel, Marx, Nietzsche, surrealism, the Nazis, and above all the Bolsheviks. Camus describes revolt as increasing its force over time and turning into an ever more desperate nihilism, …"
+      }
+    ]
+  },
+  {
+    "check": 66,
+    "link": "rebel--phenomenology--references",
+    "kind": "web",
+    "patterns": [
+      "Camus focuses on a variety of major figures",
+      "Hegel"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… movements, and literary works: the Marquis de Sade, romanticism, dandyism, The Brothers Karamazov ,  Hegel, Marx, Nietzsche, surrealism, the Nazis, and above all the Bolsheviks. Camus describes revolt as increasing its force over time and turning into an ever more desperate nihilism, overthrowing God …"
+      }
+    ]
+  },
+  {
+    "check": 67,
+    "link": "rebel--manifesto--references",
+    "kind": "web",
+    "patterns": [
+      "Camus focuses on a variety of major figures",
+      "Marx"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… and literary works: the Marquis de Sade, romanticism, dandyism, The Brothers Karamazov , Hegel,  Marx, Nietzsche, surrealism, the Nazis, and above all the Bolsheviks. Camus describes revolt as increasing its force over time and turning into an ever more desperate nihilism, overthrowing God and …"
+      }
+    ]
+  },
+  {
+    "check": 68,
+    "link": "rebel--nietzsche--references",
+    "kind": "web",
+    "patterns": [
+      "Camus focuses on a variety of major figures",
+      "Nietzsche"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… literary works: the Marquis de Sade, romanticism, dandyism, The Brothers Karamazov , Hegel, Marx,  Nietzsche, surrealism, the Nazis, and above all the Bolsheviks. Camus describes revolt as increasing its force over time and turning into an ever more desperate nihilism, overthrowing God and putting …"
+      }
+    ]
+  },
+  {
+    "check": 69,
+    "link": "rebel--ego--references",
+    "kind": "web",
+    "patterns": [
+      "Albert Camus in The Rebel"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-stirner",
+    "source_url": "https://en.wikipedia.org/wiki/Max_Stirner",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… philosophers and artists have cited, quoted or otherwise referred to Max Stirner. They include  Albert Camus in The Rebel (the section on Stirner is omitted from the majority of English editions including Penguin 's), Benjamin Tucker, James Huneker , [ 53 ] Dora Marsden …"
+      }
+    ]
+  },
+  {
+    "check": 70,
+    "link": "rebel--ego--references",
+    "kind": "web",
+    "patterns": [
+      "étudie successivement",
+      "Stirner"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "frwiki-homme-revolte",
+    "source_url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… , les dandys , Vigny , Dostoïevski , Nietzsche , Lautréamont , Rimbaud ,  Stirner , Marx , les surréalistes , Rousseau , Saint-Just , Hegel et de Maistre [ 2 ] . La dialectique du maître et de l'esclave est réexploitée par Camus, …"
+      }
+    ]
+  },
+  {
+    "check": 71,
+    "link": "fall--hero--epigraph",
+    "kind": "web",
+    "patterns": [
+      "The Fall begins with an excerpt",
+      "Lermontov"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-hero",
+    "source_url": "https://en.wikipedia.org/wiki/A_Hero_of_Our_Time",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… [ edit ] Albert Camus ' novel The Fall begins with an excerpt from  Lermontov's foreword to A Hero of Our Time : \"Some were dreadfully insulted, and quite seriously, to have held up as a model such an immoral character as A Hero …"
+      }
+    ]
+  },
+  {
+    "check": 72,
+    "link": "plague--serious-reflections--epigraph",
+    "kind": "web",
+    "patterns": [
+      "épigraphe",
+      "Defoe"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "frwiki-la-peste",
+    "source_url": "https://fr.wikipedia.org/wiki/La_Peste",
+    "outcome": "corroborated",
+    "note": "The French article says the epigraph comes from Defoe's Robinson Crusoe; Serious Reflections is the third Crusoe volume.",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… modifier le code ] Dès l' épigraphe , tiré de Robinson Crusoé de Daniel  Defoe (auteur du Journal de l'année de la peste ), Camus invite le lecteur à assimiler l'épidémie de peste du roman à plusieurs situations analogues : {{lien web|url=https://www.etudes-litteraires.com/camus-la-peste-etudephp|titre=Albert Camus, La …"
+      }
+    ]
+  },
+  {
+    "check": 73,
+    "link": "possessed--demons--adapts",
+    "kind": "web",
+    "patterns": [
+      "Camus"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-demons",
+    "source_url": "https://en.wikipedia.org/wiki/Demons_(Dostoevsky_novel)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… produced by the Moscow Art Theater. 1959, French play The Possessed written by Albert  Camus . 1969, BBC mini-series The Possessed adapted by Hugh Leonard starring Keith Bell ; also broadcast on PBS television in 1972. 1988, French film Les Possédés adapted by Andrzej …"
+      }
+    ]
+  },
+  {
+    "check": 74,
+    "link": "explication-etranger--stranger--responds",
+    "kind": "web",
+    "patterns": [
+      "Sartre"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-stranger",
+    "source_url": "https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… subsequent editions. The Stranger gained popularity among anti-Nazi circles following its focus in Jean-Paul  Sartre 's 1947 article \" Explication de L'Étranger \" ('Analysis of The Stranger ' ). [ 2 ] Considered a classic of 20th-century literature , The Stranger has received critical …"
+      }
+    ]
+  },
+  {
+    "check": 75,
+    "link": "reply-camus--rebel--responds",
+    "kind": "web",
+    "patterns": [
+      "Sartre",
+      "(Rebel|Temps modernes|Jeanson)"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-rebel",
+    "source_url": "https://en.wikipedia.org/wiki/The_Rebel_(book)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… Jean-Paul Sartre , who wrote a critical response to it in the review Les  Temps modernes in 1952. [ 3 ] Many European Communists considered his thoughts to be reactionary. [ citation needed ] Henri Peyre , writing for the Encyclopædia Britannica Online , …"
+      }
+    ]
+  },
+  {
+    "check": 76,
+    "link": "dostoevsky-parricide--karamazov--references",
+    "kind": "web",
+    "patterns": [
+      "Dostoevsky and Parricide",
+      "Freud"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-karamazov",
+    "source_url": "https://en.wikipedia.org/wiki/The_Brothers_Karamazov",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… in 1937, and probably until the end of his life.\" [ 41 ] Sigmund  Freud called it \"the most magnificent novel ever written\" and was fascinated with what he saw as its Oedipal themes. In 1928 Freud published a paper titled \" Dostoevsky and …"
+      }
+    ]
+  },
+  {
+    "check": 77,
+    "link": "berdyaev-dostoevsky--dostoevsky--references",
+    "kind": "web",
+    "patterns": [
+      "Dostoevsky"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-berdyaev",
+    "source_url": "https://en.wikipedia.org/wiki/Nikolai_Berdyaev",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… (1918; 2018) ISBN 9780996399296 ISBN 9780999197905 The Fate of Russia (1918; 2016) ISBN 9780996399241  Dostoevsky: An Interpretation (1921; 1934) ISBN 978-15973126-1-5 Oswald Spengler and the Decline of Europe (1922) The Meaning of History (1923; 1936) ISBN 978-14128049-7-4 The Philosophy of Inequality (1923; 2015) ISBN …"
+      }
+    ]
+  },
+  {
+    "check": 78,
+    "link": "berdyaev-dostoevsky--demons--references",
+    "kind": "web",
+    "patterns": [
+      "Dostoevsky"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-berdyaev",
+    "source_url": "https://en.wikipedia.org/wiki/Nikolai_Berdyaev",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… (1918; 2018) ISBN 9780996399296 ISBN 9780999197905 The Fate of Russia (1918; 2016) ISBN 9780996399241  Dostoevsky: An Interpretation (1921; 1934) ISBN 978-15973126-1-5 Oswald Spengler and the Decline of Europe (1922) The Meaning of History (1923; 1936) ISBN 978-14128049-7-4 The Philosophy of Inequality (1923; 2015) ISBN …"
+      }
+    ]
+  },
+  {
+    "check": 79,
+    "link": "bakhtin-problems--dostoevsky--references",
+    "kind": "web",
+    "patterns": [
+      "Problems of Dostoevsky",
+      "polyphon",
+      "(voices|novel)"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-bakhtin",
+    "source_url": "https://en.wikipedia.org/wiki/Mikhail_Bakhtin",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… the veracity of the \"smoking incident\" v t e Mikhail Bakhtin Works Epic and  Novel The Dialogic Imagination Problems of Dostoevsky's Poetics Rabelais and His World Concepts and Philosophy Carnivalesque Chronotope Culture of popular laughter Dialogue (Bakhtin) Grotesque body Heteroglossia Menippean satire Polyphony (literature) …"
+      }
+    ]
+  },
+  {
+    "check": 80,
+    "link": "christian-metaphysics--plotinus--references",
+    "kind": "web",
+    "patterns": [
+      "relationship of Plotinus to Augustine"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… University of Algiers sympathetically explored the relationship between Greek philosophy and Christianity, specifically the  relationship of Plotinus to Augustine (Camus 1992). Nevertheless, his philosophy explicitly rejects religion as one of its foundations. Not always taking an openly hostile posture towards religious belief&mdash;though he certainly …"
+      }
+    ]
+  },
+  {
+    "check": 81,
+    "link": "christian-metaphysics--plotinus--references",
+    "kind": "web",
+    "patterns": [
+      "thesis on Plotinus"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-camus",
+    "source_url": "https://en.wikipedia.org/wiki/Albert_Camus",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… and completed his licence de philosophie ( BA ) in 1936 after presenting his  thesis on Plotinus . [ 14 ] Camus developed an interest in early Christian philosophers, but Nietzsche and Arthur Schopenhauer had paved the way towards pessimism and atheism. Camus also …"
+      }
+    ]
+  },
+  {
+    "check": 82,
+    "link": "christian-metaphysics--augustine--references",
+    "kind": "web",
+    "patterns": [
+      "relationship of Plotinus to Augustine"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-camus",
+    "source_url": "https://plato.stanford.edu/entries/camus/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… University of Algiers sympathetically explored the relationship between Greek philosophy and Christianity, specifically the  relationship of Plotinus to Augustine (Camus 1992). Nevertheless, his philosophy explicitly rejects religion as one of its foundations. Not always taking an openly hostile posture towards religious belief&mdash;though he certainly …"
+      }
+    ]
+  },
+  {
+    "check": 83,
+    "link": "christian-metaphysics--augustine--references",
+    "kind": "web",
+    "patterns": [
+      "Plotin et de saint Augustin"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-camus",
+    "source_url": "https://en.wikipedia.org/wiki/Albert_Camus",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… thesis was titled \"Rapports de l'hellénisme et du christianisme à travers les oeuvres de  Plotin et de saint Augustin\" ('Relationship of Greek and Christian Thought in Plotinus and St. Augustine') for his diplôme d'études supérieures (roughly equivalent to an MA thesis). ↑ Simpson 2019 …"
+      }
+    ]
+  },
+  {
+    "check": 84,
+    "link": "rebel--epicurus--references",
+    "kind": "web",
+    "patterns": [
+      "étudie successivement",
+      "Épicure"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "frwiki-homme-revolte",
+    "source_url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… ; La Pensée de midi. Camus y étudie successivement les conceptions de Lucrèce ,  Épicure , Sade , les dandys , Vigny , Dostoïevski , Nietzsche , Lautréamont , Rimbaud , Stirner , Marx , les surréalistes , Rousseau , Saint-Just , Hegel et …"
+      }
+    ]
+  },
+  {
+    "check": 85,
+    "link": "rebel--lucretius--references",
+    "kind": "web",
+    "patterns": [
+      "étudie successivement",
+      "Lucrèce"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "frwiki-homme-revolte",
+    "source_url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… et art ; La Pensée de midi. Camus y étudie successivement les conceptions de  Lucrèce , Épicure , Sade , les dandys , Vigny , Dostoïevski , Nietzsche , Lautréamont , Rimbaud , Stirner , Marx , les surréalistes , Rousseau , Saint-Just , …"
+      }
+    ]
+  },
+  {
+    "check": 86,
+    "link": "rebel--lautreamont--references",
+    "kind": "web",
+    "patterns": [
+      "étudie successivement",
+      "Lautréamont"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "frwiki-homme-revolte",
+    "source_url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… , Épicure , Sade , les dandys , Vigny , Dostoïevski , Nietzsche ,  Lautréamont , Rimbaud , Stirner , Marx , les surréalistes , Rousseau , Saint-Just , Hegel et de Maistre [ 2 ] . La dialectique du maître et de l'esclave …"
+      }
+    ]
+  },
+  {
+    "check": 87,
+    "link": "rebel--rimbaud--references",
+    "kind": "web",
+    "patterns": [
+      "étudie successivement",
+      "Rimbaud"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "frwiki-homme-revolte",
+    "source_url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… , Sade , les dandys , Vigny , Dostoïevski , Nietzsche , Lautréamont ,  Rimbaud , Stirner , Marx , les surréalistes , Rousseau , Saint-Just , Hegel et de Maistre [ 2 ] . La dialectique du maître et de l'esclave est réexploitée …"
+      }
+    ]
+  },
+  {
+    "check": 88,
+    "link": "rebel--saint-just--references",
+    "kind": "web",
+    "patterns": [
+      "étudie successivement",
+      "Saint-Just"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "frwiki-homme-revolte",
+    "source_url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… , Lautréamont , Rimbaud , Stirner , Marx , les surréalistes , Rousseau ,  Saint-Just , Hegel et de Maistre [ 2 ] . La dialectique du maître et de l'esclave est réexploitée par Camus, de même que la révolution marxiste, l' athéisme ou …"
+      }
+    ]
+  },
+  {
+    "check": 89,
+    "link": "rebel--social-contract--references",
+    "kind": "web",
+    "patterns": [
+      "étudie successivement",
+      "Rousseau"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "frwiki-homme-revolte",
+    "source_url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+    "outcome": "partial",
+    "note": "Confirms Camus discusses Rousseau; the page does not name the Social Contract.",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… , Nietzsche , Lautréamont , Rimbaud , Stirner , Marx , les surréalistes ,  Rousseau , Saint-Just , Hegel et de Maistre [ 2 ] . La dialectique du maître et de l'esclave est réexploitée par Camus, de même que la révolution marxiste, l' …"
+      }
+    ]
+  },
+  {
+    "check": 90,
+    "link": "fall--divine-comedy--alludes",
+    "kind": "web",
+    "patterns": [
+      "parallels between Clamence's fall and Dante",
+      "Inferno"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-fall",
+    "source_url": "https://en.wikipedia.org/wiki/The_Fall_(Camus_novel)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… length the parallels between Clamence's fall and Dante 's descent through Hell in the  Inferno (see Galpin, King). It is also significant, particularly as Camus develops his philosophical ideas, that the story develops against the backdrop of the Second World War and the Holocaust …"
+      }
+    ]
+  },
+  {
+    "check": 91,
+    "link": "fall--divine-comedy--alludes",
+    "kind": "web",
+    "patterns": [
+      "concentric canals resemble the circles of hell"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "wiki-fall",
+    "source_url": "https://en.wikipedia.org/wiki/The_Fall_(Camus_novel)",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… peculiar reason. In the opening pages Clamence casually remarks, Have you noticed that Amsterdam's  concentric canals resemble the circles of hell? The middle-class hell, of course, peopled with bad dreams. When one comes from the outside, as one gradually goes through those circles, life …"
+      }
+    ]
+  },
+  {
+    "check": 92,
+    "link": "antichrist--dostoevsky--references",
+    "kind": "text",
+    "patterns": [
+      "Dostoyevsky",
+      "décadent"
+    ],
+    "expected": "§31",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§31",
+        "excerpt": "… strange--_it does not even see them_. It is greatly to be regretted that no  Dostoyevsky lived in the neighbourhood of this most interesting _décadent_--I mean some one who would have felt the poignant charm of such a compound of …",
+        "where": {
+          "section": 31
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 93,
+    "link": "antichrist--renan--references",
+    "kind": "text",
+    "patterns": [
+      "Renan",
+      "mountebank"
+    ],
+    "expected": "§29",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg19322",
+    "source_url": "https://www.gutenberg.org/ebooks/19322",
+    "edition": "The Antichrist, tr. H. L. Mencken (Project Gutenberg #19322)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "§29",
+        "excerpt": "… in the Gospels seem to me to reveal only a lamentable psychological levity. M.  Renan, that mountebank _in psychologicus_, has contributed the two most _unseemly_ notions to this business of explaining the type of Jesus: the notion of the …",
+        "where": {
+          "section": 29
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 94,
+    "link": "genealogy--ree-origin--references",
+    "kind": "text",
+    "patterns": [
+      "Paul Rée",
+      "Origin of the Moral Emotions"
+    ],
+    "expected": "Preface, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Preface\", §4",
+        "excerpt": "… title of the book was _The Origin of the Moral Emotions_; its author, Dr.  Paul Rée; the year of its appearance, 1877. I may almost say that I have never read anything in which every single dogma and conclusion …",
+        "where": {
+          "chapter": "PREFACE",
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 95,
+    "link": "bge--kant--references",
+    "kind": "text",
+    "patterns": [
+      "Kant",
+      "categorical"
+    ],
+    "expected": "Ch. I, §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §5",
+        "excerpt": "… foe, or in cheerful confidence and self-ridicule. The spectacle of the Tartuffery of old  Kant, equally stiff and decent, with which he entices us into the dialectic by-ways that lead (more correctly mislead) to his \"categorical imperative\"--makes us fastidious …",
+        "where": {
+          "chapter": 1,
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 96,
+    "link": "bge--spinoza--references",
+    "kind": "text",
+    "patterns": [
+      "Spinoza",
+      "mathematical form"
+    ],
+    "expected": "Ch. I, §5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §5",
+        "excerpt": "… preachers. Or, still more so, the hocus-pocus in mathematical form, by means of which  Spinoza has, as it were, clad his philosophy in mail and mask--in fact, the \"love of HIS wisdom,\" to translate the term fairly and squarely--in …",
+        "where": {
+          "chapter": 1,
+          "section": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 97,
+    "link": "twilight--heraclitus--references",
+    "kind": "text",
+    "patterns": [
+      "Heraclitus",
+      "reverence"
+    ],
+    "expected": "\"Reason\" in Philosophy, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"“reason” in Philosophy\", §2",
+        "excerpt": "With a feeling of great reverence I except the name of _ Heraclitus._ If the rest of the philosophic gang rejected the evidences of the senses, because the latter revealed a state of multifariousness and change, he rejected the same …",
+        "where": {
+          "chapter": "“REASON” IN PHILOSOPHY",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 98,
+    "link": "twilight--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "Socrates",
+      "Æsculapius"
+    ],
+    "expected": "The Problem of Socrates, §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"The Problem of Socrates\", §1",
+        "excerpt": "… full of melancholy, full of weariness of life, full of hostility to life. Even  Socrates’ dying words were:—“To live—means to be ill a long while: I owe a cock to the god Æsculapius.” Even Socrates had had enough of …",
+        "where": {
+          "chapter": "THE PROBLEM OF SOCRATES",
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 99,
+    "link": "birth-tragedy--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "highly honoured friend",
+      "Beethoven"
+    ],
+    "expected": "Foreword to Richard Wagner",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg51356",
+    "source_url": "https://www.gutenberg.org/ebooks/51356",
+    "edition": "The Birth of Tragedy, tr. Wm. A. Haussmann (Project Gutenberg #51356)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Front matter (epigraph or dedication)",
+        "excerpt": "… bears on every page, I form a conception of the moment when you, my  highly honoured friend, will receive this essay; how you, say after an evening walk in the winter snow, will behold the unbound Prometheus on the …",
+        "where": {
+          "front": true
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 100,
+    "link": "untimely--strauss-old-faith--references",
+    "kind": "text",
+    "patterns": [
+      "The Old Faith",
+      "confessor"
+    ],
+    "expected": "\"David Strauss\", §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg5652",
+    "source_url": "https://www.gutenberg.org/ebooks/5652",
+    "edition": "Thoughts out of Season, Part I, tr. Anthony M. Ludovici (Project Gutenberg #5652)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"David Strauss\", §3",
+        "excerpt": "… the word of the confessor, and the act of the writer. His book entitled  The Old Faith and the New is, first in regard to its contents, and secondly in regard to its being a book and a literary …",
+        "where": {
+          "chapter": "DAVID STRAUSS",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 101,
+    "link": "untimely--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "hard teacher",
+      "Schopenhauer"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §1",
+        "excerpt": "… to think on our educators. So I will to-day take as my theme the  hard teacher Arthur Schopenhauer, and speak of others later.",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 102,
+    "link": "phenomenology--antigone--references",
+    "kind": "text",
+    "patterns": [
+      "Antigone",
+      "Sophokles"
+    ],
+    "expected": "ch. V, C (law-testing reason)",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg6698",
+    "source_url": "https://www.gutenberg.org/ebooks/6698",
+    "edition": "Phänomenologie des Geistes (German original), tr. none (German original) (Project Gutenberg #6698)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5, C",
+        "excerpt": "… Sie _sind_, und weiter nichts--macht das Bewußtsein seines Verhältnisses aus. So gelten sie der  Antigone des Sophokles als der Götter _ungeschriebnes_ und _untrügliches_ Recht nicht etwa jetzt und gestern, sondern immerdarlebt es, und keiner weiß, von wannen es erschien. …",
+        "where": {
+          "chapter": 5,
+          "section": "C"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 103,
+    "link": "phenomenology--antigone--references",
+    "kind": "text",
+    "patterns": [
+      "Antigone",
+      "wissentlich"
+    ],
+    "expected": "ch. VI, A (the ethical world)",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg6698",
+    "source_url": "https://www.gutenberg.org/ebooks/6698",
+    "edition": "Phänomenologie des Geistes (German original), tr. none (German original) (Project Gutenberg #6698)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6, A",
+        "excerpt": "… gegenübertritt, sie für Gewalt und Unrecht, für eine sittliche Zufälligkeit nimmt, und wissentlich, wie  Antigone, das Verbrechen begeht. Die vollbrachte Tat verkehrt seine Ansicht; die _Vollbringung_ spricht es selbst aus, daß was _sittlich_ ist, _wirklich_ sein müsse; denn die …",
+        "where": {
+          "chapter": 6,
+          "section": "A"
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 104,
+    "link": "phenomenology--stoicism--references",
+    "kind": "text",
+    "patterns": [
+      "Stoizismus",
+      "Prinzip"
+    ],
+    "expected": "ch. IV, B",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg6698",
+    "source_url": "https://www.gutenberg.org/ebooks/6698",
+    "edition": "Phänomenologie des Geistes (German original), tr. none (German original) (Project Gutenberg #6698)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 4, B",
+        "excerpt": "… bekanntlich, indem sie als ihrer bewußte Erscheinung in der Geschichte des Geistes aufgetreten ist, _ Stoizismus_ geheißen. Sein Prinzip ist, daß das Bewußtsein denkendes Wesen, und etwas nur Wesenheit für dasselbe hat, oder wahr und gut für es ist, als …",
+        "where": {
+          "chapter": 4,
+          "section": "B"
+        }
+      },
+      {
+        "locator": "ch. 4, B",
+        "excerpt": "… die Freiheit, die an eine Einzelnheit sich befestigt und _innerhalb_ der Knechtschaft steht, der  Stoizismus aber die Freiheit, welche unmittelbar immer aus ihr her, und in die _reine Allgemeinheit_ des Gedankens zurückkömmt; als allgemeine Form des Weltgeistes nur in …",
+        "where": {
+          "chapter": 4,
+          "section": "B"
+        }
+      },
+      {
+        "locator": "ch. 4, B",
+        "excerpt": "… Begriff, und diese _Bestimmtheit_ desselben ist das Fremde, das er an ihm hat. Der  Stoizismus ist darum in Verlegenheit gekommen, als er, wie der Ausdruck war, nach dem _Kriterium_ der Wahrheit überhaupt gefragt wurde, d.h. eigentlich nach _einem Inhalte_ …",
+        "where": {
+          "chapter": 4,
+          "section": "B"
+        }
+      }
+    ],
+    "total_hits": 5
+  },
+  {
+    "check": 105,
+    "link": "concept-irony--socrates--references",
+    "kind": "web",
+    "patterns": [
+      "Concept of Irony",
+      "irony as practiced by Socrates"
+    ],
+    "expected": null,
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "source": "sep-kierkegaard",
+    "source_url": "https://plato.stanford.edu/entries/kierkegaard/",
+    "outcome": "corroborated",
+    "found": [
+      {
+        "locator": "Online page",
+        "excerpt": "… degree in theology and a Magister degree in philosophy, with a dissertation dealing with  irony as practiced by Socrates ( On the Concept of Irony with Continual Reference to Socrates ). The Magister degree was the equivalent of a contemporary doctorate, the title being …"
+      }
+    ]
+  },
+  {
+    "check": 106,
+    "link": "anna-karenina--world-will--references",
+    "kind": "text",
+    "patterns": [
+      "reading Schopenhauer",
+      "love"
+    ],
+    "expected": "Part VIII, ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VIII, ch. 9",
+        "excerpt": "At one time,  reading Schopenhauer, he put in place of his _will_ the word _love_, and for a couple of days this new philosophy charmed him, till he removed a little away from it. But then, when he turned …",
+        "where": {
+          "part": 8,
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 107,
+    "link": "anna-karenina--khomyakov--references",
+    "kind": "text",
+    "patterns": [
+      "Homiakov",
+      "church"
+    ],
+    "expected": "Part VIII, ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VIII, ch. 9",
+        "excerpt": "His brother Sergey Ivanovitch advised him to read the theological works of  Homiakov. Levin read the second volume of Homiakov’s works, and in spite of the elegant, epigrammatic, argumentative style which at first repelled him, he was impressed by …",
+        "where": {
+          "part": 8,
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 108,
+    "link": "war-and-peace--social-contract--references",
+    "kind": "text",
+    "patterns": [
+      "Contrat Social",
+      "vicomte"
+    ],
+    "expected": "Book I, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2600",
+    "source_url": "https://www.gutenberg.org/ebooks/2600",
+    "edition": "War and Peace, tr. Louise and Aylmer Maude (Project Gutenberg #2600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Book I, ch. 5",
+        "excerpt": "“Rousseau’s  Contrat Social,” said the vicomte with a tolerant smile.",
+        "where": {
+          "book": 1,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 109,
+    "link": "war-and-peace--social-contract--references",
+    "kind": "text",
+    "patterns": [
+      "Contrat Social",
+      "drown"
+    ],
+    "expected": "Second Epilogue, ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2600",
+    "source_url": "https://www.gutenberg.org/ebooks/2600",
+    "edition": "War and Peace, tr. Louise and Aylmer Maude (Project Gutenberg #2600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Second Epilogue, ch. 2",
+        "excerpt": "… with other influences was the cause of an event; but how a book, Le  Contrat Social, had the effect of making Frenchmen begin to drown one another cannot be understood without an explanation of the causal nexus of this …",
+        "where": {
+          "epilogue": "SECOND",
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 110,
+    "link": "kreutzer-sonata--schopenhauer--references",
+    "kind": "text",
+    "patterns": [
+      "Schopenhauers",
+      "Nirvana"
+    ],
+    "expected": "ch. 11",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg689",
+    "source_url": "https://www.gutenberg.org/ebooks/689",
+    "edition": "The Kreutzer Sonata (in The Kreutzer Sonata and Other Stories), tr. Benjamin R. Tucker (Project Gutenberg #689)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 11",
+        "excerpt": "“And why live? The  Schopenhauers, the Hartmanns, and all the Buddhists, say that the greatest happiness is Nirvana, Non-Life; and they are right in this sense,—that human happiness is coincident with the annihilation of ‘Self.’ Only they do not …",
+        "where": {
+          "chapter": 11
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 111,
+    "link": "kingdom-of-god--garrison-declaration--references",
+    "kind": "text",
+    "patterns": [
+      "DECLARATION OF SENTIMENTS",
+      "1838"
+    ],
+    "expected": "ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1",
+        "excerpt": "\" DECLARATION OF SENTIMENTS ADOPTED BY PEACE CONVENTION. \"Boston, 1838.",
+        "where": {
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 112,
+    "link": "kingdom-of-god--adin-ballou--references",
+    "kind": "text",
+    "patterns": [
+      "Adin Ballou",
+      "non-resistance"
+    ],
+    "expected": "ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1",
+        "excerpt": "Of the Book \"What I Believe\"--The Correspondence Evoked by it--Letters from Quakers--Garrison's Declaration-- Adin Ballou, his Works, his Catechism--Helchitsky's \"Net of Faith\"--The Attitude of the World to Works Elucidating Christ's Teaching--Dymond's Book \"On War\"--Musser's \"Non-resistance Asserted\"--Attitude of the Government in …",
+        "where": {
+          "chapter": 1
+        }
+      },
+      {
+        "locator": "ch. 1",
+        "excerpt": "Another champion of non-resistance has been overlooked in the same way--the American  Adin Ballou, who lately died, after spending fifty years in preaching this doctrine. Lord God, to calmly and meekly abide the doctrine. How great the ignorance is …",
+        "where": {
+          "chapter": 1
+        }
+      },
+      {
+        "locator": "ch. 1",
+        "excerpt": "ADIN BALLOU.",
+        "where": {
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 3
+  },
+  {
+    "check": 113,
+    "link": "kingdom-of-god--chelcicky--references",
+    "kind": "text",
+    "patterns": [
+      "Helchitsky",
+      "Net of Faith"
+    ],
+    "expected": "ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4602",
+    "source_url": "https://www.gutenberg.org/ebooks/4602",
+    "edition": "The Kingdom of God Is Within You, tr. Constance Garnett (Project Gutenberg #4602)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1",
+        "excerpt": "… \"What I Believe\"--The Correspondence Evoked by it--Letters from Quakers--Garrison's Declaration--Adin Ballou, his Works, his Catechism-- Helchitsky's \"Net of Faith\"--The Attitude of the World to Works Elucidating Christ's Teaching--Dymond's Book \"On War\"--Musser's \"Non-resistance Asserted\"--Attitude of the Government in 1818 to Men …",
+        "where": {
+          "chapter": 1
+        }
+      },
+      {
+        "locator": "ch. 1",
+        "excerpt": "… confuting those who do not recognize this commandment, in the book of the Tsech  Helchitsky, which has only lately been noticed and has not hitherto been printed.",
+        "where": {
+          "chapter": 1
+        }
+      },
+      {
+        "locator": "ch. 1",
+        "excerpt": "… university there, informing me of the existence of a work, never yet printed, by  Helchitsky, a Tsech of the fifteenth century, entitled \"The Net of Faith.\" In this work, the professor told me, Helchitsky expressed precisely the same view …",
+        "where": {
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 10
+  },
+  {
+    "check": 114,
+    "link": "what-is-art--kant--references",
+    "kind": "text",
+    "patterns": [
+      "teaching of Kant"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "The æsthetic  teaching of Kant is founded as follows:—Man has a knowledge of nature outside him and of himself in nature. In nature, outside himself, he seeks for truth; in himself he seeks for goodness. The first is an …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 115,
+    "link": "what-is-art--kant--references",
+    "kind": "text",
+    "patterns": [
+      "Kant",
+      "disinterested pleasure"
+    ],
+    "expected": "ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 4",
+        "excerpt": "… French followers); or, on the other hand (as necessarily follows from the definition of  Kant and his adherents), beauty is simply a certain kind of disinterested pleasure received by us. And this conception of beauty, although it seems very …",
+        "where": {
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 116,
+    "link": "what-is-art--wagner--references",
+    "kind": "text",
+    "patterns": [
+      "Nibelung",
+      "Wagner"
+    ],
+    "expected": "ch. 13",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 13",
+        "excerpt": "… which the music has to subserve. The chief poetical production of Wagner is _The  Nibelung’s Ring_. This work has attained such enormous importance in our time, and has such influence on all that now professes to be art, that …",
+        "where": {
+          "chapter": 13
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 117,
+    "link": "what-is-art--nietzsche--references",
+    "kind": "text",
+    "patterns": [
+      "Nietzsche and Wagner",
+      "intelligible"
+    ],
+    "expected": "ch. 10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 10",
+        "excerpt": "… in all branches of art: in painting, in sculpture, and in music. Relying on  Nietzsche and Wagner, the artists of the new age conclude that it is unnecessary for them to be intelligible to the vulgar crowd; it is …",
+        "where": {
+          "chapter": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 118,
+    "link": "what-is-art--nietzsche--references",
+    "kind": "text",
+    "patterns": [
+      "prophet Nietzsche"
+    ],
+    "expected": "ch. 17",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 17",
+        "excerpt": "… relation to art showed itself in our society long ago; but recently, with its  prophet Nietzsche and his adherents, and with the decadents and certain English æsthetes who coincide with him, it is being expressed with especial impudence. The …",
+        "where": {
+          "chapter": 17
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 119,
+    "link": "confession--socrates--references",
+    "kind": "text",
+    "patterns": [
+      "Socrate",
+      "mourir"
+    ],
+    "expected": "ch. 6",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg46447",
+    "source_url": "https://www.gutenberg.org/ebooks/46447",
+    "edition": "Ma confession (French), tr. Zoria (Project Gutenberg #46447)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 6",
+        "excerpt": "… pas de vue la question essentielle, la réponse est toujours la même,--réponse donnée par  Socrate, Schopenhauer, Salomon, Bouddha.",
+        "where": {
+          "chapter": 6
+        }
+      },
+      {
+        "locator": "ch. 6",
+        "excerpt": "… nous rapprocherons de la vérité qu'autant que nous nous éloignerons de la vie», dit  Socrate se préparant à mourir.",
+        "where": {
+          "chapter": 6
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 120,
+    "link": "seagull--hamlet--references",
+    "kind": "text",
+    "patterns": [
+      "Quoting from Hamlet"
+    ],
+    "expected": "Act I",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1754",
+    "source_url": "https://www.gutenberg.org/ebooks/1754",
+    "edition": "The Sea-Gull, tr. an unnamed translator (Project Gutenberg #1754)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Act I",
+        "excerpt": "ARKADINA. [ Quoting from Hamlet] My son,",
+        "where": {
+          "act": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 121,
+    "link": "seagull--hamlet--references",
+    "kind": "text",
+    "patterns": [
+      "another Hamlet",
+      "Words, words"
+    ],
+    "expected": "Act II",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1754",
+    "source_url": "https://www.gutenberg.org/ebooks/1754",
+    "edition": "The Sea-Gull, tr. an unnamed translator (Project Gutenberg #1754)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Act II",
+        "excerpt": "… sees TRIGORIN, who approaches reading a book] There comes real genius, striding along like  another Hamlet, and with a book, too. [Mockingly] “Words, words, words.” You feel the warmth of that sun already, you smile, your eyes melt and …",
+        "where": {
+          "act": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 122,
+    "link": "seagull--on-the-water--references",
+    "kind": "text",
+    "patterns": [
+      "On the Water",
+      "Maupassant"
+    ],
+    "expected": "Act II",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1754",
+    "source_url": "https://www.gutenberg.org/ebooks/1754",
+    "edition": "The Sea-Gull, tr. an unnamed translator (Project Gutenberg #1754)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Act II",
+        "excerpt": "ARKADINA. “ On the Water,” by Maupassant. [She reads a few lines to herself] But the rest is neither true nor interesting. [She lays down the book] I am uneasy about my son. Tell me, what is the matter with …",
+        "where": {
+          "act": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 123,
+    "link": "duel--hero--references",
+    "kind": "text",
+    "patterns": [
+      "Petchorin",
+      "fathers in flesh"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "… are degenerate. . . .' Or he would begin a long rigmarole about Onyegin,  Petchorin, Byron's Cain, and Bazarov, of whom he would say: 'They are our fathers in flesh and in spirit.' So we are to understand that …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 124,
+    "link": "duel--hero--references",
+    "kind": "text",
+    "patterns": [
+      "Lermontov",
+      "duel"
+    ],
+    "expected": "ch. 19",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 19",
+        "excerpt": "\"Gentlemen, who remembers the description in  Lermontov?\" asked Von Koren, laughing. \"In Turgenev, too, Bazarov had a duel with some one. . . .\"",
+        "where": {
+          "chapter": 19
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 125,
+    "link": "duel--fathers-sons--references",
+    "kind": "text",
+    "patterns": [
+      "Bazarov",
+      "fathers in flesh"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "… .' Or he would begin a long rigmarole about Onyegin, Petchorin, Byron's Cain, and  Bazarov, of whom he would say: 'They are our fathers in flesh and in spirit.' So we are to understand that it was not his …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 126,
+    "link": "duel--fathers-sons--references",
+    "kind": "text",
+    "patterns": [
+      "Bazarov had a duel"
+    ],
+    "expected": "ch. 19",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 19",
+        "excerpt": "\"Gentlemen, who remembers the description in Lermontov?\" asked Von Koren, laughing. \"In Turgenev, too,  Bazarov had a duel with some one. . . .\"",
+        "where": {
+          "chapter": 19
+        }
+      }
+    ],
+    "total_hits": 1
+  }
+]

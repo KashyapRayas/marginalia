@@ -1,0 +1,634 @@
+[
+ {
+  "id": "pg8117",
+  "work": "dostoevsky-demons",
+  "title": "The Possessed",
+  "translator": "Constance Garnett",
+  "url": "https://www.gutenberg.org/cache/epub/8117/pg8117.txt",
+  "page": "https://www.gutenberg.org/ebooks/8117",
+  "start": {
+   "re": "^PART I$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "part",
+    "re": "^PART ([IVX]+)$"
+   },
+   {
+    "name": "chapter",
+    "re": "^CHAPTER ([IVX]+)\\."
+   },
+   {
+    "name": "section",
+    "re": "^([IVX]+)$"
+   }
+  ],
+  "map": {
+   "group": "part",
+   "unit": "chapter"
+  }
+ },
+ {
+  "id": "pg28054",
+  "work": "dostoevsky-karamazov",
+  "title": "The Brothers Karamazov",
+  "translator": "Constance Garnett",
+  "url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+  "page": "https://www.gutenberg.org/ebooks/28054",
+  "start": {
+   "re": "^PART I$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "part",
+    "re": "^PART ([IVX]+)$"
+   },
+   {
+    "name": "book",
+    "re": "^Book ([IVX]+)\\."
+   },
+   {
+    "name": "chapter",
+    "re": "^Chapter ([IVX]+)\\."
+   }
+  ],
+  "map": {
+   "group": "book",
+   "unit": "chapter"
+  }
+ },
+ {
+  "id": "pg2554",
+  "work": "dostoevsky-crime-punishment",
+  "title": "Crime and Punishment",
+  "translator": "Constance Garnett",
+  "url": "https://www.gutenberg.org/cache/epub/2554/pg2554.txt",
+  "page": "https://www.gutenberg.org/ebooks/2554",
+  "start": {
+   "re": "^PART I$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "part",
+    "re": "^PART ([IVX]+)$"
+   },
+   {
+    "name": "chapter",
+    "re": "^CHAPTER ([IVX]+)$"
+   }
+  ]
+ },
+ {
+  "id": "pg600",
+  "work": "dostoevsky-notes-underground",
+  "title": "Notes from the Underground",
+  "translator": "Constance Garnett",
+  "url": "https://www.gutenberg.org/cache/epub/600/pg600.txt",
+  "page": "https://www.gutenberg.org/ebooks/600",
+  "start": {
+   "re": "^PART I$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "part",
+    "re": "^PART ([IVX]+)$"
+   },
+   {
+    "name": "chapter",
+    "re": "^([IVX]+)$"
+   }
+  ]
+ },
+ {
+  "id": "pg2638",
+  "work": "dostoevsky-idiot",
+  "title": "The Idiot",
+  "translator": "Eva Martin",
+  "url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt",
+  "page": "https://www.gutenberg.org/ebooks/2638",
+  "start": {
+   "re": "^PART I$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "part",
+    "re": "^PART ([IVX]+)$"
+   },
+   {
+    "name": "chapter",
+    "re": "^([IVX]+)\\.$"
+   }
+  ]
+ },
+ {
+  "id": "pg2302",
+  "work": "dostoevsky-poor-folk",
+  "title": "Poor Folk",
+  "translator": "C. J. Hogarth",
+  "url": "https://www.gutenberg.org/cache/epub/2302/pg2302.txt",
+  "page": "https://www.gutenberg.org/ebooks/2302",
+  "start": {
+   "re": "^April 8th",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "letter",
+    "label": true,
+    "re": "^((?:January|February|March|April|May|June|July|August|September|October|November|December) \\d+\\w*)\\.?$"
+   }
+  ]
+ },
+ {
+  "id": "pg30723",
+  "work": "turgenev-fathers-sons",
+  "title": "Fathers and Children",
+  "translator": "Constance Garnett",
+  "url": "https://www.gutenberg.org/cache/epub/30723/pg30723.txt",
+  "page": "https://www.gutenberg.org/ebooks/30723",
+  "start": {
+   "re": "^CHAPTER I$",
+   "nth": 2
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "re": "^CHAPTER ([IVXL]+)$"
+   }
+  ]
+ },
+ {
+  "id": "pg52263",
+  "work": "nietzsche-twilight",
+  "title": "The Twilight of the Idols",
+  "translator": "Anthony M. Ludovici",
+  "url": "https://www.gutenberg.org/cache/epub/52263/pg52263.txt",
+  "page": "https://www.gutenberg.org/ebooks/52263",
+  "start": {
+   "re": "^PREFACE$",
+   "nth": 1
+  },
+  "end": {
+   "re": "^THE ANTICHRIST$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "label": true,
+    "re": "^([“\"]?[A-Z][A-Z ,'“”\"-]{8,})\\.?$"
+   },
+   {
+    "name": "section",
+    "re": "^(\\d+)$"
+   }
+  ]
+ },
+ {
+  "id": "pg51356",
+  "work": "nietzsche-birth-tragedy",
+  "title": "The Birth of Tragedy",
+  "translator": "Wm. A. Haussmann",
+  "url": "https://www.gutenberg.org/cache/epub/51356/pg51356.txt",
+  "page": "https://www.gutenberg.org/ebooks/51356",
+  "start": {
+   "re": "^THE BIRTH OF TRAGEDY\\.$",
+   "nth": 1
+  },
+  "end": {
+   "re": "^APPENDIX\\.$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "section",
+    "re": "^(\\d+)\\.$"
+   }
+  ]
+ },
+ {
+  "id": "pg61",
+  "work": "marx-manifesto",
+  "title": "The Communist Manifesto",
+  "translator": "Samuel Moore (1888)",
+  "url": "https://www.gutenberg.org/cache/epub/61/pg61.txt",
+  "page": "https://www.gutenberg.org/ebooks/61",
+  "start": {
+   "re": "^I\\.$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "section",
+    "re": "^([IVX]+)\\.$",
+    "prefix": "Section ",
+    "roman": true
+   },
+   {
+    "name": "sub",
+    "re": "^(\\d)\\. [A-Z][A-Z ,-]+$"
+   }
+  ],
+  "no_map": true
+ },
+ {
+  "id": "pg13409",
+  "work": "chekhov-ward-6",
+  "title": "Ward No. 6 (in The Horse-Stealers and Other Stories)",
+  "translator": "Constance Garnett",
+  "url": "https://www.gutenberg.org/cache/epub/13409/pg13409.txt",
+  "page": "https://www.gutenberg.org/ebooks/13409",
+  "start": {
+   "re": "^WARD NO\\. 6$",
+   "nth": 2
+  },
+  "end": {
+   "re": "^THE PETCHENYEG$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "re": "^([IVX]+)$"
+   }
+  ]
+ },
+ {
+  "id": "pg46447",
+  "work": "tolstoy-confession",
+  "title": "Ma confession (French)",
+  "translator": "Zoria",
+  "url": "https://www.gutenberg.org/cache/epub/46447/pg46447.txt",
+  "page": "https://www.gutenberg.org/ebooks/46447",
+  "start": {
+   "re": "^I$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "re": "^([IVX]+)$"
+   }
+  ]
+ },
+ {
+  "id": "pg34580",
+  "work": "stirner-ego",
+  "title": "The Ego and His Own",
+  "translator": "Steven T. Byington",
+  "url": "https://www.gutenberg.org/cache/epub/34580/pg34580.txt",
+  "page": "https://www.gutenberg.org/ebooks/34580",
+  "levels": [],
+  "no_map": true
+ },
+ {
+  "id": "pg47025",
+  "work": "feuerbach-essence-christianity",
+  "title": "The Essence of Christianity",
+  "translator": "George Eliot",
+  "url": "https://www.gutenberg.org/cache/epub/47025/pg47025.txt",
+  "page": "https://www.gutenberg.org/ebooks/47025",
+  "levels": [],
+  "no_map": true
+ },
+ {
+  "id": "pg60333",
+  "work": "kierkegaard-fear-trembling",
+  "title": "Selections from the Writings of Kierkegaard (Fear and Trembling, abridged)",
+  "translator": "Lee M. Hollander",
+  "url": "https://www.gutenberg.org/cache/epub/60333/pg60333.txt",
+  "page": "https://www.gutenberg.org/ebooks/60333",
+  "start": {
+   "re": "^FEAR AND TREMBLING$",
+   "nth": 1
+  },
+  "end": {
+   "re": "^PREPARATION FOR A CHRISTIAN LIFE$",
+   "nth": 1
+  },
+  "aliases": {
+   "INTRODUCTION II": "Preface (Hollander heads it “Introduction II”)",
+   "PRELIMINARY EXPECTORATION": "“Preliminary Expectoration”"
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "label": true,
+    "re": "^((?:INTRODUCTION II|PREPARATION|A PANEGYRIC ON ABRAHAM|PRELIMINARY EXPECTORATION|PROBLEM [IVX]+)[A-Z .]*)$"
+   }
+  ],
+  "no_map": true
+ },
+ {
+  "id": "pg19322",
+  "work": "nietzsche-antichrist",
+  "title": "The Antichrist",
+  "translator": "H. L. Mencken",
+  "url": "https://www.gutenberg.org/cache/epub/19322/pg19322.txt",
+  "page": "https://www.gutenberg.org/ebooks/19322",
+  "start": {
+   "re": "^\\s*THE ANTICHRIST\\s*$",
+   "nth": 3
+  },
+  "levels": [
+   {
+    "name": "section",
+    "re": "^(\\d+)\\.$"
+   }
+  ],
+  "end": {
+   "re": "^\\s*THE END\\s*$",
+   "nth": 1
+  }
+ },
+ {
+  "id": "pg52319",
+  "work": "nietzsche-genealogy",
+  "title": "The Genealogy of Morals",
+  "translator": "Horace B. Samuel",
+  "url": "https://www.gutenberg.org/cache/epub/52319/pg52319.txt",
+  "page": "https://www.gutenberg.org/ebooks/52319",
+  "start": {
+   "re": "^PREFACE\\.$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "label": true,
+    "prefix": "",
+    "re": "^(PREFACE|FIRST ESSAY|SECOND ESSAY|THIRD ESSAY)\\."
+   },
+   {
+    "name": "section",
+    "re": "^(\\d+)\\.$"
+   }
+  ]
+ },
+ {
+  "id": "pg4363",
+  "work": "nietzsche-beyond-good-evil",
+  "title": "Beyond Good and Evil",
+  "translator": "Helen Zimmern",
+  "url": "https://www.gutenberg.org/cache/epub/4363/pg4363.txt",
+  "page": "https://www.gutenberg.org/ebooks/4363",
+  "start": {
+   "re": "^PREFACE$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "re": "^CHAPTER ([IVX]+)\\."
+   },
+   {
+    "name": "section",
+    "re": "^(\\d+)\\. "
+   }
+  ]
+ },
+ {
+  "id": "pg5652",
+  "work": "nietzsche-untimely",
+  "title": "Thoughts out of Season, Part I",
+  "translator": "Anthony M. Ludovici",
+  "url": "https://www.gutenberg.org/cache/epub/5652/pg5652.txt",
+  "page": "https://www.gutenberg.org/ebooks/5652",
+  "start": {
+   "re": "^\\s*DAVID STRAUSS\\s*$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "label": true,
+    "prefix": "",
+    "re": "^(DAVID STRAUSS|RICHARD WAGNER IN BAYREUTH)\\.?$"
+   },
+   {
+    "name": "section",
+    "re": "^([IVX]+)\\.$"
+   }
+  ],
+  "no_map": true
+ },
+ {
+  "id": "pg38226",
+  "work": "nietzsche-untimely",
+  "title": "Thoughts out of Season, Part II",
+  "translator": "Adrian Collins",
+  "url": "https://www.gutenberg.org/cache/epub/38226/pg38226.txt",
+  "page": "https://www.gutenberg.org/ebooks/38226",
+  "start": {
+   "re": "^THE USE AND ABUSE OF HISTORY\\.$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "label": true,
+    "prefix": "",
+    "re": "^(THE USE AND ABUSE OF HISTORY|SCHOPENHAUER AS EDUCATOR)\\.$"
+   },
+   {
+    "name": "section",
+    "re": "^([IVX]+)\\.$"
+   }
+  ],
+  "no_map": true
+ },
+ {
+  "id": "pg6698",
+  "work": "hegel-phenomenology",
+  "title": "Phänomenologie des Geistes (German original)",
+  "translator": "none (German original)",
+  "url": "https://www.gutenberg.org/cache/epub/6698/pg6698.txt",
+  "page": "https://www.gutenberg.org/ebooks/6698",
+  "start": {
+   "re": "^\\s*Vorrede\\s*$",
+   "nth": 2
+  },
+  "no_map": true,
+  "levels": [
+   {
+    "name": "chapter",
+    "prefix": "ch. ",
+    "re": "^([IVX]+)\\. ?(?:Die sinnliche|Die Wahrnehmung|Kraft und|Die Wahrheit|Gewißheit und|Der Geist|Die Religion|Das absolute)"
+   },
+   {
+    "name": "section",
+    "label": true,
+    "prefix": "",
+    "re": "^([A-C])\\. ?[A-ZÄÖÜ]"
+   }
+  ]
+ },
+ {
+  "id": "pg1399",
+  "work": "tolstoy-anna-karenina",
+  "title": "Anna Karenina",
+  "translator": "Constance Garnett",
+  "url": "https://www.gutenberg.org/cache/epub/1399/pg1399.txt",
+  "page": "https://www.gutenberg.org/ebooks/1399",
+  "start": {
+   "re": "^PART ONE$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "part",
+    "re": "^PART ([A-Z]+)$"
+   },
+   {
+    "name": "chapter",
+    "re": "^Chapter (\\d+)$"
+   }
+  ]
+ },
+ {
+  "id": "pg2600",
+  "work": "tolstoy-war-and-peace",
+  "title": "War and Peace",
+  "translator": "Louise and Aylmer Maude",
+  "url": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+  "page": "https://www.gutenberg.org/ebooks/2600",
+  "start": {
+   "re": "^BOOK ONE: 1805$",
+   "nth": 1
+  },
+  "no_map": true,
+  "levels": [
+   {
+    "name": "epilogue",
+    "re": "^(FIRST|SECOND) EPILOGUE",
+    "label": true,
+    "prefix": ""
+   },
+   {
+    "name": "book",
+    "re": "^BOOK ([A-Z]+):"
+   },
+   {
+    "name": "chapter",
+    "re": "^CHAPTER ([IVXL]+)$"
+   }
+  ],
+  "aliases": {
+   "FIRST": "First Epilogue",
+   "SECOND": "Second Epilogue"
+  }
+ },
+ {
+  "id": "pg689",
+  "work": "tolstoy-kreutzer-sonata",
+  "title": "The Kreutzer Sonata (in The Kreutzer Sonata and Other Stories)",
+  "translator": "Benjamin R. Tucker",
+  "url": "https://www.gutenberg.org/cache/epub/689/pg689.txt",
+  "page": "https://www.gutenberg.org/ebooks/689",
+  "start": {
+   "re": "^THE KREUTZER SONATA\\.$",
+   "nth": 1
+  },
+  "end": {
+   "re": "^THE END\\.$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "re": "^CHAPTER ([IVXL]+)\\.$"
+   }
+  ]
+ },
+ {
+  "id": "pg4602",
+  "work": "tolstoy-kingdom-of-god",
+  "title": "The Kingdom of God Is Within You",
+  "translator": "Constance Garnett",
+  "url": "https://www.gutenberg.org/cache/epub/4602/pg4602.txt",
+  "page": "https://www.gutenberg.org/ebooks/4602",
+  "start": {
+   "re": "^CHAPTER I\\.$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "re": "^CHAPTER\\s+([IVXL]+)\\.$"
+   }
+  ]
+ },
+ {
+  "id": "pg64908",
+  "work": "tolstoy-what-is-art",
+  "title": "What Is Art?",
+  "translator": "Aylmer Maude",
+  "url": "https://www.gutenberg.org/cache/epub/64908/pg64908.txt",
+  "page": "https://www.gutenberg.org/ebooks/64908",
+  "start": {
+   "re": "^\\s*What is Art\\?$",
+   "nth": 1
+  },
+  "start_where": {
+   "chapter": 1
+  },
+  "end": {
+   "re": "^\\s*APPENDIX I\\.$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "re": "^CHAPTER ([IVXL]+)$"
+   }
+  ]
+ },
+ {
+  "id": "pg1754",
+  "work": "chekhov-seagull",
+  "title": "The Sea-Gull",
+  "translator": "an unnamed translator",
+  "url": "https://www.gutenberg.org/cache/epub/1754/pg1754.txt",
+  "page": "https://www.gutenberg.org/ebooks/1754",
+  "start": {
+   "re": "^ACT I$",
+   "nth": 1
+  },
+  "no_map": true,
+  "levels": [
+   {
+    "name": "act",
+    "re": "^ACT ([IV]+)$",
+    "prefix": "Act ",
+    "roman": true
+   }
+  ]
+ },
+ {
+  "id": "pg13505",
+  "work": "chekhov-duel",
+  "title": "The Duel (in The Duel and Other Stories)",
+  "translator": "Constance Garnett",
+  "url": "https://www.gutenberg.org/cache/epub/13505/pg13505.txt",
+  "page": "https://www.gutenberg.org/ebooks/13505",
+  "start": {
+   "re": "^THE DUEL$",
+   "nth": 2
+  },
+  "end": {
+   "re": "^EXCELLENT PEOPLE$",
+   "nth": 1
+  },
+  "levels": [
+   {
+    "name": "chapter",
+    "re": "^([IVXL]+)$"
+   }
+  ]
+ }
+]

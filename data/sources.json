@@ -1,0 +1,766 @@
+[
+  {
+    "id": "brit-chernyshevsky",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Nikolay Chernyshevsky",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Nikolay-Chernyshevsky"
+  },
+  {
+    "id": "brit-fourier",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Charles Fourier",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Charles-Fourier"
+  },
+  {
+    "id": "brit-nihilism",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Nihilism",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/nihilism"
+  },
+  {
+    "id": "frank-mantle",
+    "tier": "B",
+    "kind": "biography",
+    "title": "Dostoevsky: The Mantle of the Prophet, 1871–1881",
+    "author": "Joseph Frank",
+    "year": 2002,
+    "publisher": "Princeton University Press"
+  },
+  {
+    "id": "frank-miraculous",
+    "tier": "B",
+    "kind": "biography",
+    "title": "Dostoevsky: The Miraculous Years, 1865–1871",
+    "author": "Joseph Frank",
+    "year": 1995,
+    "publisher": "Princeton University Press"
+  },
+  {
+    "id": "frank-seeds",
+    "tier": "B",
+    "kind": "biography",
+    "title": "Dostoevsky: The Seeds of Revolt, 1821–1849",
+    "author": "Joseph Frank",
+    "year": 1976,
+    "publisher": "Princeton University Press"
+  },
+  {
+    "id": "frank-stir",
+    "tier": "B",
+    "kind": "biography",
+    "title": "Dostoevsky: The Stir of Liberation, 1860–1865",
+    "author": "Joseph Frank",
+    "year": 1986,
+    "publisher": "Princeton University Press"
+  },
+  {
+    "id": "frwiki-homme-revolte",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "L'Homme révolté",
+    "publisher": "Wikipédia (French)",
+    "url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "frwiki-la-peste",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "La Peste",
+    "publisher": "Wikipédia (French)",
+    "url": "https://fr.wikipedia.org/wiki/La_Peste",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "letter-ivanova-1868",
+    "tier": "A",
+    "kind": "letters_notebooks",
+    "title": "Letter to Sofya Ivanova, 1 (13) January 1868",
+    "author": "Fyodor Dostoevsky",
+    "year": 1868,
+    "note": "Describes The Idiot's aim of depicting a \"positively beautiful man\" and names Don Quixote as the most complete such figure in Christian literature."
+  },
+  {
+    "id": "letter-katkov-1870",
+    "tier": "A",
+    "kind": "letters_notebooks",
+    "title": "Letter to Mikhail Katkov, 8 (20) October 1870",
+    "author": "Fyodor Dostoevsky",
+    "year": 1870,
+    "note": "Tells Katkov that the Moscow murder of Ivanov by Nechaev will be one of the main events of the novel, while stressing his Pyotr Verkhovensky is not a portrait of Nechaev. In Complete Letters, ed. Lowe, vol. 3."
+  },
+  {
+    "id": "letter-maikov-1870",
+    "tier": "A",
+    "kind": "letters_notebooks",
+    "title": "Letter to Apollon Maikov, 9 (21) October 1870",
+    "author": "Fyodor Dostoevsky",
+    "year": 1870,
+    "note": "Explains the Gospel epigraph: the devils that left the sick man and entered the swine are the nihilists."
+  },
+  {
+    "id": "letter-nietzsche-overbeck-1887",
+    "tier": "A",
+    "kind": "letters_notebooks",
+    "title": "Letter to Franz Overbeck, 23 February 1887",
+    "author": "Friedrich Nietzsche",
+    "year": 1887,
+    "note": "Reports discovering Dostoevsky by chance in a Nice bookshop through L'esprit souterrain, a French version of Notes from Underground."
+  },
+  {
+    "id": "sep-camus",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Albert Camus",
+    "author": "Ronald Aronson",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/camus/"
+  },
+  {
+    "id": "sep-existentialism",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Existentialism",
+    "author": "Steven Crowell",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/existentialism/"
+  },
+  {
+    "id": "sep-feuerbach",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Ludwig Andreas Feuerbach",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/ludwig-feuerbach/"
+  },
+  {
+    "id": "sep-heidegger",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Martin Heidegger",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/heidegger/"
+  },
+  {
+    "id": "sep-kierkegaard",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Søren Kierkegaard",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+  },
+  {
+    "id": "sep-nietzsche",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Friedrich Nietzsche",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/nietzsche/"
+  },
+  {
+    "id": "sep-sartre",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Jean-Paul Sartre",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/sartre/"
+  },
+  {
+    "id": "sep-schopenhauer",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Arthur Schopenhauer",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/schopenhauer/"
+  },
+  {
+    "id": "sep-stirner",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Max Stirner",
+    "author": "David Leopold",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/max-stirner/"
+  },
+  {
+    "id": "sep-stoicism",
+    "tier": "B",
+    "kind": "encyclopedia",
+    "title": "Stoicism",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/stoicism/"
+  },
+  {
+    "id": "text-bakhtin-problems",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Problems of Dostoevsky's Art",
+    "author": "Mikhail Bakhtin",
+    "year": 1929,
+    "note": "The work itself."
+  },
+  {
+    "id": "text-belinsky-letter-to-gogol",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Letter to Gogol",
+    "author": "Vissarion Belinsky",
+    "year": 1847,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-berdyaev-dostoevsky",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Dostoevsky's World Outlook",
+    "author": "Nikolai Berdyaev",
+    "year": 1923,
+    "note": "The work itself."
+  },
+  {
+    "id": "text-camus-christian-metaphysics",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Christian Metaphysics and Neoplatonism",
+    "author": "Albert Camus",
+    "year": 1936,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-camus-fall",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Fall",
+    "author": "Albert Camus",
+    "year": 1956,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-camus-myth-sisyphus",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Myth of Sisyphus",
+    "author": "Albert Camus",
+    "year": 1942,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-camus-plague",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Plague",
+    "author": "Albert Camus",
+    "year": 1947,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-camus-rebel",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Rebel",
+    "author": "Albert Camus",
+    "year": 1951,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-chekhov-duel",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Duel",
+    "author": "Anton Chekhov",
+    "year": 1891,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-chekhov-seagull",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Seagull",
+    "author": "Anton Chekhov",
+    "year": 1896,
+    "note": "The play itself. Locators use acts, which hold across translations."
+  },
+  {
+    "id": "text-chekhov-ward-6",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Ward No. 6",
+    "author": "Anton Chekhov",
+    "year": 1892,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-chernyshevsky-what-is-to-be-done",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "What Is to Be Done?",
+    "author": "Nikolay Chernyshevsky",
+    "year": 1863,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-dostoevsky-crime-punishment",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "year": 1866,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-dostoevsky-demons",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Demons",
+    "author": "Fyodor Dostoevsky",
+    "year": 1871,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-dostoevsky-idiot",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Idiot",
+    "author": "Fyodor Dostoevsky",
+    "year": 1868,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-dostoevsky-karamazov",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "year": 1879,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-dostoevsky-notes-underground",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Notes from Underground",
+    "author": "Fyodor Dostoevsky",
+    "year": 1864,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-dostoevsky-poor-folk",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Poor Folk",
+    "author": "Fyodor Dostoevsky",
+    "year": 1846,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-dostoevsky-winter-notes",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Winter Notes on Summer Impressions",
+    "author": "Fyodor Dostoevsky",
+    "year": 1863,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-feuerbach-essence-christianity",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Essence of Christianity",
+    "author": "Ludwig Feuerbach",
+    "year": 1841,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-freud-dostoevsky-parricide",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Dostoevsky and Parricide",
+    "author": "Sigmund Freud",
+    "year": 1928,
+    "note": "The work itself."
+  },
+  {
+    "id": "text-hegel-phenomenology",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Phänomenologie des Geistes",
+    "author": "G. W. F. Hegel",
+    "year": 1807,
+    "note": "The work itself, checked in the German original. Locators use chapter and section letters, which hold across translations."
+  },
+  {
+    "id": "text-heidegger-being-time",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Being and Time",
+    "author": "Martin Heidegger",
+    "year": 1927,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-kierkegaard-fear-trembling",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Fear and Trembling",
+    "author": "Søren Kierkegaard",
+    "year": 1843,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-marx-manifesto",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Communist Manifesto",
+    "author": "Karl Marx",
+    "year": 1848,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-nietzsche-antichrist",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Antichrist",
+    "author": "Friedrich Nietzsche",
+    "year": 1895,
+    "note": "The work itself. Locators use essay, chapter and section numbers, which hold across translations."
+  },
+  {
+    "id": "text-nietzsche-beyond-good-evil",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Beyond Good and Evil",
+    "author": "Friedrich Nietzsche",
+    "year": 1886,
+    "note": "The work itself. Locators use essay, chapter and section numbers, which hold across translations."
+  },
+  {
+    "id": "text-nietzsche-birth-tragedy",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Birth of Tragedy",
+    "author": "Friedrich Nietzsche",
+    "year": 1872,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-nietzsche-genealogy",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "On the Genealogy of Morals",
+    "author": "Friedrich Nietzsche",
+    "year": 1887,
+    "note": "The work itself. Locators use essay, chapter and section numbers, which hold across translations."
+  },
+  {
+    "id": "text-nietzsche-twilight",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Twilight of the Idols",
+    "author": "Friedrich Nietzsche",
+    "year": 1889,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-nietzsche-untimely",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Untimely Meditations",
+    "author": "Friedrich Nietzsche",
+    "year": 1873,
+    "note": "The work itself. Locators use essay, chapter and section numbers, which hold across translations."
+  },
+  {
+    "id": "text-pisarev-bazarov",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Bazarov",
+    "author": "Dmitry Pisarev",
+    "year": 1862,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-sartre-explication-etranger",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Explication of The Stranger",
+    "author": "Jean-Paul Sartre",
+    "year": 1943,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-sartre-reply-camus",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Reply to Albert Camus",
+    "author": "Jean-Paul Sartre",
+    "year": 1952,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-shestov-dostoevsky-nietzsche",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Dostoevsky and Nietzsche: The Philosophy of Tragedy",
+    "author": "Lev Shestov",
+    "year": 1903,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-stirner-ego",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Ego and Its Own",
+    "author": "Max Stirner",
+    "year": 1844,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-tolstoy-anna-karenina",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "year": 1877,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-tolstoy-confession",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "A Confession",
+    "author": "Leo Tolstoy",
+    "year": 1882,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-tolstoy-kingdom-of-god",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Kingdom of God Is Within You",
+    "author": "Leo Tolstoy",
+    "year": 1894,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-tolstoy-kreutzer-sonata",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "The Kreutzer Sonata",
+    "author": "Leo Tolstoy",
+    "year": 1889,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-tolstoy-war-and-peace",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "year": 1869,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-tolstoy-what-is-art",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "What Is Art?",
+    "author": "Leo Tolstoy",
+    "year": 1897,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "text-turgenev-fathers-sons",
+    "tier": "A",
+    "kind": "primary_text",
+    "title": "Fathers and Sons",
+    "author": "Ivan Turgenev",
+    "year": 1862,
+    "note": "The work itself. Locators use part and chapter, which hold across translations."
+  },
+  {
+    "id": "wiki-bakhtin",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Mikhail Bakhtin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mikhail_Bakhtin",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-belinsky",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Vissarion Belinsky",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vissarion_Belinsky",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-berdyaev",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Nikolai Berdyaev",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nikolai_Berdyaev",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-camus",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Albert Camus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Albert_Camus",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-catechism",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Catechism of a Revolutionary",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Catechism_of_a_Revolutionary",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-chernyshevsky",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Nikolay Chernyshevsky",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-demons",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Demons (Dostoevsky novel)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Demons_(Dostoevsky_novel)",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-fall",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "The Fall (Camus novel)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Fall_(Camus_novel)",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-hero",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "A Hero of Our Time",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/A_Hero_of_Our_Time",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-idiot",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "The Idiot",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Idiot",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-karamazov",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "The Brothers Karamazov",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Brothers_Karamazov",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-myth",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "The Myth of Sisyphus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-notes-underground",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Notes from Underground",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Notes_from_Underground",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-pisarev",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Dmitry Pisarev",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dmitry_Pisarev",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-rebel",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "The Rebel (book)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Rebel_(book)",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-sade",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Marquis de Sade",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marquis_de_Sade",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-shestov",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Lev Shestov",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lev_Shestov",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-stirner",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "Max Stirner",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Max_Stirner",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-stranger",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "The Stranger (Camus novel)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  },
+  {
+    "id": "wiki-witbd",
+    "tier": "C",
+    "kind": "encyclopedia",
+    "title": "What Is to Be Done? (novel)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/What_Is_to_Be_Done%3F_(novel)",
+    "note": "Fetched and searched by the automated checker; the matching excerpt is stored with each check."
+  }
+]

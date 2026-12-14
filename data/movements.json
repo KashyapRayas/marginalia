@@ -1,0 +1,199 @@
+[
+  {
+    "id": "absurdism",
+    "name": "Absurdism",
+    "start": 1938,
+    "end": 1960,
+    "summary": "Camus' position that life's meaninglessness should be faced without escape into hope or suicide.",
+    "key_ideas": [
+      "The absurd is a confrontation, not a fact about the world alone.",
+      "Revolt, freedom, passion."
+    ],
+    "key_works": [
+      "camus-myth-sisyphus",
+      "camus-stranger"
+    ]
+  },
+  {
+    "id": "enlightenment",
+    "name": "Enlightenment",
+    "start": 1680,
+    "end": 1800,
+    "summary": "Reason, science and criticism of religion and authority.",
+    "key_ideas": [
+      "Reason as the judge of tradition.",
+      "Progress through knowledge."
+    ],
+    "key_works": [
+      "voltaire-three-impostors",
+      "rousseau-confessions"
+    ]
+  },
+  {
+    "id": "existentialism",
+    "name": "Existentialism",
+    "start": 1843,
+    "end": 1970,
+    "summary": "Philosophy that starts from concrete existence: freedom, anxiety, choice and meaning without guarantees.",
+    "key_ideas": [
+      "Existence precedes essence.",
+      "Anxiety and authenticity."
+    ],
+    "key_works": [
+      "kierkegaard-fear-trembling",
+      "sartre-being-nothingness",
+      "shestov-dostoevsky-nietzsche"
+    ]
+  },
+  {
+    "id": "german-idealism",
+    "name": "German Idealism",
+    "start": 1781,
+    "end": 1840,
+    "summary": "From Kant to Hegel: reality as structured by mind or Spirit.",
+    "key_ideas": [
+      "History as rational process."
+    ],
+    "key_works": [
+      "hegel-phenomenology"
+    ]
+  },
+  {
+    "id": "left-hegelianism",
+    "name": "Left Hegelianism",
+    "start": 1835,
+    "end": 1848,
+    "summary": "Young Hegelians who turned Hegel's dialectic against religion and the state.",
+    "key_ideas": [
+      "Religion as alienation.",
+      "Philosophy must change the world."
+    ],
+    "key_works": [
+      "feuerbach-essence-christianity",
+      "stirner-ego",
+      "marx-manifesto"
+    ]
+  },
+  {
+    "id": "petrashevsky-circle",
+    "name": "Petrashevsky Circle",
+    "start": 1845,
+    "end": 1849,
+    "summary": "A St Petersburg discussion group around Mikhail Petrashevsky that read Fourier and other socialists. Its members, Dostoevsky among them, were arrested in 1849 and sentenced to a mock execution.",
+    "key_ideas": [
+      "Fourierist socialism for Russia.",
+      "Abolition of serfdom and censorship."
+    ],
+    "key_works": [
+      "fourier-nouveau-monde",
+      "belinsky-letter-to-gogol"
+    ]
+  },
+  {
+    "id": "phenomenology",
+    "name": "Phenomenology",
+    "start": 1900,
+    "end": 1960,
+    "summary": "The study of experience as it is lived and given to consciousness.",
+    "key_ideas": [
+      "Intentionality.",
+      "Back to the things themselves."
+    ],
+    "key_works": [
+      "heidegger-being-time"
+    ]
+  },
+  {
+    "id": "pochvennichestvo",
+    "name": "Pochvennichestvo (\"return to the soil\")",
+    "start": 1860,
+    "end": 1865,
+    "summary": "Movement of Dostoevsky, his brother Mikhail and Apollon Grigoryev, through their journals Vremya and Epokha, calling the educated class back to the Russian people and Orthodoxy.",
+    "key_ideas": [
+      "Reconcile the intelligentsia with the people.",
+      "Russia's own path, not Western rationalism."
+    ],
+    "key_works": [
+      "dostoevsky-winter-notes"
+    ]
+  },
+  {
+    "id": "revolutionary-populism",
+    "name": "Russian revolutionary populism",
+    "start": 1860,
+    "end": 1881,
+    "summary": "From Nechaev's conspiracies to Narodnaya Volya, which assassinated Alexander II in 1881.",
+    "key_ideas": [
+      "Revolution through the peasants.",
+      "Conspiracy and terror as means."
+    ],
+    "key_works": [
+      "nechaev-catechism"
+    ]
+  },
+  {
+    "id": "romanticism",
+    "name": "Sturm und Drang and Romanticism",
+    "start": 1767,
+    "end": 1850,
+    "summary": "German revolt of feeling, genius and freedom against Enlightenment rationalism.",
+    "key_ideas": [
+      "The noble, suffering soul.",
+      "Freedom and brotherhood."
+    ],
+    "key_works": [
+      "schiller-robbers",
+      "schiller-ode-to-joy",
+      "goethe-faust"
+    ]
+  },
+  {
+    "id": "russian-nihilism",
+    "name": "Russian nihilism",
+    "start": 1855,
+    "end": 1881,
+    "summary": "The 1860s generation's rejection of tradition, religion and art in favor of science, utility and rational egoism.",
+    "key_ideas": [
+      "Accept nothing on authority.",
+      "Rational egoism.",
+      "Materialism and natural science."
+    ],
+    "key_works": [
+      "turgenev-fathers-sons",
+      "pisarev-bazarov",
+      "chernyshevsky-what-is-to-be-done",
+      "buchner-force-matter"
+    ]
+  },
+  {
+    "id": "stoicism",
+    "name": "Stoicism",
+    "start": -300,
+    "end": 200,
+    "summary": "Hellenistic and Roman philosophy of virtue as living according to reason and nature.",
+    "key_ideas": [
+      "Distinguish what is in our power from what is not.",
+      "Virtue is the only good."
+    ],
+    "key_works": [
+      "marcus-meditations"
+    ]
+  },
+  {
+    "id": "utopian-socialism",
+    "name": "Utopian socialism (Fourierism)",
+    "start": 1808,
+    "end": 1860,
+    "summary": "Plans for a just society built by design and example rather than class struggle: Fourier's phalansteries, Saint-Simon's technocracy, Owen's cooperatives. Dominant among Russian radicals of the 1840s.",
+    "key_ideas": [
+      "Society can be rationally designed for harmony.",
+      "Communal living in phalansteries.",
+      "Liberating the passions instead of repressing them."
+    ],
+    "key_works": [
+      "fourier-four-movements",
+      "fourier-nouveau-monde",
+      "chernyshevsky-what-is-to-be-done"
+    ]
+  }
+]

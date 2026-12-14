@@ -1,0 +1,2062 @@
+[
+  {
+    "id": "anna-karenina--khomyakov--references",
+    "from": "tolstoy-anna-karenina",
+    "to": "khomyakov",
+    "type": "references",
+    "locator": "Part VIII, ch. 9",
+    "claim": "On his brother's advice Levin reads the second volume of Khomyakov's theology and is struck by its idea that divine truth is given to the Church, a community bound by love, not to the individual.",
+    "sources": [
+      {
+        "source": "text-tolstoy-anna-karenina",
+        "locator": "Part VIII, ch. 9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "anna-karenina--world-will--references",
+    "from": "tolstoy-anna-karenina",
+    "to": "schopenhauer-world-will",
+    "type": "references",
+    "locator": "Part VIII, ch. 9",
+    "claim": "Looking for faith, Levin rereads the idealist philosophers. Reading Schopenhauer he puts \"love\" where Schopenhauer has \"will\", and the idea holds him for a couple of days before it falls away.",
+    "sources": [
+      {
+        "source": "text-tolstoy-anna-karenina",
+        "locator": "Part VIII, ch. 9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "anthropological-principle--essence-christianity--influenced",
+    "from": "chernyshevsky-anthropological-principle",
+    "to": "feuerbach-essence-christianity",
+    "type": "influenced_by",
+    "claim": "The \"anthropological principle\" is Feuerbach's.",
+    "sources": [
+      {
+        "source": "brit-chernyshevsky"
+      },
+      {
+        "source": "sep-feuerbach"
+      },
+      {
+        "source": "wiki-chernyshevsky"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "antichrist--dostoevsky--references",
+    "from": "nietzsche-antichrist",
+    "to": "dostoevsky",
+    "type": "references",
+    "locator": "§31",
+    "claim": "Nietzsche wishes a Dostoevsky had lived near Jesus: someone able to feel the charm of a figure mixing the sublime, the sick and the childlike.",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§31"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "antichrist--renan--references",
+    "from": "nietzsche-antichrist",
+    "to": "renan",
+    "type": "references",
+    "locator": "§29 (also §§17, 31, 32)",
+    "claim": "Nietzsche mocks Renan for explaining Jesus with the ideas of the genius and the hero, which he calls the least fitting concepts possible.",
+    "sources": [
+      {
+        "source": "text-nietzsche-antichrist",
+        "locator": "§29 (also §§17, 31, 32)"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "id": "bakhtin-problems--dostoevsky--references",
+    "from": "bakhtin-problems",
+    "to": "dostoevsky",
+    "type": "references",
+    "locator": "Throughout",
+    "claim": "Defines Dostoevsky's novels as polyphonic: the author does not overrule his characters' voices.",
+    "sources": [
+      {
+        "source": "text-bakhtin-problems",
+        "locator": "Throughout"
+      },
+      {
+        "source": "wiki-bakhtin"
+      }
+    ]
+  },
+  {
+    "id": "bazarov--fathers-sons--responds",
+    "from": "pisarev-bazarov",
+    "to": "turgenev-fathers-sons",
+    "type": "responds_to",
+    "claim": "Pisarev embraced Bazarov as the hero of the new generation.",
+    "sources": [
+      {
+        "source": "text-pisarev-bazarov",
+        "locator": "Throughout"
+      },
+      {
+        "source": "brit-nihilism"
+      },
+      {
+        "source": "wiki-pisarev"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "locator": "Throughout"
+  },
+  {
+    "id": "being-nothingness--being-time--influenced",
+    "from": "sartre-being-nothingness",
+    "to": "heidegger-being-time",
+    "type": "influenced_by",
+    "claim": "Sartre's ontology is built in dialogue with Heidegger and Husserl.",
+    "sources": [
+      {
+        "source": "sep-sartre"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "being-time--kierkegaard--influenced",
+    "from": "heidegger-being-time",
+    "to": "kierkegaard",
+    "type": "influenced_by",
+    "locator": "§40, note",
+    "claim": "Heidegger credits Kierkegaard with going furthest in analyzing anxiety.",
+    "sources": [
+      {
+        "source": "text-heidegger-being-time",
+        "locator": "§40, note"
+      },
+      {
+        "source": "sep-heidegger"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "id": "berdyaev-dostoevsky--demons--references",
+    "from": "berdyaev-dostoevsky",
+    "to": "dostoevsky-demons",
+    "type": "references",
+    "locator": "Throughout",
+    "claim": "Kirillov and Stavrogin as the man-god and the exhaustion of freedom without God.",
+    "sources": [
+      {
+        "source": "text-berdyaev-dostoevsky",
+        "locator": "Throughout"
+      },
+      {
+        "source": "wiki-berdyaev"
+      }
+    ]
+  },
+  {
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "id": "berdyaev-dostoevsky--dostoevsky--references",
+    "from": "berdyaev-dostoevsky",
+    "to": "dostoevsky",
+    "type": "references",
+    "locator": "Throughout",
+    "claim": "A book-length philosophical interpretation of Dostoevsky's ideas of freedom and evil.",
+    "sources": [
+      {
+        "source": "text-berdyaev-dostoevsky",
+        "locator": "Throughout"
+      },
+      {
+        "source": "wiki-berdyaev"
+      }
+    ]
+  },
+  {
+    "id": "bge--kant--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "kant",
+    "type": "references",
+    "locator": "Ch. I, §5",
+    "claim": "Kant's route to the categorical imperative is Nietzsche's example of a philosopher dressing up a prejudice as a dialectical result.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. I, §5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--spinoza--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "spinoza",
+    "type": "references",
+    "locator": "Ch. I, §5",
+    "claim": "Spinoza's geometrical method is Nietzsche's second example: a philosophy clad in mathematical armour to keep attackers away.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. I, §5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--wagner--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "wagner",
+    "type": "references",
+    "locator": "Foreword to Richard Wagner",
+    "claim": "The book opens with a foreword addressed to Wagner, which places it in conversation with his essay on Beethoven.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "Foreword to Richard Wagner"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "birth-tragedy--world-will--references",
+    "from": "nietzsche-birth-tragedy",
+    "to": "schopenhauer-world-will",
+    "type": "references",
+    "locator": "§1",
+    "claim": "Draws on Schopenhauer's veil of Maya and principium individuationis to describe the Apollonian.",
+    "sources": [
+      {
+        "source": "text-nietzsche-birth-tragedy",
+        "locator": "§1"
+      },
+      {
+        "source": "sep-nietzsche"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "christian-metaphysics--augustine--references",
+    "from": "camus-christian-metaphysics",
+    "to": "augustine",
+    "type": "references",
+    "locator": "Throughout",
+    "claim": "Augustine is the thesis's other subject: where Neoplatonism and Christian faith are fused.",
+    "sources": [
+      {
+        "source": "text-camus-christian-metaphysics",
+        "locator": "Throughout"
+      },
+      {
+        "source": "sep-camus"
+      },
+      {
+        "source": "wiki-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "christian-metaphysics--plotinus--references",
+    "from": "camus-christian-metaphysics",
+    "to": "plotinus",
+    "type": "references",
+    "locator": "Throughout",
+    "claim": "Plotinus is one of the thesis's two subjects: the Greek metaphysics that Christianity took over.",
+    "sources": [
+      {
+        "source": "text-camus-christian-metaphysics",
+        "locator": "Throughout"
+      },
+      {
+        "source": "sep-camus"
+      },
+      {
+        "source": "wiki-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "concept-irony--socrates--references",
+    "from": "kierkegaard-concept-irony",
+    "to": "socrates",
+    "type": "references",
+    "locator": "Throughout",
+    "claim": "Socrates is the dissertation's subject: irony as he practised it.",
+    "sources": [
+      {
+        "source": "sep-kierkegaard"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "confession--socrates--references",
+    "from": "tolstoy-confession",
+    "to": "socrates",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy quotes Socrates preparing to die, that we near the truth only as we move away from life, among the sages (with Solomon, Schopenhauer and the Buddha) who judged life an evil.",
+    "sources": [
+      {
+        "source": "text-tolstoy-confession",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "confession--world-will--references",
+    "from": "tolstoy-confession",
+    "to": "schopenhauer-world-will",
+    "type": "references",
+    "locator": "ch. 6",
+    "claim": "Tolstoy quotes Schopenhauer alongside Solomon, Socrates and the Buddha as sages who concluded life is evil.",
+    "sources": [
+      {
+        "source": "text-tolstoy-confession",
+        "locator": "ch. 6"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "crime-punishment--napoleon3-julius-caesar--alludes",
+    "from": "dostoevsky-crime-punishment",
+    "to": "napoleon3-julius-caesar",
+    "type": "alludes_to",
+    "locator": "Part III, ch. 5 (Raskolnikov's article \"On Crime\")",
+    "claim": "Raskolnikov's extraordinary-man theory echoes the 1865 preface in which Napoleon III argued that providential great men stand above common law.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part III, ch. 5 (Raskolnikov's article \"On Crime\")"
+      },
+      {
+        "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "crime-punishment--nihilism--embodies",
+    "from": "dostoevsky-crime-punishment",
+    "to": "russian-nihilism",
+    "type": "embodies",
+    "locator": "Part I, ch. 6",
+    "claim": "In a tavern, Raskolnikov overhears a student argue the utilitarian sum: kill one useless old woman to save a hundred lives.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part I, ch. 6"
+      },
+      {
+        "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "crime-punishment--socialism--references",
+    "from": "dostoevsky-crime-punishment",
+    "to": "utopian-socialism",
+    "type": "references",
+    "locator": "Part III, ch. 5",
+    "claim": "Razumikhin mocks the socialists who think crime will disappear once society is properly organized into a phalanstery.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part III, ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "crime-punishment--what-is-to-be-done--parodies",
+    "from": "dostoevsky-crime-punishment",
+    "to": "chernyshevsky-what-is-to-be-done",
+    "type": "parodies",
+    "locator": "Part V, ch. 1",
+    "claim": "Lebezyatnikov, with his plans for communes and rational marriage, is a parody of Chernyshevsky's \"new people\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part V, ch. 1"
+      },
+      {
+        "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--catechism--alludes",
+    "from": "dostoevsky-demons",
+    "to": "nechaev-catechism",
+    "type": "alludes_to",
+    "claim": "Pyotr's methods (binding the cell together through shared crime, using liberals as tools) mirror the Catechism of a Revolutionary, published during the 1871 Nechaev trial while Dostoevsky was writing.",
+    "sources": [
+      {
+        "source": "frank-miraculous"
+      },
+      {
+        "source": "wiki-catechism"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--demons--epigraph",
+    "from": "dostoevsky-demons",
+    "to": "pushkin-demons",
+    "type": "epigraph",
+    "locator": "Epigraph",
+    "claim": "The first epigraph quotes Pushkin's poem \"Demons\", lost travelers whirled about by devils.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Epigraph"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--fathers-sons--alludes",
+    "from": "dostoevsky-demons",
+    "to": "turgenev-fathers-sons",
+    "type": "alludes_to",
+    "claim": "The novel re-stages Turgenev's generational conflict: the liberal father Stepan Trofimovich and his nihilist son Pyotr, with the fathers blamed for the sons.",
+    "sources": [
+      {
+        "source": "frank-miraculous"
+      },
+      {
+        "source": "wiki-demons"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--granovsky--character",
+    "from": "dostoevsky-demons",
+    "to": "granovsky",
+    "type": "character_modeled_on",
+    "locator": "Part I, ch. 1",
+    "claim": "Stepan Trofimovich Verkhovensky, the idealist liberal of the 1840s, is modeled largely on the historian Timofey Granovsky.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 1"
+      },
+      {
+        "source": "frank-miraculous"
+      },
+      {
+        "source": "wiki-demons"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--nechaev--character",
+    "from": "dostoevsky-demons",
+    "to": "nechaev",
+    "type": "character_modeled_on",
+    "locator": "Part III (Shatov's murder)",
+    "claim": "Pyotr Verkhovensky is drawn from Sergey Nechaev, and the murder of Shatov by the \"fivesome\" follows the 1869 murder of the student Ivanov by Nechaev's cell.",
+    "sources": [
+      {
+        "source": "letter-katkov-1870",
+        "locator": "8 (20) Oct 1870"
+      },
+      {
+        "source": "frank-miraculous"
+      },
+      {
+        "source": "wiki-demons"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--nihilism--embodies",
+    "from": "dostoevsky-demons",
+    "to": "russian-nihilism",
+    "type": "embodies",
+    "locator": "Part II, ch. 7 (\"Among Our Own\")",
+    "claim": "The meeting at Virginsky's puts the whole spectrum of 1860s radicalism in one room.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 7 (\"Among Our Own\")"
+      },
+      {
+        "source": "letter-maikov-1870",
+        "locator": "9 (21) Oct 1870"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--nouveau-monde--alludes",
+    "from": "dostoevsky-demons",
+    "to": "fourier-nouveau-monde",
+    "type": "alludes_to",
+    "locator": "Part II, ch. 7 (\"Among Our Own\")",
+    "claim": "Shigalyov's system for organizing the future society, which begins in unlimited freedom and ends in unlimited despotism, is Dostoevsky's reductio of phalanstery-style social design.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 7 (\"Among Our Own\")"
+      },
+      {
+        "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--socialism--embodies",
+    "from": "dostoevsky-demons",
+    "to": "utopian-socialism",
+    "type": "embodies",
+    "locator": "Part I, ch. 2, §3 (Stavrogin finds Considérant on Liputin's table)",
+    "claim": "Liputin, of Stepan Trofimovich's provincial circle, is caught with a volume of Considérant and called a Fourierist: 1840s utopian socialism surviving as small-town radicalism.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 2, §3"
+      },
+      {
+        "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--turgenev--parodies",
+    "from": "dostoevsky-demons",
+    "to": "turgenev",
+    "type": "parodies",
+    "locator": "Part III, ch. 1 (the fête: Karmazinov reads \"Merci\")",
+    "claim": "The vain, fawning \"great writer\" Karmazinov is a caricature of Turgenev, down to his farewell reading.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part III, ch. 1 (the fête: Karmazinov reads \"Merci\")"
+      },
+      {
+        "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "dostoevsky-nietzsche--notes-underground--references",
+    "from": "shestov-dostoevsky-nietzsche",
+    "to": "dostoevsky-notes-underground",
+    "type": "references",
+    "claim": "Treats Notes from Underground as the turning point of Dostoevsky's thought.",
+    "sources": [
+      {
+        "source": "text-shestov-dostoevsky-nietzsche",
+        "locator": "Throughout"
+      },
+      {
+        "source": "sep-existentialism"
+      },
+      {
+        "source": "wiki-shestov"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "locator": "Throughout"
+  },
+  {
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "id": "dostoevsky-parricide--karamazov--references",
+    "from": "freud-dostoevsky-parricide",
+    "to": "dostoevsky-karamazov",
+    "type": "references",
+    "locator": "Throughout",
+    "claim": "Reads the Karamazov murder, with Oedipus Rex and Hamlet, as a story of parricide and shared guilt.",
+    "sources": [
+      {
+        "source": "text-freud-dostoevsky-parricide",
+        "locator": "Throughout"
+      },
+      {
+        "source": "wiki-karamazov"
+      }
+    ]
+  },
+  {
+    "id": "duel--fathers-sons--references",
+    "from": "chekhov-duel",
+    "to": "turgenev-fathers-sons",
+    "type": "references",
+    "locator": "ch. 3; ch. 19",
+    "claim": "Bazarov is among the literary types Laevsky blames for his failings, and at the duel Von Koren recalls that \"Bazarov had a duel\" too.",
+    "sources": [
+      {
+        "source": "text-chekhov-duel",
+        "locator": "ch. 3; ch. 19"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "duel--hero--references",
+    "from": "chekhov-duel",
+    "to": "lermontov-hero",
+    "type": "references",
+    "locator": "ch. 3; ch. 19",
+    "claim": "Von Koren mocks Laevsky for calling Onegin, Pechorin, Byron's Cain and Bazarov \"our fathers in flesh and in spirit\". At the duel he asks who remembers the description in Lermontov.",
+    "sources": [
+      {
+        "source": "text-chekhov-duel",
+        "locator": "ch. 3; ch. 19"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ego--essence-christianity--responds",
+    "from": "stirner-ego",
+    "to": "feuerbach-essence-christianity",
+    "type": "responds_to",
+    "claim": "Stirner attacks Feuerbach's \"Man\" as just another spook replacing God.",
+    "sources": [
+      {
+        "source": "text-stirner-ego"
+      },
+      {
+        "source": "sep-stirner"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "essence-christianity--phenomenology--influenced",
+    "from": "feuerbach-essence-christianity",
+    "to": "hegel-phenomenology",
+    "type": "influenced_by",
+    "claim": "Feuerbach turns Hegel's Spirit back into human beings.",
+    "sources": [
+      {
+        "source": "text-feuerbach-essence-christianity"
+      },
+      {
+        "source": "sep-feuerbach"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "explication-etranger--stranger--responds",
+    "from": "sartre-explication-etranger",
+    "to": "camus-stranger",
+    "type": "responds_to",
+    "claim": "Sartre's 1943 reading of The Stranger through the Myth.",
+    "sources": [
+      {
+        "source": "text-sartre-explication-etranger",
+        "locator": "Throughout"
+      },
+      {
+        "source": "sep-camus"
+      },
+      {
+        "source": "wiki-stranger"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "locator": "Throughout"
+  },
+  {
+    "id": "fall--divine-comedy--alludes",
+    "from": "camus-fall",
+    "to": "dante-divine-comedy",
+    "type": "alludes_to",
+    "locator": "Opening chapter (Amsterdam's canals as the circles of hell)",
+    "claim": "Clamence likens Amsterdam's concentric canals to the circles of hell and places himself in the last one; critics read the whole confession as a descent like Dante's.",
+    "sources": [
+      {
+        "source": "text-camus-fall",
+        "locator": "Opening chapter"
+      },
+      {
+        "source": "wiki-fall"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "fall--hero--epigraph",
+    "from": "camus-fall",
+    "to": "lermontov-hero",
+    "type": "epigraph",
+    "locator": "Epigraph",
+    "claim": "Quotes Lermontov's preface: the hero is a portrait made of a whole generation's vices.",
+    "sources": [
+      {
+        "source": "text-camus-fall",
+        "locator": "Epigraph"
+      },
+      {
+        "source": "wiki-hero"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "fathers-sons--force-matter--references",
+    "from": "turgenev-fathers-sons",
+    "to": "buchner-force-matter",
+    "type": "references",
+    "locator": "ch. 10",
+    "claim": "Bazarov, having seen Nikolai Petrovich reading Pushkin, tells Arkady to give him Büchner instead; the text calls the book \"Stoff und Kraft\" (Büchner's title is Kraft und Stoff).",
+    "sources": [
+      {
+        "source": "text-turgenev-fathers-sons",
+        "locator": "ch. 10"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "fathers-sons--nihilism--embodies",
+    "from": "turgenev-fathers-sons",
+    "to": "russian-nihilism",
+    "type": "embodies",
+    "locator": "ch. 5",
+    "claim": "Arkady defines a nihilist as one who bows to no authority and takes no principle on faith; Bazarov lives it.",
+    "sources": [
+      {
+        "source": "text-turgenev-fathers-sons",
+        "locator": "ch. 5"
+      },
+      {
+        "source": "brit-nihilism"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "fear-trembling--hegel--responds",
+    "from": "kierkegaard-fear-trembling",
+    "to": "hegel",
+    "type": "responds_to",
+    "locator": "Preface; \"Preliminary Expectoration\"",
+    "claim": "Mocks the Hegelian claim to \"go further\" than faith.",
+    "sources": [
+      {
+        "source": "text-kierkegaard-fear-trembling",
+        "locator": "Preface; \"Preliminary Expectoration\""
+      },
+      {
+        "source": "sep-kierkegaard"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "genealogy--ree-origin--references",
+    "from": "nietzsche-genealogy",
+    "to": "ree-origin-moral",
+    "type": "references",
+    "locator": "Preface, §4",
+    "claim": "Nietzsche says his first impulse to publish on the origin of morality came from Rée's book, which he rejected point by point.",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "Preface, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "idiot--don-quixote--influenced",
+    "from": "dostoevsky-idiot",
+    "to": "cervantes-don-quixote",
+    "type": "influenced_by",
+    "claim": "Dostoevsky names Don Quixote as the most perfect \"positively beautiful\" figure in Christian literature while planning Myshkin.",
+    "sources": [
+      {
+        "source": "letter-ivanova-1868",
+        "locator": "1 (13) Jan 1868"
+      },
+      {
+        "source": "wiki-idiot"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "id": "idiot--pickwick--influenced",
+    "from": "dostoevsky-idiot",
+    "to": "dickens-pickwick",
+    "type": "influenced_by",
+    "claim": "In the same letter that names Don Quixote, Dostoevsky ranks Mr Pickwick as a weaker but still \"positively good\" figure, made appealing by being comic.",
+    "sources": [
+      {
+        "source": "letter-ivanova-1868",
+        "locator": "1 (13) Jan 1868"
+      },
+      {
+        "source": "frank-miraculous"
+      },
+      {
+        "source": "wiki-idiot"
+      }
+    ]
+  },
+  {
+    "id": "idiot--poor-knight--references",
+    "from": "dostoevsky-idiot",
+    "to": "pushkin-poor-knight",
+    "type": "references",
+    "locator": "Part II, ch. 7",
+    "claim": "Aglaya recites Pushkin's \"Poor Knight\", casting Myshkin as the knight devoted to an ideal.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-idiot",
+        "locator": "Part II, ch. 7"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--diderot--references",
+    "from": "dostoevsky-karamazov",
+    "to": "diderot",
+    "type": "references",
+    "locator": "Book II, ch. 2 (\"The Old Buffoon\")",
+    "claim": "Fyodor Pavlovich tells the anecdote of Diderot visiting Metropolitan Platon and declaring there is no God.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Book II, ch. 2 (\"The Old Buffoon\")"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--faust--alludes",
+    "from": "dostoevsky-karamazov",
+    "to": "goethe-faust",
+    "type": "alludes_to",
+    "locator": "Book XI, ch. 9 (\"The Devil. Ivan Fyodorovich's Nightmare\")",
+    "claim": "Ivan's shabby devil echoes and parodies Goethe's Mephistopheles, the spirit of negation.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Book XI, ch. 9 (\"The Devil. Ivan Fyodorovich's Nightmare\")"
+      },
+      {
+        "source": "frank-mantle"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--ode-to-joy--references",
+    "from": "dostoevsky-karamazov",
+    "to": "schiller-ode-to-joy",
+    "type": "references",
+    "locator": "Book III, ch. 3 (\"The Confession of an Ardent Heart. In Verse\")",
+    "claim": "Dmitri recites Schiller, including \"Ode to Joy\", as he confesses his sensual nature to Alyosha.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Book III, ch. 3 (\"The Confession of an Ardent Heart. In Verse\")"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--robbers--references",
+    "from": "dostoevsky-karamazov",
+    "to": "schiller-robbers",
+    "type": "references",
+    "locator": "Book II, ch. 6 (\"Why Is Such a Man Alive?\")",
+    "claim": "At the elder's cell Fyodor Pavlovich casts Ivan as Karl Moor, Dmitri as Franz Moor and himself as the old Count: the family as Schiller's Robbers.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Book II, ch. 6"
+      },
+      {
+        "source": "frank-mantle"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--socialism--references",
+    "from": "dostoevsky-karamazov",
+    "to": "utopian-socialism",
+    "type": "references",
+    "locator": "Book I, ch. 5 (\"Elders\")",
+    "claim": "The narrator calls socialism the modern form of atheism, a Tower of Babel built without God.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Book I, ch. 5 (\"Elders\")"
+      },
+      {
+        "source": "frank-mantle"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--three-impostors--references",
+    "from": "dostoevsky-karamazov",
+    "to": "voltaire-three-impostors",
+    "type": "references",
+    "locator": "Book V, ch. 3 (\"The Brothers Get Acquainted\")",
+    "claim": "Ivan cites the 18th-century sinner who said that if God did not exist he would have to be invented.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Book V, ch. 3 (\"The Brothers Get Acquainted\")"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--adin-ballou--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "adin-ballou",
+    "type": "references",
+    "locator": "ch. 1",
+    "claim": "Tolstoy describes Adin Ballou's fifty years of writing on non-resistance, his catechism and their correspondence.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--chelcicky--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "chelcicky",
+    "type": "references",
+    "locator": "ch. 1",
+    "claim": "Tolstoy summarises Chelčický's fifteenth-century Net of Faith from secondary accounts, having been unable to obtain the book itself.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kingdom-of-god--garrison-declaration--references",
+    "from": "tolstoy-kingdom-of-god",
+    "to": "garrison-declaration",
+    "type": "references",
+    "locator": "ch. 1",
+    "claim": "Tolstoy prints Garrison's 1838 Declaration, sent to him by Garrison's son, as an early statement of non-resistance that the world had ignored.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kingdom-of-god",
+        "locator": "ch. 1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kreutzer-sonata--schopenhauer--references",
+    "from": "tolstoy-kreutzer-sonata",
+    "to": "schopenhauer",
+    "type": "references",
+    "locator": "ch. 11",
+    "claim": "Pozdnyshev cites \"the Schopenhauers, the Hartmanns, and all the Buddhists\" on Nirvana: right that happiness means annihilating the self, wrong that humanity should seek to destroy itself.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kreutzer-sonata",
+        "locator": "ch. 11"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "letter-to-gogol--selected-passages--responds",
+    "from": "belinsky-letter-to-gogol",
+    "to": "gogol-selected-passages",
+    "type": "responds_to",
+    "claim": "Written as a direct reply to Gogol's Selected Passages.",
+    "sources": [
+      {
+        "source": "text-belinsky-letter-to-gogol",
+        "locator": "Throughout"
+      },
+      {
+        "source": "frank-seeds"
+      },
+      {
+        "source": "wiki-belinsky"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "locator": "Throughout"
+  },
+  {
+    "id": "manifesto--socialism--references",
+    "from": "marx-manifesto",
+    "to": "utopian-socialism",
+    "type": "references",
+    "locator": "Section III.3 (\"Critical-Utopian Socialism and Communism\")",
+    "claim": "Names Saint-Simon, Fourier and Owen as utopians whose followers became reactionary sects.",
+    "sources": [
+      {
+        "source": "text-marx-manifesto",
+        "locator": "Section III.3 (\"Critical-Utopian Socialism and Communism\")"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "myth-sisyphus--being-time--references",
+    "from": "camus-myth-sisyphus",
+    "to": "heidegger-being-time",
+    "type": "references",
+    "locator": "\"An Absurd Reasoning\": Absurd Walls",
+    "claim": "Heidegger's anxiety and care as witnesses to the absurd.",
+    "sources": [
+      {
+        "source": "text-camus-myth-sisyphus",
+        "locator": "\"An Absurd Reasoning\": Absurd Walls"
+      },
+      {
+        "source": "sep-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "myth-sisyphus--castle--references",
+    "from": "camus-myth-sisyphus",
+    "to": "kafka-castle",
+    "type": "references",
+    "locator": "Appendix: \"Hope and the Absurd in the Work of Franz Kafka\"",
+    "claim": "The Castle as an absurd work that finally lets hope back in.",
+    "sources": [
+      {
+        "source": "text-camus-myth-sisyphus",
+        "locator": "Appendix: \"Hope and the Absurd in the Work of Franz Kafka\""
+      },
+      {
+        "source": "wiki-myth"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "myth-sisyphus--demons--references",
+    "from": "camus-myth-sisyphus",
+    "to": "dostoevsky-demons",
+    "type": "references",
+    "locator": "\"Absurd Creation\": Kirillov",
+    "claim": "A full section on Kirillov's logical suicide as the absurd taken to its end.",
+    "sources": [
+      {
+        "source": "text-camus-myth-sisyphus",
+        "locator": "\"Absurd Creation\": Kirillov"
+      },
+      {
+        "source": "sep-camus"
+      },
+      {
+        "source": "wiki-myth"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "myth-sisyphus--husserl--references",
+    "from": "camus-myth-sisyphus",
+    "to": "husserl",
+    "type": "references",
+    "locator": "\"An Absurd Reasoning\": Philosophical Suicide",
+    "claim": "Phenomenology begins in absurd description but ends in eternal essences.",
+    "sources": [
+      {
+        "source": "text-camus-myth-sisyphus",
+        "locator": "\"An Absurd Reasoning\": Philosophical Suicide"
+      },
+      {
+        "source": "sep-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "myth-sisyphus--jaspers--references",
+    "from": "camus-myth-sisyphus",
+    "to": "jaspers",
+    "type": "references",
+    "locator": "\"An Absurd Reasoning\": Philosophical Suicide",
+    "claim": "Jaspers finds transcendence in the failure of reason.",
+    "sources": [
+      {
+        "source": "text-camus-myth-sisyphus",
+        "locator": "\"An Absurd Reasoning\": Philosophical Suicide"
+      },
+      {
+        "source": "sep-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "myth-sisyphus--karamazov--references",
+    "from": "camus-myth-sisyphus",
+    "to": "dostoevsky-karamazov",
+    "type": "references",
+    "locator": "\"The Absurd Man\"; \"Absurd Creation\": Kirillov",
+    "claim": "Ivan's \"everything is permitted\" is read as the absurd man's premise, not a license.",
+    "sources": [
+      {
+        "source": "text-camus-myth-sisyphus",
+        "locator": "\"The Absurd Man\"; \"Absurd Creation\": Kirillov"
+      },
+      {
+        "source": "wiki-myth"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "myth-sisyphus--kierkegaard--references",
+    "from": "camus-myth-sisyphus",
+    "to": "kierkegaard",
+    "type": "references",
+    "locator": "\"An Absurd Reasoning\": Philosophical Suicide",
+    "claim": "Kierkegaard's leap of faith is Camus' main example of philosophical suicide.",
+    "sources": [
+      {
+        "source": "text-camus-myth-sisyphus",
+        "locator": "\"An Absurd Reasoning\": Philosophical Suicide"
+      },
+      {
+        "source": "sep-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "myth-sisyphus--shestov--references",
+    "from": "camus-myth-sisyphus",
+    "to": "shestov",
+    "type": "references",
+    "locator": "\"An Absurd Reasoning\": Philosophical Suicide",
+    "claim": "Shestov sees the absurd clearly and then leaps to God.",
+    "sources": [
+      {
+        "source": "text-camus-myth-sisyphus",
+        "locator": "\"An Absurd Reasoning\": Philosophical Suicide"
+      },
+      {
+        "source": "sep-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "myth-sisyphus--trial--references",
+    "from": "camus-myth-sisyphus",
+    "to": "kafka-trial",
+    "type": "references",
+    "locator": "Appendix: \"Hope and the Absurd in the Work of Franz Kafka\"",
+    "claim": "The Trial as a novel of the absurd.",
+    "sources": [
+      {
+        "source": "text-camus-myth-sisyphus",
+        "locator": "Appendix: \"Hope and the Absurd in the Work of Franz Kafka\""
+      },
+      {
+        "source": "wiki-myth"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "notes-underground--anthropological-principle--responds",
+    "from": "dostoevsky-notes-underground",
+    "to": "chernyshevsky-anthropological-principle",
+    "type": "responds_to",
+    "locator": "Part I, ch. 7",
+    "claim": "Attacks the theory that people always act from their own rational advantage: humans will choose harm to prove they are not piano keys.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-notes-underground",
+        "locator": "Part I, ch. 7"
+      },
+      {
+        "source": "frank-stir"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "notes-underground--confessions--references",
+    "from": "dostoevsky-notes-underground",
+    "to": "rousseau-confessions",
+    "type": "references",
+    "locator": "Part I, ch. 11",
+    "claim": "The narrator notes, citing Heine, that Rousseau lied about himself in his Confessions out of vanity.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-notes-underground",
+        "locator": "Part I, ch. 11"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "notes-underground--heine--references",
+    "from": "dostoevsky-notes-underground",
+    "to": "heine",
+    "type": "references",
+    "locator": "Part I, ch. 11",
+    "claim": "Cites Heine's claim that a truthful autobiography is almost impossible.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-notes-underground",
+        "locator": "Part I, ch. 11"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "notes-underground--what-is-to-be-done--responds",
+    "from": "dostoevsky-notes-underground",
+    "to": "chernyshevsky-what-is-to-be-done",
+    "type": "responds_to",
+    "locator": "Part I, ch. 7–10",
+    "claim": "The Crystal Palace that the Underground Man refuses to live in is the glass-and-iron utopia of Vera Pavlovna's Fourth Dream.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-notes-underground",
+        "locator": "Part I, ch. 7–10"
+      },
+      {
+        "source": "frank-stir"
+      },
+      {
+        "source": "wiki-notes-underground"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "phenomenology--antigone--references",
+    "from": "hegel-phenomenology",
+    "to": "sophocles-antigone",
+    "type": "references",
+    "locator": "ch. V, C (law-testing reason); ch. VI, A (the ethical world)",
+    "claim": "Hegel quotes Antigone on the unwritten law of the gods, then reads her deliberate crime as the clash of divine and human law in the Greek ethical world.",
+    "sources": [
+      {
+        "source": "text-hegel-phenomenology",
+        "locator": "ch. V, C; ch. VI, A"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "phenomenology--stoicism--references",
+    "from": "hegel-phenomenology",
+    "to": "stoicism",
+    "type": "references",
+    "locator": "ch. IV, B",
+    "claim": "Stoicism is the first shape of a self-consciousness that finds freedom in thought alone, followed by Scepticism and the Unhappy Consciousness.",
+    "sources": [
+      {
+        "source": "text-hegel-phenomenology",
+        "locator": "ch. IV, B"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "plague--serious-reflections--epigraph",
+    "from": "camus-plague",
+    "to": "defoe-serious-reflections",
+    "type": "epigraph",
+    "locator": "Epigraph",
+    "claim": "The epigraph comes from Defoe: it is as reasonable to represent one kind of imprisonment by another as anything that exists by what does not.",
+    "sources": [
+      {
+        "source": "text-camus-plague",
+        "locator": "Epigraph"
+      },
+      {
+        "source": "frwiki-la-peste"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "poor-folk--overcoat--responds",
+    "from": "dostoevsky-poor-folk",
+    "to": "gogol-overcoat",
+    "type": "responds_to",
+    "locator": "Letters of July 1st–8th (Varvara sends the story; Devushkin replies on July 8th)",
+    "claim": "Devushkin reads \"The Overcoat\" and is wounded by it: he sees himself mocked in Akaky Akakievich. Dostoevsky answers Gogol by giving the poor clerk a voice.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-poor-folk",
+        "locator": "letters of July 1st–8th"
+      },
+      {
+        "source": "frank-seeds"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "poor-folk--stationmaster--references",
+    "from": "dostoevsky-poor-folk",
+    "to": "pushkin-stationmaster",
+    "type": "references",
+    "locator": "Letter of July 1st",
+    "claim": "Devushkin praises \"The Stationmaster\" as a true story about people like him.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-poor-folk",
+        "locator": "letter of July 1st"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "possessed--demons--adapts",
+    "from": "camus-possessed",
+    "to": "dostoevsky-demons",
+    "type": "adapts",
+    "claim": "Camus' stage adaptation of Demons, which he directed in Paris in 1959.",
+    "sources": [
+      {
+        "source": "sep-camus"
+      },
+      {
+        "source": "wiki-demons"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--demons--references",
+    "from": "camus-rebel",
+    "to": "dostoevsky-demons",
+    "type": "references",
+    "locator": "Part III, \"Individual Terrorism\"; passage to confirm",
+    "claim": "The Russian terrorists are read through Dostoevsky's \"possessed\", and Shigalyov's system foreshadows state terror.",
+    "sources": [
+      {
+        "source": "text-camus-rebel"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--ego--references",
+    "from": "camus-rebel",
+    "to": "stirner-ego",
+    "type": "references",
+    "locator": "Part II, \"Absolute Affirmation\"",
+    "claim": "Stirner as the endpoint of the individual against everything.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part II, \"Absolute Affirmation\""
+      },
+      {
+        "source": "wiki-stirner"
+      },
+      {
+        "source": "frwiki-homme-revolte"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--epicurus--references",
+    "from": "camus-rebel",
+    "to": "epicurus",
+    "type": "references",
+    "locator": "Part II, \"The Sons of Cain\"",
+    "claim": "Epicurus opens Camus's history of metaphysical rebellion: a refusal of the gods that still seeks calm rather than revolt.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part II, \"The Sons of Cain\""
+      },
+      {
+        "source": "frwiki-homme-revolte"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--karamazov--references",
+    "from": "camus-rebel",
+    "to": "dostoevsky-karamazov",
+    "type": "references",
+    "locator": "Part II, \"The Rejection of Salvation\"",
+    "claim": "Ivan Karamazov's refusal of a salvation bought with children's suffering is the core of metaphysical rebellion.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part II, \"The Rejection of Salvation\""
+      },
+      {
+        "source": "sep-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--lautreamont--references",
+    "from": "camus-rebel",
+    "to": "lautreamont",
+    "type": "references",
+    "locator": "Part II, \"The Poetry of Revolt\": Lautréamont and Banality",
+    "claim": "Lautréamont's Maldoror as rebellion that swings from total revolt to conformity.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part II, \"The Poetry of Revolt\""
+      },
+      {
+        "source": "frwiki-homme-revolte"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--lucretius--references",
+    "from": "camus-rebel",
+    "to": "lucretius",
+    "type": "references",
+    "locator": "Part II, \"The Sons of Cain\"",
+    "claim": "Lucretius pushes Epicurus's indifference toward open accusation of the gods.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part II, \"The Sons of Cain\""
+      },
+      {
+        "source": "frwiki-homme-revolte"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--manifesto--references",
+    "from": "camus-rebel",
+    "to": "marx-manifesto",
+    "type": "references",
+    "locator": "Part III, \"State Terrorism and Rational Terror\"",
+    "claim": "Marx's prophecy and its use to justify revolutionary terror.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part III, \"State Terrorism and Rational Terror\""
+      },
+      {
+        "source": "sep-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--nechaev--references",
+    "from": "camus-rebel",
+    "to": "nechaev",
+    "type": "references",
+    "locator": "Part III, \"Individual Terrorism\": Three of the Possessed",
+    "claim": "Pisarev, Bakunin and Nechaev as the Russian path from nihilism to terror.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part III, \"Individual Terrorism\": Three of the Possessed"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--nietzsche--references",
+    "from": "camus-rebel",
+    "to": "nietzsche",
+    "type": "references",
+    "locator": "Part II, \"Absolute Affirmation\": Nietzsche and Nihilism",
+    "claim": "Nietzsche as the thinker who made nihilism conscious and tried to overcome it.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part II, \"Absolute Affirmation\": Nietzsche and Nihilism"
+      },
+      {
+        "source": "sep-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--phenomenology--references",
+    "from": "camus-rebel",
+    "to": "hegel-phenomenology",
+    "type": "references",
+    "locator": "Part III, \"The Deicides\"",
+    "claim": "The master–slave dialectic as a source of the 20th century's justification of terror.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part III, \"The Deicides\""
+      },
+      {
+        "source": "sep-camus"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--pisarev--references",
+    "from": "camus-rebel",
+    "to": "pisarev",
+    "type": "references",
+    "locator": "Part III, \"Individual Terrorism\": Three of the Possessed",
+    "claim": "Pisarev's nihilism as the first of \"three possessed\".",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part III, \"Individual Terrorism\": Three of the Possessed"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--rimbaud--references",
+    "from": "camus-rebel",
+    "to": "rimbaud",
+    "type": "references",
+    "locator": "Part II, \"The Poetry of Revolt\": Surrealism and Revolution",
+    "claim": "Rimbaud, poet of revolt who renounced poetry, set against the Surrealists who made him their saint.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part II, \"The Poetry of Revolt\""
+      },
+      {
+        "source": "frwiki-homme-revolte"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--sade--references",
+    "from": "camus-rebel",
+    "to": "sade",
+    "type": "references",
+    "locator": "Part II, \"A Man of Letters\"",
+    "claim": "Sade as the first coherent metaphysical rebel.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part II, \"A Man of Letters\""
+      },
+      {
+        "source": "sep-camus"
+      },
+      {
+        "source": "wiki-sade"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--saint-just--references",
+    "from": "camus-rebel",
+    "to": "saint-just",
+    "type": "references",
+    "locator": "Part III, \"The Regicides\"",
+    "claim": "Saint-Just's case against Louis XVI, and the Republic of Virtue he helped enforce, as the turn from rebellion to terror.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part III, \"The Regicides\""
+      },
+      {
+        "source": "frwiki-homme-revolte"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "rebel--social-contract--references",
+    "from": "camus-rebel",
+    "to": "rousseau-social-contract",
+    "type": "references",
+    "locator": "Part III, \"The Regicides\": The New Gospel",
+    "claim": "Camus reads the Social Contract as the new gospel of the Revolution: the general will takes the place of God.",
+    "sources": [
+      {
+        "source": "text-camus-rebel",
+        "locator": "Part III, \"The Regicides\""
+      },
+      {
+        "source": "frwiki-homme-revolte"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "reply-camus--rebel--responds",
+    "from": "sartre-reply-camus",
+    "to": "camus-rebel",
+    "type": "responds_to",
+    "claim": "Sartre's public break with Camus over The Rebel.",
+    "sources": [
+      {
+        "source": "text-sartre-reply-camus",
+        "locator": "Throughout"
+      },
+      {
+        "source": "sep-camus"
+      },
+      {
+        "source": "wiki-rebel"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "locator": "Throughout"
+  },
+  {
+    "id": "seagull--hamlet--references",
+    "from": "chekhov-seagull",
+    "to": "shakespeare-hamlet",
+    "type": "references",
+    "locator": "Act I; Act II",
+    "claim": "Before Treplev's play Arkadina quotes Gertrude's lines from the closet scene. In Act II Treplev mocks Trigorin as \"another Hamlet\" with a book: \"Words, words, words.\"",
+    "sources": [
+      {
+        "source": "text-chekhov-seagull",
+        "locator": "Act I; Act II"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "seagull--on-the-water--references",
+    "from": "chekhov-seagull",
+    "to": "maupassant-on-the-water",
+    "type": "references",
+    "locator": "Act II",
+    "claim": "Arkadina reads from Maupassant's On the Water and dismisses the rest as neither true nor interesting.",
+    "sources": [
+      {
+        "source": "text-chekhov-seagull",
+        "locator": "Act II"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--dostoevsky--references",
+    "from": "nietzsche-twilight",
+    "to": "dostoevsky",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §45",
+    "claim": "Calls Dostoevsky the only psychologist from whom he had anything to learn.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §45"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "twilight--heraclitus--references",
+    "from": "nietzsche-twilight",
+    "to": "heraclitus",
+    "type": "references",
+    "locator": "\"Reason\" in Philosophy, §2",
+    "claim": "Nietzsche exempts Heraclitus, with reverence, from his charge that philosophers despise the senses, and agrees with him that Being is an empty fiction.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Reason\" in Philosophy, §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "added_by": "claude",
+    "added_at": "2026-12-14",
+    "id": "twilight--notes-underground--influenced",
+    "from": "nietzsche-twilight",
+    "to": "dostoevsky-notes-underground",
+    "type": "influenced_by",
+    "claim": "Nietzsche discovered Dostoevsky in early 1887 through a French version of Notes from Underground; the praise in Twilight follows from that reading.",
+    "sources": [
+      {
+        "source": "letter-nietzsche-overbeck-1887",
+        "locator": "23 Feb 1887"
+      },
+      {
+        "source": "sep-nietzsche"
+      },
+      {
+        "source": "wiki-notes-underground"
+      }
+    ]
+  },
+  {
+    "id": "twilight--socrates--references",
+    "from": "nietzsche-twilight",
+    "to": "socrates",
+    "type": "references",
+    "locator": "The Problem of Socrates",
+    "claim": "A whole chapter reads Socrates as a symptom of decline: his reason against instinct, and his last words, show a man weary of life.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "The Problem of Socrates"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--schopenhauer--references",
+    "from": "nietzsche-untimely",
+    "to": "schopenhauer",
+    "type": "references",
+    "locator": "\"Schopenhauer as Educator\"",
+    "claim": "The third meditation takes Schopenhauer as the hard teacher who shows a young reader how to become himself.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"Schopenhauer as Educator\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--strauss-old-faith--references",
+    "from": "nietzsche-untimely",
+    "to": "strauss-old-faith",
+    "type": "references",
+    "locator": "\"David Strauss, the Confessor and the Writer\"",
+    "claim": "The first meditation is a full attack on Strauss's book as the confession of the culture-philistine.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"David Strauss, the Confessor and the Writer\""
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "war-and-peace--social-contract--references",
+    "from": "tolstoy-war-and-peace",
+    "to": "rousseau-social-contract",
+    "type": "references",
+    "locator": "Book I, ch. 5; Second Epilogue, ch. 2",
+    "claim": "At Anna Pavlovna's soirée Pierre calls the Revolution a grand thing and the vicomte answers \"Rousseau's Contrat Social\". In the Second Epilogue Tolstoy asks how a book like the Social Contract could make Frenchmen drown one another, his test case against histories that explain events by ideas.",
+    "sources": [
+      {
+        "source": "text-tolstoy-war-and-peace",
+        "locator": "Book I, ch. 5; Second Epilogue, ch. 2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ward-6--meditations--references",
+    "from": "chekhov-ward-6",
+    "to": "marcus-meditations",
+    "type": "references",
+    "locator": "ch. 10 (Ragin and Gromov in the ward)",
+    "claim": "Dr Ragin invokes Marcus Aurelius and Stoic indifference; Gromov tears the doctrine apart.",
+    "sources": [
+      {
+        "source": "text-chekhov-ward-6",
+        "locator": "ch. 10"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "ward-6--stoicism--embodies",
+    "from": "chekhov-ward-6",
+    "to": "stoicism",
+    "type": "embodies",
+    "locator": "ch. 10 (Ragin and Gromov in the ward)",
+    "claim": "Stoicism dramatized as a comfortable excuse for ignoring suffering.",
+    "sources": [
+      {
+        "source": "text-chekhov-ward-6",
+        "locator": "ch. 10"
+      },
+      {
+        "source": "sep-stoicism"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--kant--references",
+    "from": "tolstoy-what-is-art",
+    "to": "kant",
+    "type": "references",
+    "locator": "ch. 3; ch. 4",
+    "claim": "Tolstoy summarises Kant's aesthetics in his survey of theories of beauty, then objects that defining beauty as disinterested pleasure takes in the pleasures of food and drink as well.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3; ch. 4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--nietzsche--references",
+    "from": "tolstoy-what-is-art",
+    "to": "nietzsche",
+    "type": "references",
+    "locator": "ch. 10; ch. 17",
+    "claim": "Tolstoy names Nietzsche, with Wagner, as the warrant for artists who need not be understood by the crowd, and later as the \"prophet\" of an art that denies morality.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 10; ch. 17"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--wagner--references",
+    "from": "tolstoy-what-is-art",
+    "to": "wagner",
+    "type": "references",
+    "locator": "ch. 13",
+    "claim": "A whole chapter recounts a performance of Siegfried, from Wagner's Ring of the Nibelung, as a model of counterfeit art.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 13"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-to-be-done--essence-christianity--influenced",
+    "from": "chernyshevsky-what-is-to-be-done",
+    "to": "feuerbach-essence-christianity",
+    "type": "influenced_by",
+    "claim": "Chernyshevsky's materialist anthropology comes from Feuerbach.",
+    "sources": [
+      {
+        "source": "brit-chernyshevsky"
+      },
+      {
+        "source": "wiki-chernyshevsky"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-to-be-done--fathers-sons--responds",
+    "from": "chernyshevsky-what-is-to-be-done",
+    "to": "turgenev-fathers-sons",
+    "type": "responds_to",
+    "claim": "The \"new people\" are a positive answer to Turgenev's ambivalent nihilist.",
+    "sources": [
+      {
+        "source": "frank-stir"
+      },
+      {
+        "source": "brit-chernyshevsky"
+      },
+      {
+        "source": "wiki-witbd"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-to-be-done--nouveau-monde--alludes",
+    "from": "chernyshevsky-what-is-to-be-done",
+    "to": "fourier-nouveau-monde",
+    "type": "alludes_to",
+    "locator": "Vera Pavlovna's Fourth Dream",
+    "claim": "The dream of a vast glass-and-iron communal palace is a Fourierist phalanstery.",
+    "sources": [
+      {
+        "source": "text-chernyshevsky-what-is-to-be-done",
+        "locator": "Vera Pavlovna's Fourth Dream"
+      },
+      {
+        "source": "frank-stir"
+      },
+      {
+        "source": "wiki-witbd"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "winter-notes--socialism--references",
+    "from": "dostoevsky-winter-notes",
+    "to": "utopian-socialism",
+    "type": "references",
+    "locator": "ch. 6 (\"An Essay on the Bourgeois\")",
+    "claim": "Argues that the socialists' organized fraternity is a calculation and cannot create real brotherhood.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-winter-notes",
+        "locator": "ch. 6 (\"An Essay on the Bourgeois\")"
+      },
+      {
+        "source": "frank-stir"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "philosophical-webline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A sourced, validated reading map of philosophy and literature.",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "NODE_USE_ENV_PROXY=1 node cli.mjs validate",
+    "check:online": "NODE_USE_ENV_PROXY=1 node cli.mjs validate --urls --wikidata",
+    "wikidata": "NODE_USE_ENV_PROXY=1 node cli.mjs wikidata-find thinkers --apply",
+    "read-before": "node cli.mjs read-before",
+    "build": "node build.mjs",
+    "verify": "NODE_USE_ENV_PROXY=1 node cli.mjs verify"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

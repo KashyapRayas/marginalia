@@ -1,0 +1,1288 @@
+[
+  {
+    "id": "bakhtin-problems",
+    "title": "Problems of Dostoevsky's Art",
+    "original_title": "Проблемы творчества Достоевского",
+    "author": "bakhtin",
+    "year": 1929,
+    "form": "treatise",
+    "overview": "Argues that Dostoevsky created the polyphonic novel, where each character's consciousness has full weight and no single authorial voice decides. Revised and expanded in 1963 as Problems of Dostoevsky's Poetics.",
+    "key_points": [
+      "Polyphony: many fully valid voices.",
+      "Characters as ideas lived from inside.",
+      "Dialogue is never finalized."
+    ]
+  },
+  {
+    "id": "belinsky-letter-to-gogol",
+    "title": "Letter to Gogol",
+    "author": "belinsky",
+    "year": 1847,
+    "form": "letter",
+    "overview": "An angry open letter accusing Gogol of betraying his own art by defending serfdom and the Church. Circulated in manuscript and banned; Dostoevsky was arrested in 1849 partly for reading it aloud at the Petrashevsky Circle.",
+    "key_points": [
+      "Russia needs rights, law and the end of serfdom, not sermons.",
+      "The writer's duty is to the people."
+    ],
+    "original_title": "Письмо к Гоголю"
+  },
+  {
+    "id": "berdyaev-dostoevsky",
+    "title": "Dostoevsky's World Outlook",
+    "original_title": "Миросозерцание Достоевского",
+    "author": "berdyaev",
+    "year": 1923,
+    "form": "treatise",
+    "overview": "A philosophical reading of Dostoevsky as the thinker of human freedom, the man-god against the God-man, and Russian messianism.",
+    "key_points": [
+      "Freedom, not happiness, is the core of the human.",
+      "Man-god (Kirillov, Ivan) against God-man (Christ).",
+      "Evil as the tragic path of freedom."
+    ]
+  },
+  {
+    "id": "buchner-force-matter",
+    "title": "Force and Matter",
+    "author": "buchner",
+    "year": 1855,
+    "form": "treatise",
+    "overview": "A popular manifesto of scientific materialism: there is no force without matter and no soul apart from the body.",
+    "key_points": [
+      "Materialism as the scientific worldview."
+    ],
+    "original_title": "Kraft und Stoff"
+  },
+  {
+    "id": "camus-christian-metaphysics",
+    "title": "Christian Metaphysics and Neoplatonism",
+    "original_title": "Métaphysique chrétienne et néoplatonisme",
+    "author": "camus",
+    "year": 1936,
+    "form": "treatise",
+    "overview": "Camus's university thesis in Algiers on how early Christianity absorbed Greek thought, traced from the Gnostics through Plotinus to Augustine.",
+    "key_points": [
+      "Christianity had to take on Greek philosophy to become a world religion.",
+      "Plotinus supplies the metaphysics; Augustine fuses it with faith in a personal God and in grace.",
+      "An early form of the contrast between Greek measure and Christian hope that returns in his later essays."
+    ],
+    "sources": [
+      {
+        "source": "wiki-camus"
+      }
+    ]
+  },
+  {
+    "id": "camus-fall",
+    "title": "The Fall",
+    "author": "camus",
+    "year": 1956,
+    "form": "novel",
+    "overview": "In an Amsterdam bar, Jean-Baptiste Clamence, a former Paris lawyer, confesses his hypocrisy in order to accuse his listener.",
+    "key_points": [
+      "The judge-penitent.",
+      "Universal guilt without grace."
+    ],
+    "original_title": "La Chute",
+    "sources": [
+      {
+        "source": "sep-camus"
+      }
+    ]
+  },
+  {
+    "id": "camus-myth-sisyphus",
+    "title": "The Myth of Sisyphus",
+    "author": "camus",
+    "year": 1942,
+    "form": "essay",
+    "overview": "Camus asks whether the absurd, the clash between our need for meaning and the world's silence, requires suicide. He answers no: live with the absurd lucidly, in revolt.",
+    "key_points": [
+      "Suicide is the one serious philosophical problem.",
+      "Rejects \"philosophical suicide\", the leap into faith or reason.",
+      "Absurd heroes: Don Juan, the actor, the conqueror, the creator.",
+      "Kirillov and Ivan Karamazov as test cases.",
+      "One must imagine Sisyphus happy."
+    ],
+    "original_title": "Le Mythe de Sisyphe",
+    "movements": [
+      "absurdism"
+    ],
+    "sources": [
+      {
+        "source": "sep-camus"
+      }
+    ]
+  },
+  {
+    "id": "camus-plague",
+    "title": "The Plague",
+    "author": "camus",
+    "year": 1947,
+    "form": "novel",
+    "overview": "An epidemic seals off the Algerian city of Oran; Dr Rieux and others fight it without hope of final victory.",
+    "key_points": [
+      "Solidarity against suffering.",
+      "Decency as doing one's job."
+    ],
+    "original_title": "La Peste",
+    "sources": [
+      {
+        "source": "sep-camus"
+      }
+    ]
+  },
+  {
+    "id": "camus-possessed",
+    "title": "The Possessed (stage adaptation)",
+    "author": "camus",
+    "year": 1959,
+    "form": "play",
+    "overview": "Camus' stage adaptation of Dostoevsky's Demons, which he directed in Paris.",
+    "key_points": [
+      "Camus calls Demons one of the great prophetic works."
+    ],
+    "original_title": "Les Possédés",
+    "sources": [
+      {
+        "source": "sep-camus"
+      }
+    ]
+  },
+  {
+    "id": "camus-rebel",
+    "title": "The Rebel",
+    "author": "camus",
+    "year": 1951,
+    "form": "essay",
+    "overview": "A history of revolt from Sade to the 20th-century revolutions, asking how rebellion, which begins by affirming a limit, ends in murder and tyranny.",
+    "key_points": [
+      "\"I rebel, therefore we exist.\"",
+      "Metaphysical rebellion against God: Sade, Ivan Karamazov, Nietzsche.",
+      "Historical rebellion: from regicide to the Russian terrorists to state terror.",
+      "Defends limits and measure against revolutionary absolutes."
+    ],
+    "original_title": "L'Homme révolté",
+    "sources": [
+      {
+        "source": "sep-camus"
+      }
+    ]
+  },
+  {
+    "id": "camus-stranger",
+    "title": "The Stranger",
+    "author": "camus",
+    "year": 1942,
+    "form": "novel",
+    "overview": "Meursault, who will not pretend to feel what he does not feel, kills a man on a beach and is condemned more for his indifference than his crime.",
+    "key_points": [
+      "Refusal to lie about one's feelings.",
+      "Society's demand for meaning and remorse.",
+      "The \"benign indifference of the world\"."
+    ],
+    "original_title": "L'Étranger",
+    "movements": [
+      "absurdism"
+    ],
+    "sources": [
+      {
+        "source": "sep-camus"
+      }
+    ]
+  },
+  {
+    "id": "cervantes-don-quixote",
+    "title": "Don Quixote",
+    "author": "cervantes",
+    "year": 1605,
+    "form": "novel",
+    "overview": "An aging gentleman who has read too many chivalric romances sets out as a knight errant.",
+    "key_points": [
+      "Idealism colliding with reality.",
+      "The holy fool as hero."
+    ],
+    "original_title": "El ingenioso hidalgo don Quijote de la Mancha",
+    "year_end": 1615
+  },
+  {
+    "id": "chekhov-duel",
+    "title": "The Duel",
+    "original_title": "Дуэль",
+    "author": "chekhov",
+    "year": 1891,
+    "form": "novella",
+    "overview": "On the Caucasian coast the idle official Laevsky, tired of the married woman he ran away with, clashes with the zoologist Von Koren, who thinks such men should be destroyed for the good of the species. Their duel changes both of them.",
+    "key_points": [
+      "Von Koren's social Darwinism against Laevsky's literary self-pity.",
+      "Laevsky blames the superfluous men of Russian literature for his own failings.",
+      "After the duel Laevsky works to pay off his debts, and Von Koren admits he was mistaken about him."
+    ]
+  },
+  {
+    "id": "chekhov-seagull",
+    "title": "The Seagull",
+    "original_title": "Чайка",
+    "author": "chekhov",
+    "year": 1896,
+    "form": "play",
+    "overview": "At a lakeside estate the young writer Treplev stages his experimental play for his mother, the actress Arkadina, and her lover, the successful novelist Trigorin. Nina, who acts in it, falls for Trigorin and is ruined; Treplev never finds his voice.",
+    "key_points": [
+      "New forms against old: Treplev's symbolist play against his mother's theatre.",
+      "Trigorin uses people as material, as idly as a hunter shoots a gull.",
+      "Nina learns to endure; Treplev does not."
+    ]
+  },
+  {
+    "id": "chekhov-ward-6",
+    "title": "Ward No. 6",
+    "author": "chekhov",
+    "year": 1892,
+    "form": "novella",
+    "overview": "A provincial doctor who preaches Stoic indifference to suffering argues with an inmate of his asylum, and ends up locked in the ward himself.",
+    "key_points": [
+      "Stoicism as an excuse for doing nothing.",
+      "The philosophy collapses on contact with real pain."
+    ],
+    "original_title": "Палата № 6"
+  },
+  {
+    "id": "chernyshevsky-anthropological-principle",
+    "title": "The Anthropological Principle in Philosophy",
+    "author": "chernyshevsky",
+    "year": 1860,
+    "form": "essay",
+    "overview": "A materialist treatise arguing that human beings act from enlightened self-interest and that ethics can be founded on that calculation.",
+    "key_points": [
+      "Rational egoism: good conduct is correctly understood self-interest.",
+      "Human nature studied like natural science.",
+      "Built on Feuerbach."
+    ],
+    "original_title": "Антропологический принцип в философии",
+    "sources": [
+      {
+        "source": "brit-chernyshevsky"
+      }
+    ]
+  },
+  {
+    "id": "chernyshevsky-what-is-to-be-done",
+    "title": "What Is to Be Done?",
+    "author": "chernyshevsky",
+    "year": 1863,
+    "form": "novel",
+    "overview": "Written in prison, the novel follows Vera Pavlovna and the \"new people\" who reorganize love, work and marriage rationally. Its hero Rakhmetov became a model for revolutionaries, Lenin included.",
+    "key_points": [
+      "Rational egoism lived out in personal life.",
+      "Cooperative workshops and women's independence.",
+      "Vera Pavlovna's Fourth Dream: a glass-and-iron phalanstery of the future.",
+      "Rakhmetov, the ascetic professional revolutionary."
+    ],
+    "original_title": "Что делать?",
+    "movements": [
+      "russian-nihilism",
+      "utopian-socialism"
+    ],
+    "sources": [
+      {
+        "source": "brit-chernyshevsky"
+      }
+    ]
+  },
+  {
+    "id": "dante-divine-comedy",
+    "title": "Divine Comedy",
+    "original_title": "Commedia",
+    "author": "dante",
+    "year": 1308,
+    "year_end": 1320,
+    "form": "poem",
+    "overview": "Dante, guided first by Virgil and then by Beatrice, travels down through the nine circles of Hell, up the mountain of Purgatory, and into Paradise.",
+    "key_points": [
+      "Hell is a funnel of circles; the deeper the circle, the graver the sin.",
+      "Punishments fit the sins they punish.",
+      "Written in the Florentine vernacular rather than Latin."
+    ]
+  },
+  {
+    "id": "defoe-serious-reflections",
+    "title": "Serious Reflections of Robinson Crusoe",
+    "author": "defoe",
+    "year": 1720,
+    "form": "essay",
+    "overview": "The third Crusoe volume, a set of moral essays; its preface defends representing one kind of imprisonment by another.",
+    "key_points": [
+      "Allegory as truth-telling."
+    ]
+  },
+  {
+    "id": "dickens-pickwick",
+    "title": "The Pickwick Papers",
+    "author": "dickens",
+    "year": 1836,
+    "year_end": 1837,
+    "form": "novel",
+    "overview": "The comic travels of the benevolent, naive Mr Pickwick and his servant Sam Weller.",
+    "key_points": [
+      "Innocent goodness made comic.",
+      "A good man exposed to a cynical world."
+    ]
+  },
+  {
+    "id": "dostoevsky-crime-punishment",
+    "title": "Crime and Punishment",
+    "author": "dostoevsky",
+    "year": 1866,
+    "form": "novel",
+    "overview": "Raskolnikov, a destitute former student, murders a pawnbroker to test a theory that extraordinary people may step over moral law. The rest of the novel is the theory falling apart inside him.",
+    "key_points": [
+      "The \"extraordinary man\" theory, with Napoleon as model.",
+      "Utilitarian arithmetic: one death for a hundred lives.",
+      "Parodies the radical milieu of the 1860s through Lebezyatnikov.",
+      "Redemption through suffering and Sonya's faith."
+    ],
+    "original_title": "Преступление и наказание",
+    "sources": [
+      {
+        "source": "frank-miraculous"
+      }
+    ]
+  },
+  {
+    "id": "dostoevsky-demons",
+    "title": "Demons",
+    "author": "dostoevsky",
+    "year": 1871,
+    "form": "novel",
+    "overview": "A provincial town is overrun by a revolutionary cell led by Pyotr Verkhovensky, with the magnetic, empty Stavrogin at its center. Built on the 1869 Nechaev murder and aimed at what Dostoevsky saw as the devils possessing Russia: atheism, socialism and nihilism.",
+    "key_points": [
+      "Liberal \"fathers\" of the 1840s breed the nihilist \"sons\" of the 1860s.",
+      "Shigalyov: starting from unlimited freedom, his system ends in unlimited despotism.",
+      "Kirillov's logical suicide: to kill oneself is to become God.",
+      "Shatov's Russian messianism and Stavrogin's spiritual emptiness."
+    ],
+    "original_title": "Бесы",
+    "year_end": 1872,
+    "sources": [
+      {
+        "source": "frank-miraculous"
+      },
+      {
+        "source": "letter-maikov-1870",
+        "locator": "9 (21) Oct 1870"
+      }
+    ]
+  },
+  {
+    "id": "dostoevsky-idiot",
+    "title": "The Idiot",
+    "author": "dostoevsky",
+    "year": 1868,
+    "form": "novel",
+    "overview": "Prince Myshkin, a \"positively beautiful man\", returns to Russia and is destroyed by the passions around him. Dostoevsky's attempt to portray Christ-like goodness in modern society.",
+    "key_points": [
+      "Goodness without worldly power, and whether it can survive.",
+      "Holbein's Dead Christ as the image that can destroy faith.",
+      "Myshkin as a Russian Don Quixote.",
+      "Ippolit's \"Necessary Explanation\" on dying young."
+    ],
+    "original_title": "Идиот",
+    "year_end": 1869,
+    "sources": [
+      {
+        "source": "frank-miraculous"
+      }
+    ]
+  },
+  {
+    "id": "dostoevsky-karamazov",
+    "title": "The Brothers Karamazov",
+    "author": "dostoevsky",
+    "year": 1879,
+    "form": "novel",
+    "overview": "Three brothers and their father's murder. The novel stages Dostoevsky's final argument on God, freedom and responsibility through Ivan's rebellion, the Grand Inquisitor, and the elder Zosima.",
+    "key_points": [
+      "Ivan returns his ticket: no harmony is worth a child's suffering.",
+      "The Grand Inquisitor: people trade freedom for bread, miracle and authority.",
+      "If there is no God and no immortality, \"everything is permitted\".",
+      "Zosima: each of us is responsible for all."
+    ],
+    "original_title": "Братья Карамазовы",
+    "year_end": 1880,
+    "sources": [
+      {
+        "source": "frank-mantle"
+      }
+    ]
+  },
+  {
+    "id": "dostoevsky-notes-underground",
+    "title": "Notes from Underground",
+    "author": "dostoevsky",
+    "year": 1864,
+    "form": "novella",
+    "overview": "A spiteful retired official argues against every rational scheme for human happiness, then tells the humiliating episodes that made him. Often called the first existentialist text.",
+    "key_points": [
+      "Humans will act against their own interest just to prove they are free, not \"piano keys\".",
+      "Attacks Chernyshevsky's rational egoism and the Crystal Palace utopia.",
+      "Consciousness itself is a disease: too much awareness paralyzes action.",
+      "Part II shows the theory's cost in lived cruelty and shame."
+    ],
+    "original_title": "Записки из подполья",
+    "movements": [
+      "existentialism"
+    ],
+    "sources": [
+      {
+        "source": "frank-stir"
+      }
+    ]
+  },
+  {
+    "id": "dostoevsky-poor-folk",
+    "title": "Poor Folk",
+    "author": "dostoevsky",
+    "year": 1846,
+    "form": "novel",
+    "overview": "Dostoevsky's first novel, told in letters between a poor copying clerk, Makar Devushkin, and a young woman he tries to protect. Belinsky hailed it as the first Russian \"social novel\".",
+    "key_points": [
+      "Takes up Gogol's downtrodden clerk but gives him an inner life and wounded dignity.",
+      "Devushkin reads Pushkin and Gogol and judges how they portray people like him.",
+      "Poverty shown as humiliation as much as want."
+    ],
+    "original_title": "Бедные люди",
+    "sources": [
+      {
+        "source": "frank-seeds"
+      }
+    ]
+  },
+  {
+    "id": "dostoevsky-winter-notes",
+    "title": "Winter Notes on Summer Impressions",
+    "author": "dostoevsky",
+    "year": 1863,
+    "form": "journalism",
+    "overview": "A travel sketch of Dostoevsky's first trip to Western Europe in 1862. London's Crystal Palace appears as a pagan temple of \"Baal\", and Parisian bourgeois fraternity as a sham.",
+    "key_points": [
+      "First appearance of the Crystal Palace as a symbol of a finished, rational world.",
+      "Argues that real brotherhood cannot be organized; socialist fraternity is a calculation.",
+      "Seeds of the anti-Western \"soil\" position."
+    ],
+    "original_title": "Зимние заметки о летних впечатлениях",
+    "sources": [
+      {
+        "source": "frank-stir"
+      }
+    ]
+  },
+  {
+    "id": "feuerbach-essence-christianity",
+    "title": "The Essence of Christianity",
+    "author": "feuerbach",
+    "year": 1841,
+    "form": "treatise",
+    "overview": "Argues that God is the projected essence of humanity, and that theology is really anthropology.",
+    "key_points": [
+      "Religion is human self-alienation.",
+      "Take back the divine attributes for humankind."
+    ],
+    "original_title": "Das Wesen des Christentums",
+    "sources": [
+      {
+        "source": "sep-feuerbach"
+      }
+    ]
+  },
+  {
+    "id": "fourier-four-movements",
+    "title": "The Theory of the Four Movements",
+    "author": "fourier",
+    "year": 1808,
+    "form": "treatise",
+    "overview": "Fourier's first book: a cosmic theory of universal harmony and a plan for reorganizing society around the passions.",
+    "key_points": [
+      "Civilization is a stage to be surpassed.",
+      "Harmony through organized passion."
+    ],
+    "original_title": "Théorie des quatre mouvements et des destinées générales",
+    "sources": [
+      {
+        "source": "brit-fourier"
+      }
+    ]
+  },
+  {
+    "id": "fourier-nouveau-monde",
+    "title": "The New Industrial and Societal World",
+    "author": "fourier",
+    "year": 1829,
+    "form": "treatise",
+    "overview": "Fourier's practical blueprint for the phalanstery: a building for about 1,600 people where work rotates and is chosen by attraction.",
+    "key_points": [
+      "The phalanstery as the cell of a new society.",
+      "Attractive labor: work matched to passions.",
+      "Women's emancipation as the measure of progress."
+    ],
+    "original_title": "Le Nouveau Monde industriel et sociétaire",
+    "movements": [
+      "utopian-socialism"
+    ],
+    "sources": [
+      {
+        "source": "brit-fourier"
+      }
+    ]
+  },
+  {
+    "id": "freud-dostoevsky-parricide",
+    "title": "Dostoevsky and Parricide",
+    "original_title": "Dostojewski und die Vatertötung",
+    "author": "freud",
+    "year": 1928,
+    "form": "essay",
+    "overview": "A psychoanalytic essay written as a preface to a German edition of The Brothers Karamazov, reading the novel and Dostoevsky's epilepsy and gambling through the Oedipus complex.",
+    "key_points": [
+      "Karamazov, Oedipus Rex and Hamlet as the three great works on parricide.",
+      "Guilt toward the father as the engine of the novel."
+    ]
+  },
+  {
+    "id": "garrison-declaration",
+    "title": "Declaration of Sentiments Adopted by the Peace Convention",
+    "author": "garrison",
+    "year": 1838,
+    "form": "manifesto",
+    "overview": "Adopted at a peace convention in Boston in 1838. Its signers renounce all use of force, including by governments, courts and armies, and refuse to take part in them.",
+    "key_points": [
+      "Christians may not resist evil by force.",
+      "Signers refuse military service and public office that rests on force."
+    ]
+  },
+  {
+    "id": "goethe-faust",
+    "title": "Faust, Part One",
+    "author": "goethe",
+    "year": 1808,
+    "form": "play",
+    "overview": "A scholar who has exhausted knowledge makes a wager with Mephistopheles.",
+    "key_points": [
+      "Striving and its dangers.",
+      "Mephistopheles as \"the spirit that always denies\"."
+    ],
+    "original_title": "Faust. Der Tragödie erster Teil"
+  },
+  {
+    "id": "gogol-overcoat",
+    "title": "The Overcoat",
+    "author": "gogol",
+    "year": 1842,
+    "form": "short story",
+    "overview": "Akaky Akakievich, a meek copying clerk, scrapes together money for a new overcoat, is robbed of it, and dies; his ghost haunts St Petersburg.",
+    "key_points": [
+      "The \"little man\" of the bureaucracy.",
+      "Pity and absurd comedy at once."
+    ],
+    "original_title": "Шинель"
+  },
+  {
+    "id": "gogol-selected-passages",
+    "title": "Selected Passages from Correspondence with Friends",
+    "author": "gogol",
+    "year": 1847,
+    "form": "letter",
+    "overview": "Gogol's moralizing book of letters defending autocracy, serfdom and the Orthodox Church as Russia's path to salvation.",
+    "key_points": [
+      "A conservative religious program for Russia.",
+      "Provoked Belinsky's famous reply."
+    ]
+  },
+  {
+    "id": "hegel-phenomenology",
+    "title": "Phenomenology of Spirit",
+    "author": "hegel",
+    "year": 1807,
+    "form": "treatise",
+    "overview": "Hegel's account of consciousness rising through stages to absolute knowing.",
+    "key_points": [
+      "The master–slave dialectic: self-consciousness needs recognition.",
+      "History as Spirit coming to know itself.",
+      "The \"unhappy consciousness\"."
+    ],
+    "original_title": "Phänomenologie des Geistes"
+  },
+  {
+    "id": "heidegger-being-time",
+    "title": "Being and Time",
+    "author": "heidegger",
+    "year": 1927,
+    "form": "treatise",
+    "overview": "An analysis of human existence (Dasein) as being-in-the-world, care and being-toward-death.",
+    "key_points": [
+      "Anxiety reveals our thrownness.",
+      "Authenticity through facing death."
+    ],
+    "original_title": "Sein und Zeit",
+    "sources": [
+      {
+        "source": "sep-heidegger"
+      }
+    ]
+  },
+  {
+    "id": "kafka-castle",
+    "title": "The Castle",
+    "author": "kafka",
+    "year": 1926,
+    "form": "novel",
+    "overview": "A land surveyor tries and fails to gain recognition from the castle authorities.",
+    "key_points": [
+      "Endless approach to an authority that never answers."
+    ],
+    "original_title": "Das Schloss"
+  },
+  {
+    "id": "kafka-trial",
+    "title": "The Trial",
+    "author": "kafka",
+    "year": 1925,
+    "form": "novel",
+    "overview": "Josef K. is arrested without being told the charge and struggles against an unreachable court.",
+    "key_points": [
+      "Guilt without a known crime.",
+      "The law as inaccessible."
+    ],
+    "original_title": "Der Process"
+  },
+  {
+    "id": "kierkegaard-concept-irony",
+    "title": "On the Concept of Irony with Continual Reference to Socrates",
+    "original_title": "Om Begrebet Ironi med stadigt Hensyn til Socrates",
+    "author": "kierkegaard",
+    "year": 1841,
+    "form": "treatise",
+    "overview": "Kierkegaard's university dissertation. Reads Socrates as the master of irony, a negative freedom that dissolves the established order without putting anything in its place.",
+    "key_points": [
+      "Socrates is irony in person.",
+      "Irony is a negative, infinite freedom.",
+      "Irony must be mastered, not lived without limit."
+    ]
+  },
+  {
+    "id": "kierkegaard-fear-trembling",
+    "title": "Fear and Trembling",
+    "author": "kierkegaard",
+    "year": 1843,
+    "form": "treatise",
+    "overview": "A meditation on Abraham's willingness to sacrifice Isaac, written under the pseudonym Johannes de silentio.",
+    "key_points": [
+      "The teleological suspension of the ethical.",
+      "Faith is not a stage reason can \"go beyond\".",
+      "The knight of faith."
+    ],
+    "original_title": "Frygt og Bæven",
+    "sources": [
+      {
+        "source": "sep-kierkegaard"
+      }
+    ]
+  },
+  {
+    "id": "kierkegaard-sickness-unto-death",
+    "title": "The Sickness unto Death",
+    "author": "kierkegaard",
+    "year": 1849,
+    "form": "treatise",
+    "overview": "An analysis of despair as the failure to be oneself before God, under the pseudonym Anti-Climacus.",
+    "key_points": [
+      "Despair as a misrelation of the self.",
+      "Faith as the self resting transparently in God."
+    ],
+    "original_title": "Sygdommen til Døden",
+    "sources": [
+      {
+        "source": "sep-kierkegaard"
+      }
+    ]
+  },
+  {
+    "id": "lermontov-hero",
+    "title": "A Hero of Our Time",
+    "author": "lermontov",
+    "year": 1840,
+    "form": "novel",
+    "overview": "Linked stories about Pechorin, a gifted, bored officer who toys with others' lives. The preface says the hero is a portrait of a generation's vices.",
+    "key_points": [
+      "The superfluous man.",
+      "The author refuses to moralize."
+    ],
+    "original_title": "Герой нашего времени"
+  },
+  {
+    "id": "marcus-meditations",
+    "title": "Meditations",
+    "author": "marcus-aurelius",
+    "year": 180,
+    "form": "aphorisms",
+    "overview": "Private notes of a Roman emperor training himself in Stoic discipline.",
+    "key_points": [
+      "Only our judgments are in our power.",
+      "Accept what nature brings."
+    ],
+    "original_title": "Τὰ εἰς ἑαυτόν"
+  },
+  {
+    "id": "marx-manifesto",
+    "title": "The Communist Manifesto",
+    "author": "marx",
+    "year": 1848,
+    "form": "manifesto",
+    "overview": "Marx and Engels' program for the Communist League: history as class struggle, and the coming proletarian revolution.",
+    "key_points": [
+      "History is the history of class struggles.",
+      "Section III dismisses earlier socialisms, including the utopians."
+    ],
+    "original_title": "Manifest der Kommunistischen Partei"
+  },
+  {
+    "id": "maupassant-on-the-water",
+    "title": "On the Water",
+    "original_title": "Sur l'eau",
+    "author": "maupassant",
+    "year": 1888,
+    "form": "travel journal",
+    "overview": "Maupassant's journal of a spring cruise along the Riviera on his yacht, moving between seascapes and reflections on society, solitude and the limits of the mind.",
+    "key_points": [
+      "A writer alone at sea, watching the coast's society from outside.",
+      "Melancholy reflections on the narrowness of human understanding."
+    ]
+  },
+  {
+    "id": "napoleon3-julius-caesar",
+    "title": "History of Julius Caesar",
+    "author": "napoleon-iii",
+    "year": 1865,
+    "form": "treatise",
+    "overview": "Napoleon III's biography of Caesar, whose preface argues that providence sends exceptional men to whom ordinary rules do not apply. Translated into Russian in 1865 and widely discussed.",
+    "key_points": [
+      "Great men as instruments of providence.",
+      "Their deeds justified by their historical role."
+    ],
+    "original_title": "Histoire de Jules César"
+  },
+  {
+    "id": "nechaev-catechism",
+    "title": "Catechism of a Revolutionary",
+    "author": "nechaev",
+    "year": 1869,
+    "form": "manifesto",
+    "overview": "A short program for the professional revolutionary as a man without personal interests, ties or morality. Its authorship with Bakunin is disputed. Published in the official press during the 1871 Nechaev trial.",
+    "key_points": [
+      "The revolutionary is a doomed man with no feelings of his own.",
+      "Any means that serve the revolution are moral.",
+      "Use liberals and fellow-travelers as tools."
+    ],
+    "original_title": "Катехизис революционера",
+    "movements": [
+      "revolutionary-populism"
+    ]
+  },
+  {
+    "id": "nietzsche-antichrist",
+    "title": "The Antichrist",
+    "original_title": "Der Antichrist",
+    "author": "nietzsche",
+    "year": 1895,
+    "form": "treatise",
+    "overview": "Written in 1888 and published in 1895. A polemic against Christianity as a religion of pity that turns weakness into virtue, with a portrait of Jesus as a gentle figure distorted by Paul and the Church.",
+    "key_points": [
+      "Pity preserves what is weak and multiplies suffering.",
+      "Jesus lived an inner state, not a doctrine; the Church inverted him.",
+      "Paul made a religion of judgment and the afterlife."
+    ]
+  },
+  {
+    "id": "nietzsche-beyond-good-evil",
+    "title": "Beyond Good and Evil",
+    "original_title": "Jenseits von Gut und Böse",
+    "author": "nietzsche",
+    "year": 1886,
+    "form": "aphorisms",
+    "overview": "Nine chapters of aphorisms that ask what drives philosophers, how morals rank people, and what a philosopher of the future would be.",
+    "key_points": [
+      "Every great philosophy is a confession of its author's drives.",
+      "There is a master morality and a slave morality.",
+      "The will to power is proposed as the basic drive of life."
+    ]
+  },
+  {
+    "id": "nietzsche-birth-tragedy",
+    "title": "The Birth of Tragedy",
+    "author": "nietzsche",
+    "year": 1872,
+    "form": "treatise",
+    "overview": "Greek tragedy as a fusion of Apollonian form and Dionysian frenzy, killed by Socratic rationalism.",
+    "key_points": [
+      "Apollonian and Dionysian.",
+      "Existence justified only as an aesthetic phenomenon."
+    ],
+    "original_title": "Die Geburt der Tragödie",
+    "sources": [
+      {
+        "source": "sep-nietzsche"
+      }
+    ]
+  },
+  {
+    "id": "nietzsche-gay-science",
+    "title": "The Gay Science",
+    "author": "nietzsche",
+    "year": 1882,
+    "form": "aphorisms",
+    "overview": "Aphorisms on knowledge, art and morality, including the madman who announces that God is dead.",
+    "key_points": [
+      "\"God is dead\" and what follows from it.",
+      "First statement of eternal recurrence."
+    ],
+    "original_title": "Die fröhliche Wissenschaft",
+    "sources": [
+      {
+        "source": "sep-nietzsche"
+      }
+    ]
+  },
+  {
+    "id": "nietzsche-genealogy",
+    "title": "On the Genealogy of Morals",
+    "original_title": "Zur Genealogie der Moral",
+    "author": "nietzsche",
+    "year": 1887,
+    "form": "treatise",
+    "overview": "Three essays that trace where our moral values came from: good and evil from the resentment of the weak, guilt from debt and cruelty, and ascetic ideals from a will that would rather will nothing than not will.",
+    "key_points": [
+      "Slave morality begins when resentment becomes creative.",
+      "Bad conscience is instinct turned inward.",
+      "The ascetic ideal gives suffering a meaning."
+    ]
+  },
+  {
+    "id": "nietzsche-twilight",
+    "title": "Twilight of the Idols",
+    "author": "nietzsche",
+    "year": 1889,
+    "form": "aphorisms",
+    "overview": "A compressed attack on the \"idols\" of philosophy and morality, written in 1888.",
+    "key_points": [
+      "Philosophizing with a hammer.",
+      "Praises Dostoevsky as a psychologist."
+    ],
+    "original_title": "Götzen-Dämmerung",
+    "sources": [
+      {
+        "source": "sep-nietzsche"
+      }
+    ]
+  },
+  {
+    "id": "nietzsche-untimely",
+    "title": "Untimely Meditations",
+    "original_title": "Unzeitgemässe Betrachtungen",
+    "author": "nietzsche",
+    "year": 1873,
+    "year_end": 1876,
+    "form": "essay",
+    "overview": "Four essays against the complacent culture of the new German Empire: an attack on David Strauss, a study of the use and abuse of history, and tributes to Schopenhauer and Wagner as models for a higher culture.",
+    "key_points": [
+      "Strauss stands for the \"culture-philistine\", educated and smug.",
+      "Too much history paralyses life; a culture needs the power to forget.",
+      "Schopenhauer and Wagner are held up as educators toward a culture of genius."
+    ]
+  },
+  {
+    "id": "pisarev-bazarov",
+    "title": "Bazarov",
+    "author": "pisarev",
+    "year": 1862,
+    "form": "essay",
+    "overview": "Pisarev's review of Fathers and Sons, which took Bazarov not as a warning but as a hero for the new generation.",
+    "key_points": [
+      "Embraces Bazarov as the model \"realist\".",
+      "The useful and the scientific over the aesthetic."
+    ],
+    "original_title": "Базаров"
+  },
+  {
+    "id": "pushkin-demons",
+    "title": "Demons",
+    "author": "pushkin",
+    "year": 1830,
+    "form": "poem",
+    "overview": "A traveler lost in a snowstorm feels the swirl of devils leading him astray.",
+    "key_points": [
+      "The lost road and the whirl of unseen forces."
+    ],
+    "original_title": "Бесы"
+  },
+  {
+    "id": "pushkin-poor-knight",
+    "title": "The Poor Knight",
+    "author": "pushkin",
+    "year": 1829,
+    "form": "poem",
+    "overview": "A ballad of a knight who devotes his life to a vision of the Virgin.",
+    "key_points": [
+      "Chaste devotion to an ideal."
+    ]
+  },
+  {
+    "id": "pushkin-stationmaster",
+    "title": "The Stationmaster",
+    "author": "pushkin",
+    "year": 1831,
+    "form": "short story",
+    "overview": "From the Tales of Belkin: a postal stationmaster's daughter runs off with an officer, and her father dies of grief.",
+    "key_points": [
+      "Sympathy for a small, overlooked man."
+    ],
+    "original_title": "Станционный смотритель"
+  },
+  {
+    "id": "ree-origin-moral",
+    "title": "The Origin of the Moral Sensations",
+    "original_title": "Der Ursprung der moralischen Empfindungen",
+    "author": "paul-ree",
+    "year": 1877,
+    "form": "treatise",
+    "overview": "A short naturalistic account of morality: unselfish acts were first praised because they were useful, later the usefulness was forgotten and the praise remained. Since the will is not free, moral blame has no ground.",
+    "key_points": [
+      "Moral feelings have a natural history.",
+      "Goodness was first what benefited others.",
+      "Without free will there is no moral responsibility."
+    ]
+  },
+  {
+    "id": "rousseau-confessions",
+    "title": "Confessions",
+    "author": "rousseau",
+    "year": 1782,
+    "form": "memoir",
+    "overview": "Rousseau's autobiography, promising to show a man in all the truth of nature, faults included.",
+    "key_points": [
+      "The self laid bare as a literary project."
+    ],
+    "original_title": "Les Confessions"
+  },
+  {
+    "id": "rousseau-social-contract",
+    "title": "The Social Contract",
+    "original_title": "Du contrat social",
+    "author": "rousseau",
+    "year": 1762,
+    "form": "treatise",
+    "overview": "Asks what could make political authority legitimate, and answers: only the general will of a people that is sovereign over itself.",
+    "key_points": [
+      "Legitimate authority rests on an agreement in which each gives himself to all.",
+      "The general will aims at the common good and is not the sum of private wills.",
+      "Sovereignty belongs to the people and cannot be handed over."
+    ]
+  },
+  {
+    "id": "sartre-being-nothingness",
+    "title": "Being and Nothingness",
+    "author": "sartre",
+    "year": 1943,
+    "form": "treatise",
+    "overview": "Sartre's phenomenological ontology of freedom.",
+    "key_points": [
+      "Existence precedes essence.",
+      "Bad faith.",
+      "We are condemned to be free."
+    ],
+    "original_title": "L'Être et le néant",
+    "sources": [
+      {
+        "source": "sep-sartre"
+      }
+    ]
+  },
+  {
+    "id": "sartre-explication-etranger",
+    "title": "Explication of The Stranger",
+    "author": "sartre",
+    "year": 1943,
+    "form": "essay",
+    "overview": "Sartre's review reading The Stranger through The Myth of Sisyphus.",
+    "key_points": [
+      "The Stranger as a novel of the absurd."
+    ],
+    "original_title": "Explication de L'Étranger",
+    "sources": [
+      {
+        "source": "sep-sartre"
+      }
+    ]
+  },
+  {
+    "id": "sartre-nausea",
+    "title": "Nausea",
+    "author": "sartre",
+    "year": 1938,
+    "form": "novel",
+    "overview": "Antoine Roquentin discovers the sheer, superfluous existence of things.",
+    "key_points": [
+      "Contingency: existence has no reason."
+    ],
+    "original_title": "La Nausée",
+    "sources": [
+      {
+        "source": "sep-sartre"
+      }
+    ]
+  },
+  {
+    "id": "sartre-reply-camus",
+    "title": "Reply to Albert Camus",
+    "author": "sartre",
+    "year": 1952,
+    "form": "letter",
+    "overview": "Sartre's public letter in Les Temps modernes ending his friendship with Camus after a hostile review of The Rebel.",
+    "key_points": [
+      "Accuses Camus of standing outside history."
+    ],
+    "sources": [
+      {
+        "source": "sep-sartre"
+      }
+    ]
+  },
+  {
+    "id": "schiller-ode-to-joy",
+    "title": "Ode to Joy",
+    "author": "schiller",
+    "year": 1785,
+    "form": "poem",
+    "overview": "A hymn to joy and universal brotherhood, later set by Beethoven.",
+    "key_points": [
+      "All people become brothers.",
+      "Joy as the spark of the divine."
+    ],
+    "original_title": "An die Freude"
+  },
+  {
+    "id": "schiller-robbers",
+    "title": "The Robbers",
+    "author": "schiller",
+    "year": 1781,
+    "form": "play",
+    "overview": "Two brothers: the idealistic Karl Moor, who becomes a robber chief in revolt against society, and the scheming Franz, who usurps their father.",
+    "key_points": [
+      "Noble rebellion and its crimes.",
+      "Rival brothers and a wronged father."
+    ],
+    "original_title": "Die Räuber"
+  },
+  {
+    "id": "schopenhauer-world-will",
+    "title": "The World as Will and Representation",
+    "author": "schopenhauer",
+    "year": 1818,
+    "form": "treatise",
+    "overview": "The world is representation for a subject and, underneath, a blind, insatiable Will. Life is suffering; relief comes through art, compassion and denial of the will.",
+    "key_points": [
+      "Will as the thing-in-itself.",
+      "Pessimism: striving brings suffering.",
+      "Art and asceticism as release."
+    ],
+    "original_title": "Die Welt als Wille und Vorstellung",
+    "sources": [
+      {
+        "source": "sep-schopenhauer"
+      }
+    ]
+  },
+  {
+    "id": "shakespeare-hamlet",
+    "title": "Hamlet",
+    "author": "shakespeare",
+    "year": 1600,
+    "form": "play",
+    "overview": "Written around 1600. Prince Hamlet, told by his father's ghost that his uncle, now king and married to his mother, murdered him, delays his revenge, feigns madness and stages a play to test the king's guilt.",
+    "key_points": [
+      "Thought against action: Hamlet's delay.",
+      "The play within the play, to catch the king's conscience.",
+      "The closet scene, where Hamlet confronts his mother."
+    ]
+  },
+  {
+    "id": "shestov-dostoevsky-nietzsche",
+    "title": "Dostoevsky and Nietzsche: The Philosophy of Tragedy",
+    "author": "shestov",
+    "year": 1903,
+    "form": "treatise",
+    "overview": "Reads Notes from Underground as the turning point where Dostoevsky, like Nietzsche, broke with idealism and faced the horror of existence.",
+    "key_points": [
+      "The underground man as Dostoevsky's real voice.",
+      "Against the consolations of reason and ethics."
+    ],
+    "original_title": "Достоевский и Нитше. Философия трагедии"
+  },
+  {
+    "id": "sophocles-antigone",
+    "title": "Antigone",
+    "author": "sophocles",
+    "year": -441,
+    "form": "play",
+    "overview": "First performed around 441 BC. Antigone buries her brother against King Creon's decree, appealing to the unwritten law of the gods; both are destroyed.",
+    "key_points": [
+      "Family duty and divine law against the law of the city.",
+      "Neither Antigone nor Creon will yield.",
+      "Creon learns too late, after his son and wife are dead."
+    ]
+  },
+  {
+    "id": "stirner-ego",
+    "title": "The Ego and Its Own",
+    "author": "stirner",
+    "year": 1844,
+    "form": "treatise",
+    "overview": "A radical egoism that dismisses God, Man, State and Morality as \"spooks\" ruling over the individual.",
+    "key_points": [
+      "Every abstraction above the individual is a new religion.",
+      "Attack on Feuerbach's humanism."
+    ],
+    "original_title": "Der Einzige und sein Eigentum",
+    "sources": [
+      {
+        "source": "sep-stirner"
+      }
+    ]
+  },
+  {
+    "id": "strauss-old-faith",
+    "title": "The Old Faith and the New",
+    "original_title": "Der alte und der neue Glaube",
+    "author": "david-strauss",
+    "year": 1872,
+    "form": "treatise",
+    "overview": "Strauss asks whether educated people are still Christians and answers no, offering instead a creed built on modern science and on German poetry and music.",
+    "key_points": [
+      "Christian belief is no longer tenable.",
+      "Science, Darwin included, replaces revelation.",
+      "Culture and art take over religion's consoling role."
+    ]
+  },
+  {
+    "id": "tolstoy-anna-karenina",
+    "title": "Anna Karenina",
+    "original_title": "Анна Каренина",
+    "author": "tolstoy",
+    "year": 1875,
+    "year_end": 1877,
+    "form": "novel",
+    "overview": "Two stories in counterpoint: Anna's affair with Vronsky, which costs her her son and her place in society and ends in suicide, and Levin's life on his estate, his marriage to Kitty and his search for faith.",
+    "key_points": [
+      "Society forgives discretion, not honesty: Anna is ruined for living openly with Vronsky.",
+      "Levin's farming and family life are the novel's counterweight to the city.",
+      "In Part VIII Levin, after reading the philosophers, finds faith in a peasant's remark about living for the soul."
+    ]
+  },
+  {
+    "id": "tolstoy-confession",
+    "title": "A Confession",
+    "author": "tolstoy",
+    "year": 1882,
+    "form": "memoir",
+    "overview": "Tolstoy's account of the crisis in which success and family felt meaningless, and of his turn to a simple faith.",
+    "key_points": [
+      "Reason cannot answer \"why live?\"",
+      "Surveys Solomon, Socrates, Buddha and Schopenhauer.",
+      "Faith as the knowledge of the meaning of life."
+    ],
+    "original_title": "Исповедь"
+  },
+  {
+    "id": "tolstoy-kingdom-of-god",
+    "title": "The Kingdom of God Is Within You",
+    "original_title": "Царство Божие внутри вас",
+    "author": "tolstoy",
+    "year": 1894,
+    "form": "treatise",
+    "overview": "Tolstoy's case that Christ's command not to resist evil by force rules out all violence, including the state's armies, courts and conscription. It opens with the earlier Christians who taught the same and whom his critics ignored.",
+    "key_points": [
+      "Non-resistance to evil by force is the heart of Christ's teaching.",
+      "Churches and states have obscured that teaching because it condemns them.",
+      "Conscription makes every man complicit; a Christian must refuse it."
+    ]
+  },
+  {
+    "id": "tolstoy-kreutzer-sonata",
+    "title": "The Kreutzer Sonata",
+    "original_title": "Крейцерова соната",
+    "author": "tolstoy",
+    "year": 1889,
+    "form": "novella",
+    "overview": "On a train, Pozdnyshev tells how a marriage built on sexual desire and jealousy led him to kill his wife, whom he suspected with a violinist after they played Beethoven's Kreutzer Sonata together.",
+    "key_points": [
+      "Pozdnyshev condemns sexual love, even within marriage, as the root of his misery.",
+      "Music, he says, forces feelings on the listener that he did not choose.",
+      "Tolstoy defended the ideal of chastity in a published afterword."
+    ]
+  },
+  {
+    "id": "tolstoy-war-and-peace",
+    "title": "War and Peace",
+    "original_title": "Война и мир",
+    "author": "tolstoy",
+    "year": 1865,
+    "year_end": 1869,
+    "form": "novel",
+    "overview": "Russian society through the Napoleonic Wars, from 1805 to 1812, followed through Pierre Bezukhov, Prince Andrei Bolkonsky and Natasha Rostova. Tolstoy interleaves the story with essays arguing that history is made by countless ordinary acts, not by the will of great men.",
+    "key_points": [
+      "Napoleon's will counts for less than the sum of ordinary people's actions.",
+      "Pierre looks for meaning in Freemasonry and in captivity, and finds it in plain acceptance of life.",
+      "The Second Epilogue sets out Tolstoy's case on freedom and necessity in history."
+    ]
+  },
+  {
+    "id": "tolstoy-what-is-art",
+    "title": "What Is Art?",
+    "original_title": "Что такое искусство?",
+    "author": "tolstoy",
+    "year": 1897,
+    "form": "essay",
+    "overview": "Tolstoy rejects definitions of art by beauty or pleasure and defines it as passing on a feeling the artist has lived through, so that others share it. By that test he dismisses much celebrated modern art, Wagner's included, as counterfeit.",
+    "key_points": [
+      "Art is the transmission of felt emotion from one person to others.",
+      "Art made for beauty and pleasure serves an idle upper class.",
+      "Good art unites people in feeling, as religious and universal art do."
+    ]
+  },
+  {
+    "id": "turgenev-fathers-sons",
+    "title": "Fathers and Sons",
+    "author": "turgenev",
+    "year": 1862,
+    "form": "novel",
+    "overview": "Bazarov, a young medical student, declares himself a nihilist and scorns art, love and his elders' liberalism, then falls in love and dies of an infection.",
+    "key_points": [
+      "Named and defined \"nihilism\" for Russian readers.",
+      "Generational clash between 1840s liberals and 1860s radicals.",
+      "Science and utility against art and sentiment."
+    ],
+    "original_title": "Отцы и дети",
+    "movements": [
+      "russian-nihilism"
+    ]
+  },
+  {
+    "id": "voltaire-three-impostors",
+    "title": "Epistle to the Author of the Book of the Three Impostors",
+    "author": "voltaire",
+    "year": 1770,
+    "form": "poem",
+    "overview": "A verse epistle answering an atheist pamphlet; contains the line that if God did not exist, it would be necessary to invent him.",
+    "key_points": [
+      "God as a social necessity."
+    ],
+    "original_title": "Épître à l'auteur du livre des Trois imposteurs"
+  }
+]

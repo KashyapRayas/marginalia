@@ -1,0 +1,1498 @@
+[
+ {
+  "link": "demons--socialism--embodies",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Fourierist",
+   "Liputin"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 2
+  },
+  "expect_label": "Part I, ch. 2"
+ },
+ {
+  "link": "demons--nouveau-monde--alludes",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "unlimited despotism",
+   "unlimited freedom"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 7
+  },
+  "expect_label": "Part II, ch. 7"
+ },
+ {
+  "link": "demons--nihilism--embodies",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Virginsky",
+   "(name.?day|birthday)"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 7
+  },
+  "expect_label": "Part II, ch. 7"
+ },
+ {
+  "link": "demons--turgenev--parodies",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Merci",
+   "Karmazinov"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 1
+  },
+  "expect_label": "Part III, ch. 1"
+ },
+ {
+  "link": "demons--demons--epigraph",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Demons have bewitched",
+   "Pushkin"
+  ],
+  "expect": {
+   "front": true
+  },
+  "expect_label": "Epigraph"
+ },
+ {
+  "link": "demons--granovsky--character",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Granovsky"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 1
+  },
+  "expect_label": "Part I, ch. 1"
+ },
+ {
+  "link": "demons--granovsky--character",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Demons_(Dostoevsky_novel)",
+  "all": [
+   "Granovsky",
+   "Stepan"
+  ],
+  "source": "wiki-demons"
+ },
+ {
+  "link": "demons--nechaev--character",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Demons_(Dostoevsky_novel)",
+  "all": [
+   "Nechayev|Nechaev",
+   "Ivanov"
+  ],
+  "source": "wiki-demons"
+ },
+ {
+  "link": "demons--catechism--alludes",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Catechism_of_a_Revolutionary",
+  "all": [
+   "Dostoevsky",
+   "Demons|Possessed"
+  ],
+  "source": "wiki-catechism"
+ },
+ {
+  "link": "demons--fathers-sons--alludes",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Demons_(Dostoevsky_novel)",
+  "all": [
+   "Fathers and Sons",
+   "Turgenev"
+  ],
+  "source": "wiki-demons"
+ },
+ {
+  "link": "karamazov--three-impostors--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "invent",
+   "eighteenth century"
+  ],
+  "expect": {
+   "book": 5,
+   "chapter": 3
+  },
+  "expect_label": "Book V, ch. 3"
+ },
+ {
+  "link": "karamazov--ode-to-joy--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Schiller",
+   "joy"
+  ],
+  "expect": {
+   "book": 3,
+   "chapter": 3
+  },
+  "expect_label": "Book III, ch. 3"
+ },
+ {
+  "link": "karamazov--robbers--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Karl\\s+Moor",
+   "Franz\\s+Moor"
+  ],
+  "expect": {
+   "book": 2,
+   "chapter": 6
+  },
+  "expect_label": "Book II, ch. 6"
+ },
+ {
+  "link": "karamazov--faust--alludes",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Mephistopheles"
+  ],
+  "expect": {
+   "book": 11,
+   "chapter": 9
+  },
+  "expect_label": "Book XI, ch. 9"
+ },
+ {
+  "link": "karamazov--diderot--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Diderot"
+  ],
+  "expect": {
+   "book": 2,
+   "chapter": 2
+  },
+  "expect_label": "Book II, ch. 2"
+ },
+ {
+  "link": "karamazov--socialism--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Tower of Babel",
+   "[Ss]ocialism"
+  ],
+  "expect": {
+   "book": 1,
+   "chapter": 5
+  },
+  "expect_label": "Book I, ch. 5"
+ },
+ {
+  "link": "crime-punishment--napoleon3-julius-caesar--alludes",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "Napoleon",
+   "article"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 5
+  },
+  "expect_label": "Part III, ch. 5"
+ },
+ {
+  "link": "crime-punishment--what-is-to-be-done--parodies",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "Lebeziatnikov|Lebezyatnikov",
+   "commune"
+  ],
+  "expect": {
+   "part": 5,
+   "chapter": 1
+  },
+  "expect_label": "Part V, ch. 1"
+ },
+ {
+  "link": "crime-punishment--socialism--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "phalanstery"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 5
+  },
+  "expect_label": "Part III, ch. 5"
+ },
+ {
+  "link": "crime-punishment--nihilism--embodies",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "one death",
+   "hundred lives"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 6
+  },
+  "expect_label": "Part I, ch. 6"
+ },
+ {
+  "link": "notes-underground--what-is-to-be-done--responds",
+  "kind": "text",
+  "text": "pg600",
+  "all": [
+   "palace of crystal"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "expect_label": "Part I, ch. 7–10"
+ },
+ {
+  "link": "notes-underground--anthropological-principle--responds",
+  "kind": "text",
+  "text": "pg600",
+  "all": [
+   "(own|real normal) interests",
+   "(nasty|advantage)"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 7
+  },
+  "expect_label": "Part I, ch. 7"
+ },
+ {
+  "link": "notes-underground--confessions--references",
+  "kind": "text",
+  "text": "pg600",
+  "all": [
+   "Rousseau",
+   "Heine"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 11
+  },
+  "expect_label": "Part I, ch. 11"
+ },
+ {
+  "link": "notes-underground--heine--references",
+  "kind": "text",
+  "text": "pg600",
+  "all": [
+   "Heine",
+   "autobiograph"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 11
+  },
+  "expect_label": "Part I, ch. 11"
+ },
+ {
+  "link": "notes-underground--what-is-to-be-done--responds",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Notes_from_Underground",
+  "all": [
+   "Crystal Palace",
+   "Chernyshevsky"
+  ],
+  "source": "wiki-notes-underground"
+ },
+ {
+  "link": "idiot--poor-knight--references",
+  "kind": "text",
+  "text": "pg2638",
+  "all": [
+   "poor knight"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 7
+  },
+  "expect_label": "Part II, ch. 7"
+ },
+ {
+  "link": "idiot--don-quixote--influenced",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Idiot",
+  "all": [
+   "Don Quixote",
+   "(beautiful|Myshkin)"
+  ],
+  "source": "wiki-idiot"
+ },
+ {
+  "link": "idiot--pickwick--influenced",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Idiot",
+  "all": [
+   "Pickwick",
+   "(Quixote|beautiful)"
+  ],
+  "source": "wiki-idiot"
+ },
+ {
+  "link": "poor-folk--overcoat--responds",
+  "kind": "text",
+  "text": "pg2302",
+  "all": [
+   "(Overcoat|Cloak|Greatcoat)",
+   "(Gogol|clerk|copy|book)"
+  ],
+  "expect": {
+   "letter": "July"
+  },
+  "expect_label": "letters of July"
+ },
+ {
+  "link": "poor-folk--overcoat--responds",
+  "kind": "text",
+  "text": "pg2302",
+  "all": [
+   "cloak while yet he is ALIVE",
+   "(book|author)"
+  ],
+  "expect": {
+   "letter": "July 8th"
+  },
+  "expect_label": "letter of July 8th"
+ },
+ {
+  "link": "poor-folk--stationmaster--references",
+  "kind": "text",
+  "text": "pg2302",
+  "all": [
+   "Station\\s+Overseer"
+  ],
+  "expect": {
+   "letter": "July"
+  },
+  "expect_label": "letters of July"
+ },
+ {
+  "link": "fathers-sons--force-matter--references",
+  "kind": "text",
+  "text": "pg30723",
+  "all": [
+   "(Stoff und Kraft|Kraft und Stoff|B[üu]chner)"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "fathers-sons--nihilism--embodies",
+  "kind": "text",
+  "text": "pg30723",
+  "all": [
+   "nihilist",
+   "authorit"
+  ],
+  "expect": {
+   "chapter": 5
+  },
+  "expect_label": "ch. 5"
+ },
+ {
+  "link": "twilight--dostoevsky--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Dosto[iy]?[ei]?v?w?sky|Dostoiewsky|Dostoievsky|Dostoyevsky"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 45
+  },
+  "expect_label": "Skirmishes, §45"
+ },
+ {
+  "link": "birth-tragedy--world-will--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "Schopenhauer",
+   "(Maya|principium individuationis)"
+  ],
+  "expect": {
+   "section": 1
+  },
+  "expect_label": "§1"
+ },
+ {
+  "link": "twilight--notes-underground--influenced",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Notes_from_Underground",
+  "all": [
+   "Nietzsche",
+   "French translation"
+  ],
+  "source": "wiki-notes-underground"
+ },
+ {
+  "link": "manifesto--socialism--references",
+  "kind": "text",
+  "text": "pg61",
+  "all": [
+   "Fourier",
+   "Owen"
+  ],
+  "expect": {
+   "section": 3,
+   "sub": 3
+  },
+  "expect_label": "III.3"
+ },
+ {
+  "link": "ward-6--meditations--references",
+  "kind": "text",
+  "text": "pg13409",
+  "all": [
+   "Marcus Aurelius"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "ward-6--stoicism--embodies",
+  "kind": "text",
+  "text": "pg13409",
+  "all": [
+   "Stoic"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "confession--world-will--references",
+  "kind": "text",
+  "text": "pg46447",
+  "all": [
+   "Schopenhauer"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "ego--essence-christianity--responds",
+  "kind": "text",
+  "text": "pg34580",
+  "all": [
+   "Feuerbach"
+  ]
+ },
+ {
+  "link": "essence-christianity--phenomenology--influenced",
+  "kind": "text",
+  "text": "pg47025",
+  "all": [
+   "Hegel"
+  ]
+ },
+ {
+  "link": "what-is-to-be-done--fathers-sons--responds",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/What_Is_to_Be_Done%3F_(novel)",
+  "all": [
+   "Fathers and Sons",
+   "Turgenev"
+  ],
+  "source": "wiki-witbd"
+ },
+ {
+  "link": "what-is-to-be-done--nouveau-monde--alludes",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/What_Is_to_Be_Done%3F_(novel)",
+  "all": [
+   "Fourier",
+   "(dream|phalanst)"
+  ],
+  "source": "wiki-witbd",
+  "window": 900
+ },
+ {
+  "link": "what-is-to-be-done--essence-christianity--influenced",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky",
+  "all": [
+   "Feuerbach"
+  ],
+  "source": "wiki-chernyshevsky"
+ },
+ {
+  "link": "anthropological-principle--essence-christianity--influenced",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky",
+  "all": [
+   "Feuerbach",
+   "(anthropolog|materialis)"
+  ],
+  "source": "wiki-chernyshevsky",
+  "window": 900
+ },
+ {
+  "link": "bazarov--fathers-sons--responds",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Dmitry_Pisarev",
+  "all": [
+   "Bazarov"
+  ],
+  "source": "wiki-pisarev"
+ },
+ {
+  "link": "letter-to-gogol--selected-passages--responds",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Vissarion_Belinsky",
+  "all": [
+   "Correspondence with Friends",
+   "Gogol"
+  ],
+  "source": "wiki-belinsky"
+ },
+ {
+  "link": "fear-trembling--hegel--responds",
+  "kind": "text",
+  "text": "pg60333",
+  "all": [
+   "go right on",
+   "Descartes"
+  ],
+  "expect": {
+   "chapter": "INTRODUCTION II"
+  },
+  "expect_label": "Preface"
+ },
+ {
+  "link": "fear-trembling--hegel--responds",
+  "kind": "text",
+  "text": "pg60333",
+  "all": [
+   "Hegel",
+   "Abraham"
+  ],
+  "expect": {
+   "chapter": "PRELIMINARY"
+  },
+  "expect_label": "Preliminary Expectoration"
+ },
+ {
+  "link": "being-time--kierkegaard--influenced",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/heidegger/",
+  "all": [
+   "Kierkegaard"
+  ],
+  "source": "sep-heidegger"
+ },
+ {
+  "link": "being-nothingness--being-time--influenced",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/sartre/",
+  "all": [
+   "Heidegger",
+   "(Being and Nothingness|Being and Time)"
+  ],
+  "source": "sep-sartre",
+  "window": 900
+ },
+ {
+  "link": "dostoevsky-nietzsche--notes-underground--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Lev_Shestov",
+  "all": [
+   "Dostoevsky and Nietzsche"
+  ],
+  "source": "wiki-shestov",
+  "note": "Confirms the book exists; does not by itself confirm it discusses Notes from Underground.",
+  "partial": true
+ },
+ {
+  "link": "myth-sisyphus--demons--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+  "all": [
+   "Possessed",
+   "Dostoevsky"
+  ],
+  "source": "wiki-myth"
+ },
+ {
+  "link": "myth-sisyphus--demons--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "Kirolov|Kirilov|Kirillov",
+   "Possessed"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "myth-sisyphus--karamazov--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+  "all": [
+   "Karamazov",
+   "Dostoevsky"
+  ],
+  "source": "wiki-myth"
+ },
+ {
+  "link": "myth-sisyphus--kierkegaard--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "written against existentialists",
+   "Kierkegaard"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "myth-sisyphus--shestov--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "written against existentialists",
+   "Shestov"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "myth-sisyphus--jaspers--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "written against existentialists",
+   "Jaspers"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "myth-sisyphus--being-time--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "written against existentialists",
+   "Heidegger"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "myth-sisyphus--husserl--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "written against existentialists",
+   "Husserl"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "myth-sisyphus--trial--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+  "all": [
+   "Hope and the Absurd",
+   "Kafka"
+  ],
+  "source": "wiki-myth",
+  "note": "Confirms the Kafka appendix; the page does not name The Trial.",
+  "partial": true
+ },
+ {
+  "link": "myth-sisyphus--castle--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+  "all": [
+   "Hope and the Absurd",
+   "Kafka"
+  ],
+  "source": "wiki-myth",
+  "note": "Confirms the Kafka appendix; the page does not name The Castle.",
+  "partial": true
+ },
+ {
+  "link": "rebel--sade--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "Camus focuses on a variety of major figures",
+   "Sade"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "rebel--sade--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Marquis_de_Sade",
+  "all": [
+   "Albert Camus , writing in 1951",
+   "Sade"
+  ],
+  "source": "wiki-sade"
+ },
+ {
+  "link": "rebel--karamazov--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "Camus focuses on a variety of major figures",
+   "Karamazov"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "rebel--phenomenology--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "Camus focuses on a variety of major figures",
+   "Hegel"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "rebel--manifesto--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "Camus focuses on a variety of major figures",
+   "Marx"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "rebel--nietzsche--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "Camus focuses on a variety of major figures",
+   "Nietzsche"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "rebel--ego--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Max_Stirner",
+  "all": [
+   "Albert Camus in The Rebel"
+  ],
+  "source": "wiki-stirner"
+ },
+ {
+  "link": "rebel--ego--references",
+  "kind": "web",
+  "url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+  "all": [
+   "étudie successivement",
+   "Stirner"
+  ],
+  "source": "frwiki-homme-revolte"
+ },
+ {
+  "link": "fall--hero--epigraph",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/A_Hero_of_Our_Time",
+  "all": [
+   "The Fall begins with an excerpt",
+   "Lermontov"
+  ],
+  "source": "wiki-hero"
+ },
+ {
+  "link": "plague--serious-reflections--epigraph",
+  "kind": "web",
+  "url": "https://fr.wikipedia.org/wiki/La_Peste",
+  "all": [
+   "épigraphe",
+   "Defoe"
+  ],
+  "source": "frwiki-la-peste",
+  "note": "The French article says the epigraph comes from Defoe's Robinson Crusoe; Serious Reflections is the third Crusoe volume."
+ },
+ {
+  "link": "possessed--demons--adapts",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Demons_(Dostoevsky_novel)",
+  "all": [
+   "Camus"
+  ],
+  "source": "wiki-demons"
+ },
+ {
+  "link": "explication-etranger--stranger--responds",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)",
+  "all": [
+   "Sartre"
+  ],
+  "source": "wiki-stranger"
+ },
+ {
+  "link": "reply-camus--rebel--responds",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Rebel_(book)",
+  "all": [
+   "Sartre",
+   "(Rebel|Temps modernes|Jeanson)"
+  ],
+  "source": "wiki-rebel",
+  "window": 900
+ },
+ {
+  "link": "dostoevsky-parricide--karamazov--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Brothers_Karamazov",
+  "all": [
+   "Dostoevsky and Parricide",
+   "Freud"
+  ],
+  "source": "wiki-karamazov"
+ },
+ {
+  "link": "berdyaev-dostoevsky--dostoevsky--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Nikolai_Berdyaev",
+  "all": [
+   "Dostoevsky"
+  ],
+  "source": "wiki-berdyaev"
+ },
+ {
+  "link": "berdyaev-dostoevsky--demons--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Nikolai_Berdyaev",
+  "all": [
+   "Dostoevsky"
+  ],
+  "source": "wiki-berdyaev"
+ },
+ {
+  "link": "bakhtin-problems--dostoevsky--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Mikhail_Bakhtin",
+  "all": [
+   "Problems of Dostoevsky",
+   "polyphon",
+   "(voices|novel)"
+  ],
+  "source": "wiki-bakhtin",
+  "window": 1200
+ },
+ {
+  "link": "christian-metaphysics--plotinus--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "relationship of Plotinus to Augustine"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "christian-metaphysics--plotinus--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Albert_Camus",
+  "all": [
+   "thesis on Plotinus"
+  ],
+  "source": "wiki-camus"
+ },
+ {
+  "link": "christian-metaphysics--augustine--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/camus/",
+  "all": [
+   "relationship of Plotinus to Augustine"
+  ],
+  "source": "sep-camus"
+ },
+ {
+  "link": "christian-metaphysics--augustine--references",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/Albert_Camus",
+  "all": [
+   "Plotin et de saint Augustin"
+  ],
+  "source": "wiki-camus"
+ },
+ {
+  "link": "rebel--epicurus--references",
+  "kind": "web",
+  "url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+  "all": [
+   "étudie successivement",
+   "Épicure"
+  ],
+  "source": "frwiki-homme-revolte"
+ },
+ {
+  "link": "rebel--lucretius--references",
+  "kind": "web",
+  "url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+  "all": [
+   "étudie successivement",
+   "Lucrèce"
+  ],
+  "source": "frwiki-homme-revolte"
+ },
+ {
+  "link": "rebel--lautreamont--references",
+  "kind": "web",
+  "url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+  "all": [
+   "étudie successivement",
+   "Lautréamont"
+  ],
+  "source": "frwiki-homme-revolte"
+ },
+ {
+  "link": "rebel--rimbaud--references",
+  "kind": "web",
+  "url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+  "all": [
+   "étudie successivement",
+   "Rimbaud"
+  ],
+  "source": "frwiki-homme-revolte"
+ },
+ {
+  "link": "rebel--saint-just--references",
+  "kind": "web",
+  "url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+  "all": [
+   "étudie successivement",
+   "Saint-Just"
+  ],
+  "source": "frwiki-homme-revolte"
+ },
+ {
+  "link": "rebel--social-contract--references",
+  "kind": "web",
+  "url": "https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9",
+  "all": [
+   "étudie successivement",
+   "Rousseau"
+  ],
+  "source": "frwiki-homme-revolte",
+  "note": "Confirms Camus discusses Rousseau; the page does not name the Social Contract.",
+  "partial": true
+ },
+ {
+  "link": "fall--divine-comedy--alludes",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Fall_(Camus_novel)",
+  "all": [
+   "parallels between Clamence's fall and Dante",
+   "Inferno"
+  ],
+  "source": "wiki-fall"
+ },
+ {
+  "link": "fall--divine-comedy--alludes",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/wiki/The_Fall_(Camus_novel)",
+  "all": [
+   "concentric canals resemble the circles of hell"
+  ],
+  "source": "wiki-fall"
+ },
+ {
+  "link": "antichrist--dostoevsky--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "Dostoyevsky",
+   "décadent"
+  ],
+  "expect": {
+   "section": 31
+  },
+  "expect_label": "§31"
+ },
+ {
+  "link": "antichrist--renan--references",
+  "kind": "text",
+  "text": "pg19322",
+  "all": [
+   "Renan",
+   "mountebank"
+  ],
+  "expect": {
+   "section": 29
+  },
+  "expect_label": "§29"
+ },
+ {
+  "link": "genealogy--ree-origin--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Paul Rée",
+   "Origin of the Moral Emotions"
+  ],
+  "expect": {
+   "chapter": "PREFACE",
+   "section": 4
+  },
+  "expect_label": "Preface, §4"
+ },
+ {
+  "link": "bge--kant--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Kant",
+   "categorical"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 5
+  },
+  "expect_label": "Ch. I, §5"
+ },
+ {
+  "link": "bge--spinoza--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Spinoza",
+   "mathematical form"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 5
+  },
+  "expect_label": "Ch. I, §5"
+ },
+ {
+  "link": "twilight--heraclitus--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Heraclitus",
+   "reverence"
+  ],
+  "expect": {
+   "chapter": "“REASON” IN PHILOSOPHY",
+   "section": 2
+  },
+  "expect_label": "\"Reason\" in Philosophy, §2"
+ },
+ {
+  "link": "twilight--socrates--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Socrates",
+   "Æsculapius"
+  ],
+  "expect": {
+   "chapter": "THE PROBLEM OF SOCRATES",
+   "section": 1
+  },
+  "expect_label": "The Problem of Socrates, §1"
+ },
+ {
+  "link": "birth-tragedy--wagner--references",
+  "kind": "text",
+  "text": "pg51356",
+  "all": [
+   "highly honoured friend",
+   "Beethoven"
+  ],
+  "expect": {
+   "front": true
+  },
+  "expect_label": "Foreword to Richard Wagner"
+ },
+ {
+  "link": "untimely--strauss-old-faith--references",
+  "kind": "text",
+  "text": "pg5652",
+  "all": [
+   "The Old Faith",
+   "confessor"
+  ],
+  "expect": {
+   "chapter": "DAVID STRAUSS",
+   "section": 3
+  },
+  "expect_label": "\"David Strauss\", §3"
+ },
+ {
+  "link": "untimely--schopenhauer--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "hard teacher",
+   "Schopenhauer"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 1
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §1"
+ },
+ {
+  "link": "phenomenology--antigone--references",
+  "kind": "text",
+  "text": "pg6698",
+  "all": [
+   "Antigone",
+   "Sophokles"
+  ],
+  "expect": {
+   "chapter": 5,
+   "section": "C"
+  },
+  "expect_label": "ch. V, C (law-testing reason)"
+ },
+ {
+  "link": "phenomenology--antigone--references",
+  "kind": "text",
+  "text": "pg6698",
+  "all": [
+   "Antigone",
+   "wissentlich"
+  ],
+  "expect": {
+   "chapter": 6,
+   "section": "A"
+  },
+  "expect_label": "ch. VI, A (the ethical world)"
+ },
+ {
+  "link": "phenomenology--stoicism--references",
+  "kind": "text",
+  "text": "pg6698",
+  "all": [
+   "Stoizismus",
+   "Prinzip"
+  ],
+  "expect": {
+   "chapter": 4,
+   "section": "B"
+  },
+  "expect_label": "ch. IV, B"
+ },
+ {
+  "link": "concept-irony--socrates--references",
+  "kind": "web",
+  "url": "https://plato.stanford.edu/entries/kierkegaard/",
+  "all": [
+   "Concept of Irony",
+   "irony as practiced by Socrates"
+  ],
+  "source": "sep-kierkegaard"
+ },
+ {
+  "link": "anna-karenina--world-will--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "reading Schopenhauer",
+   "love"
+  ],
+  "expect": {
+   "part": 8,
+   "chapter": 9
+  },
+  "expect_label": "Part VIII, ch. 9"
+ },
+ {
+  "link": "anna-karenina--khomyakov--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "Homiakov",
+   "church"
+  ],
+  "expect": {
+   "part": 8,
+   "chapter": 9
+  },
+  "expect_label": "Part VIII, ch. 9"
+ },
+ {
+  "link": "war-and-peace--social-contract--references",
+  "kind": "text",
+  "text": "pg2600",
+  "all": [
+   "Contrat Social",
+   "vicomte"
+  ],
+  "expect": {
+   "book": 1,
+   "chapter": 5
+  },
+  "expect_label": "Book I, ch. 5"
+ },
+ {
+  "link": "war-and-peace--social-contract--references",
+  "kind": "text",
+  "text": "pg2600",
+  "all": [
+   "Contrat Social",
+   "drown"
+  ],
+  "expect": {
+   "epilogue": "SECOND",
+   "chapter": 2
+  },
+  "expect_label": "Second Epilogue, ch. 2"
+ },
+ {
+  "link": "kreutzer-sonata--schopenhauer--references",
+  "kind": "text",
+  "text": "pg689",
+  "all": [
+   "Schopenhauers",
+   "Nirvana"
+  ],
+  "expect": {
+   "chapter": 11
+  },
+  "expect_label": "ch. 11"
+ },
+ {
+  "link": "kingdom-of-god--garrison-declaration--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "DECLARATION OF SENTIMENTS",
+   "1838"
+  ],
+  "expect": {
+   "chapter": 1
+  },
+  "expect_label": "ch. 1"
+ },
+ {
+  "link": "kingdom-of-god--adin-ballou--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "Adin Ballou",
+   "non-resistance"
+  ],
+  "expect": {
+   "chapter": 1
+  },
+  "expect_label": "ch. 1"
+ },
+ {
+  "link": "kingdom-of-god--chelcicky--references",
+  "kind": "text",
+  "text": "pg4602",
+  "all": [
+   "Helchitsky",
+   "Net of Faith"
+  ],
+  "expect": {
+   "chapter": 1
+  },
+  "expect_label": "ch. 1"
+ },
+ {
+  "link": "what-is-art--kant--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "teaching of Kant"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--kant--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Kant",
+   "disinterested pleasure"
+  ],
+  "expect": {
+   "chapter": 4
+  },
+  "expect_label": "ch. 4"
+ },
+ {
+  "link": "what-is-art--wagner--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Nibelung",
+   "Wagner"
+  ],
+  "expect": {
+   "chapter": 13
+  },
+  "expect_label": "ch. 13"
+ },
+ {
+  "link": "what-is-art--nietzsche--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Nietzsche and Wagner",
+   "intelligible"
+  ],
+  "expect": {
+   "chapter": 10
+  },
+  "expect_label": "ch. 10"
+ },
+ {
+  "link": "what-is-art--nietzsche--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "prophet Nietzsche"
+  ],
+  "expect": {
+   "chapter": 17
+  },
+  "expect_label": "ch. 17"
+ },
+ {
+  "link": "confession--socrates--references",
+  "kind": "text",
+  "text": "pg46447",
+  "all": [
+   "Socrate",
+   "mourir"
+  ],
+  "expect": {
+   "chapter": 6
+  },
+  "expect_label": "ch. 6"
+ },
+ {
+  "link": "seagull--hamlet--references",
+  "kind": "text",
+  "text": "pg1754",
+  "all": [
+   "Quoting from Hamlet"
+  ],
+  "expect": {
+   "act": 1
+  },
+  "expect_label": "Act I"
+ },
+ {
+  "link": "seagull--hamlet--references",
+  "kind": "text",
+  "text": "pg1754",
+  "all": [
+   "another Hamlet",
+   "Words, words"
+  ],
+  "expect": {
+   "act": 2
+  },
+  "expect_label": "Act II"
+ },
+ {
+  "link": "seagull--on-the-water--references",
+  "kind": "text",
+  "text": "pg1754",
+  "all": [
+   "On the Water",
+   "Maupassant"
+  ],
+  "expect": {
+   "act": 2
+  },
+  "expect_label": "Act II"
+ },
+ {
+  "link": "duel--hero--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "Petchorin",
+   "fathers in flesh"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "duel--hero--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "Lermontov",
+   "duel"
+  ],
+  "expect": {
+   "chapter": 19
+  },
+  "expect_label": "ch. 19"
+ },
+ {
+  "link": "duel--fathers-sons--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "Bazarov",
+   "fathers in flesh"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "duel--fathers-sons--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "Bazarov had a duel"
+  ],
+  "expect": {
+   "chapter": 19
+  },
+  "expect_label": "ch. 19"
+ }
+]

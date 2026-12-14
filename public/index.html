@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marginalia — what to read before you read</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&display=swap">
+  <script>try{var t=localStorage.getItem('marginalia-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill-rule='evenodd' d='M1 16a15 15 0 1 0 30 0a15 15 0 1 0-30 0zM15.2 10.6C12.9 9.3 10.4 9 8 9.5v12c2.4-.5 4.9-.2 7.2 1.1zM16.8 10.6c2.3-1.3 4.8-1.6 7.2-1.1v12c-2.4-.5-4.9-.2-7.2 1.1z' fill='%23f6821f'/></svg>">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="side" aria-label="Site">
+      <a class="brand" href="#/start" aria-label="Marginalia, start page">
+        <svg class="logo" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path fill-rule="evenodd" d="M1 16a15 15 0 1 0 30 0a15 15 0 1 0-30 0zM15.2 10.6C12.9 9.3 10.4 9 8 9.5v12c2.4-.5 4.9-.2 7.2 1.1zM16.8 10.6c2.3-1.3 4.8-1.6 7.2-1.1v12c-2.4-.5-4.9-.2-7.2 1.1z" fill="var(--brand)"/></svg>
+        <span>Marginalia</span>
+      </a>
+      <button class="search-field" data-action="palette" aria-label="Search books and thinkers (Command K)">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>
+        <span>Search…</span><span class="kbd">⌘K</span>
+      </button>
+      <button class="menu-btn" id="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="tabs"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+      <nav id="tabs" aria-label="Views"></nav>
+      <div class="side-backdrop" id="side-backdrop"></div>
+    </aside>
+    <main id="main" tabindex="-1"><div class="skeleton" style="width:30%;height:28px"></div><div class="skeleton"></div><div class="skeleton" style="width:80%"></div></main>
+  </div>
+  <dialog id="palette" aria-label="Search">
+    <input class="input" id="pal-input" type="search" placeholder="Search books, thinkers and movements" role="combobox" aria-expanded="true" aria-controls="pal-results" aria-autocomplete="list" autocomplete="off">
+    <ul class="results" id="pal-results" role="listbox"></ul>
+  </dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,678 @@
+[
+  {
+    "id": "adin-ballou",
+    "name": "Adin Ballou",
+    "born": 1803,
+    "died": 1890,
+    "origin": "United States",
+    "summary": "Minister who founded the Hopedale community and wrote the fullest American case for Christian non-resistance. Corresponded with Tolstoy late in life.",
+    "wikidata": "Q1104729"
+  },
+  {
+    "id": "augustine",
+    "name": "Augustine of Hippo",
+    "born": 354,
+    "died": 430,
+    "origin": "Roman North Africa",
+    "summary": "Bishop of Hippo, in what is now Algeria. His Confessions and City of God fused Neoplatonism with Christianity and set the terms of Western thinking on sin, grace and history.",
+    "wikidata": "Q8018"
+  },
+  {
+    "id": "bakhtin",
+    "name": "Mikhail Bakhtin",
+    "born": 1895,
+    "died": 1975,
+    "origin": "Russia",
+    "summary": "Literary theorist who argued that Dostoevsky invented the polyphonic novel: many independent voices, none overruled by the author.",
+    "wikidata": "Q185375"
+  },
+  {
+    "id": "belinsky",
+    "name": "Vissarion Belinsky",
+    "born": 1811,
+    "died": 1848,
+    "origin": "Russia",
+    "summary": "The most influential Russian critic of the 1840s. Championed Gogol and the young Dostoevsky, moved from Hegelian reconciliation to socialism, and wrote the Letter to Gogol that got Dostoevsky arrested for reading it aloud.",
+    "wikidata": "Q192885"
+  },
+  {
+    "id": "berdyaev",
+    "name": "Nikolai Berdyaev",
+    "born": 1874,
+    "died": 1948,
+    "origin": "Russia / France",
+    "summary": "Russian religious philosopher of freedom, exiled in 1922. Read Dostoevsky as a metaphysician of freedom and evil.",
+    "movements": [
+      "existentialism"
+    ],
+    "wikidata": "Q184656"
+  },
+  {
+    "id": "buchner",
+    "name": "Ludwig Büchner",
+    "born": 1824,
+    "died": 1899,
+    "origin": "Germany",
+    "summary": "Physician whose popular materialism was a bible for the Russian nihilists of the 1860s.",
+    "movements": [
+      "russian-nihilism"
+    ],
+    "wikidata": "Q62831"
+  },
+  {
+    "id": "camus",
+    "name": "Albert Camus",
+    "born": 1913,
+    "died": 1960,
+    "origin": "Algeria / France",
+    "summary": "Novelist and essayist of the absurd and of revolt. Rejected the existentialist label. Read Dostoevsky closely and adapted Demons for the stage.",
+    "movements": [
+      "absurdism"
+    ],
+    "wikidata": "Q34670"
+  },
+  {
+    "id": "cervantes",
+    "name": "Miguel de Cervantes",
+    "born": 1547,
+    "died": 1616,
+    "origin": "Spain",
+    "summary": "Author of Don Quixote.",
+    "wikidata": "Q5682"
+  },
+  {
+    "id": "chekhov",
+    "name": "Anton Chekhov",
+    "born": 1860,
+    "died": 1904,
+    "origin": "Russia",
+    "summary": "Story writer and playwright. Began publishing the year before Dostoevsky died, so he belongs to the next generation; his stories test philosophies such as Stoicism and Tolstoyan non-resistance against ordinary suffering.",
+    "wikidata": "Q5685"
+  },
+  {
+    "id": "chelcicky",
+    "name": "Petr Chelčický",
+    "born": 1390,
+    "died": 1460,
+    "origin": "Bohemia",
+    "summary": "Czech lay reformer of the Hussite era who held that war, oaths and state coercion contradict Christ's teaching. Dates are approximate.",
+    "wikidata": "Q713261"
+  },
+  {
+    "id": "chernyshevsky",
+    "name": "Nikolay Chernyshevsky",
+    "born": 1828,
+    "died": 1889,
+    "origin": "Russia",
+    "summary": "Radical critic and economist, the intellectual leader of the 1860s generation. Wrote What Is to Be Done? in prison; its \"rational egoism\" and Fourierist utopia are what Dostoevsky argues against in Notes from Underground.",
+    "movements": [
+      "russian-nihilism",
+      "utopian-socialism"
+    ],
+    "wikidata": "Q192331"
+  },
+  {
+    "id": "dante",
+    "name": "Dante Alighieri",
+    "born": 1265,
+    "died": 1321,
+    "origin": "Italy (Florence)",
+    "summary": "Florentine poet, exiled from his city, whose Divine Comedy maps the afterlife as a journey down through Hell and up to Paradise.",
+    "wikidata": "Q1067"
+  },
+  {
+    "id": "david-strauss",
+    "name": "David Friedrich Strauss",
+    "born": 1808,
+    "died": 1874,
+    "origin": "Germany (Württemberg)",
+    "summary": "German theologian whose Life of Jesus (1835) read the Gospels as myth. In old age he wrote The Old Faith and the New, a cheerful creed of science and culture for educated Germans.",
+    "wikidata": "Q57219"
+  },
+  {
+    "id": "defoe",
+    "name": "Daniel Defoe",
+    "born": 1660,
+    "died": 1731,
+    "origin": "England",
+    "summary": "Novelist and journalist, author of Robinson Crusoe and A Journal of the Plague Year.",
+    "wikidata": "Q40946"
+  },
+  {
+    "id": "dickens",
+    "name": "Charles Dickens",
+    "born": 1812,
+    "died": 1870,
+    "origin": "England",
+    "wikidata": "Q5686",
+    "summary": "Novelist of Victorian London's poor and of comic innocents. Dostoevsky read him in Siberia and named Mr Pickwick among the \"positively good\" figures of literature."
+  },
+  {
+    "id": "diderot",
+    "name": "Denis Diderot",
+    "born": 1713,
+    "died": 1784,
+    "origin": "France",
+    "summary": "Editor of the Encyclopédie and materialist philosopher; the subject of a well-known anecdote about debating God at the Russian court.",
+    "movements": [
+      "enlightenment"
+    ],
+    "wikidata": "Q448"
+  },
+  {
+    "id": "dostoevsky",
+    "name": "Fyodor Dostoevsky",
+    "born": 1821,
+    "died": 1881,
+    "origin": "Russia",
+    "summary": "Novelist whose books stage arguments between ideas through characters who live them out. Sentenced to death and then to Siberian labor in 1849 for his part in the Petrashevsky Circle, he came back a fierce critic of the radical ideas he had once shared.",
+    "movements": [
+      "petrashevsky-circle",
+      "pochvennichestvo"
+    ],
+    "wikidata": "Q991"
+  },
+  {
+    "id": "epicurus",
+    "name": "Epicurus",
+    "born": -341,
+    "died": -270,
+    "origin": "Greece",
+    "summary": "Greek philosopher who taught in his Garden at Athens that the world is atoms and void, that the gods do not intervene, and that the good life is a quiet freedom from pain and fear, death included.",
+    "wikidata": "Q43216"
+  },
+  {
+    "id": "feuerbach",
+    "name": "Ludwig Feuerbach",
+    "born": 1804,
+    "died": 1872,
+    "origin": "Germany",
+    "summary": "Left Hegelian who argued that God is humanity's own essence projected outward. A direct influence on Marx, Chernyshevsky and the Russian radicals.",
+    "movements": [
+      "left-hegelianism"
+    ],
+    "wikidata": "Q76422"
+  },
+  {
+    "id": "fourier",
+    "name": "Charles Fourier",
+    "born": 1772,
+    "died": 1837,
+    "origin": "France",
+    "summary": "Utopian socialist who designed the phalanstery: a commune where work is organized around human passions so that labor becomes attractive. Widely read by Russian radicals of the 1840s, including Dostoevsky's circle.",
+    "movements": [
+      "utopian-socialism"
+    ],
+    "wikidata": "Q181707"
+  },
+  {
+    "id": "freud",
+    "name": "Sigmund Freud",
+    "born": 1856,
+    "died": 1939,
+    "origin": "Austria",
+    "wikidata": "Q9215",
+    "summary": "Founder of psychoanalysis. Called The Brothers Karamazov the most magnificent novel ever written."
+  },
+  {
+    "id": "garrison",
+    "name": "William Lloyd Garrison",
+    "born": 1805,
+    "died": 1879,
+    "origin": "United States",
+    "summary": "Abolitionist editor of The Liberator. In 1838 he drafted a declaration committing a Boston peace convention to non-resistance.",
+    "wikidata": "Q360155"
+  },
+  {
+    "id": "goethe",
+    "name": "Johann Wolfgang von Goethe",
+    "born": 1749,
+    "died": 1832,
+    "origin": "Germany",
+    "summary": "Poet, dramatist and scientist; Faust is his lifelong drama of striving and the pact with the devil.",
+    "movements": [
+      "romanticism"
+    ],
+    "wikidata": "Q5879"
+  },
+  {
+    "id": "gogol",
+    "name": "Nikolai Gogol",
+    "born": 1809,
+    "died": 1852,
+    "origin": "Ukraine / Russia",
+    "summary": "Comic and grotesque writer whose stories of petty clerks founded the Russian \"natural school\". Late in life he turned to a mystical conservatism that Belinsky attacked.",
+    "wikidata": "Q43718"
+  },
+  {
+    "id": "granovsky",
+    "name": "Timofey Granovsky",
+    "born": 1813,
+    "died": 1855,
+    "origin": "Russia",
+    "summary": "Moscow historian and gentle Westernizing liberal of the 1840s, the main prototype for Stepan Trofimovich Verkhovensky in Demons.",
+    "wikidata": "Q555693"
+  },
+  {
+    "id": "hegel",
+    "name": "G. W. F. Hegel",
+    "born": 1770,
+    "died": 1831,
+    "origin": "Germany",
+    "summary": "Idealist philosopher of history as the self-unfolding of Spirit. Russian intellectuals of the 1830s–40s were Hegelians before they were anything else; Kierkegaard and Camus define themselves against him.",
+    "movements": [
+      "german-idealism"
+    ],
+    "wikidata": "Q9235"
+  },
+  {
+    "id": "heidegger",
+    "name": "Martin Heidegger",
+    "born": 1889,
+    "died": 1976,
+    "origin": "Germany",
+    "summary": "Philosopher of Being; Being and Time analyzes anxiety, care and being-toward-death.",
+    "movements": [
+      "phenomenology",
+      "existentialism"
+    ],
+    "wikidata": "Q48301"
+  },
+  {
+    "id": "heine",
+    "name": "Heinrich Heine",
+    "born": 1797,
+    "died": 1856,
+    "origin": "Germany",
+    "summary": "Poet and ironist who wrote that a truthful autobiography is almost impossible.",
+    "movements": [
+      "romanticism"
+    ],
+    "wikidata": "Q44403"
+  },
+  {
+    "id": "heraclitus",
+    "name": "Heraclitus",
+    "born": -535,
+    "died": -475,
+    "origin": "Ephesus (Ionia)",
+    "summary": "Pre-Socratic philosopher known from fragments. Taught that everything is in flux and held together by strife between opposites, under a rational order he called the logos.",
+    "wikidata": "Q41155"
+  },
+  {
+    "id": "husserl",
+    "name": "Edmund Husserl",
+    "born": 1859,
+    "died": 1938,
+    "origin": "Germany",
+    "summary": "Founder of phenomenology.",
+    "movements": [
+      "phenomenology"
+    ],
+    "wikidata": "Q58586"
+  },
+  {
+    "id": "jaspers",
+    "name": "Karl Jaspers",
+    "born": 1883,
+    "died": 1969,
+    "origin": "Germany",
+    "summary": "Psychiatrist turned existential philosopher of \"limit situations\".",
+    "movements": [
+      "existentialism"
+    ],
+    "wikidata": "Q76509"
+  },
+  {
+    "id": "kafka",
+    "name": "Franz Kafka",
+    "born": 1883,
+    "died": 1924,
+    "origin": "Prague",
+    "summary": "Writer of bureaucratic nightmares and unreachable law. Camus wrote an essay on hope and the absurd in his work.",
+    "wikidata": "Q905"
+  },
+  {
+    "id": "kant",
+    "name": "Immanuel Kant",
+    "born": 1724,
+    "died": 1804,
+    "origin": "Prussia (Königsberg)",
+    "summary": "German philosopher whose critiques asked what reason can know and how it should act. His moral philosophy rests on the categorical imperative: act only on a rule you could will to be universal law.",
+    "wikidata": "Q9312"
+  },
+  {
+    "id": "khomyakov",
+    "name": "Aleksey Khomyakov",
+    "born": 1804,
+    "died": 1860,
+    "origin": "Russia",
+    "summary": "Poet and lay theologian, a founder of Slavophilism. Taught that truth is given not to individuals but to the Church as a free community bound by love.",
+    "wikidata": "Q358497"
+  },
+  {
+    "id": "kierkegaard",
+    "name": "Søren Kierkegaard",
+    "born": 1813,
+    "died": 1855,
+    "origin": "Denmark",
+    "summary": "Christian thinker of the individual before God, anxiety and the leap of faith. The usual starting point for existentialism.",
+    "movements": [
+      "existentialism"
+    ],
+    "wikidata": "Q6512"
+  },
+  {
+    "id": "lautreamont",
+    "name": "Comte de Lautréamont",
+    "born": 1846,
+    "died": 1870,
+    "origin": "Uruguay / France",
+    "summary": "Pen name of Isidore Ducasse, born in Montevideo, author of the violent prose poem Les Chants de Maldoror. Died at 24, almost unread; the Surrealists later claimed him.",
+    "wikidata": "Q294181"
+  },
+  {
+    "id": "lermontov",
+    "name": "Mikhail Lermontov",
+    "born": 1814,
+    "died": 1841,
+    "origin": "Russia",
+    "summary": "Romantic poet and novelist whose Pechorin defined the bored, cruel, self-aware hero.",
+    "wikidata": "Q46599"
+  },
+  {
+    "id": "lucretius",
+    "name": "Lucretius",
+    "born": -94,
+    "died": -55,
+    "origin": "Rome",
+    "summary": "Roman poet (birth year uncertain, c. 99–94 BCE) whose single long poem sets out Epicurus's physics and his case against fear of the gods and of death.",
+    "wikidata": "Q47154"
+  },
+  {
+    "id": "marcus-aurelius",
+    "name": "Marcus Aurelius",
+    "born": 121,
+    "died": 180,
+    "origin": "Rome",
+    "summary": "Roman emperor and Stoic whose private notebooks became the Meditations.",
+    "movements": [
+      "stoicism"
+    ],
+    "wikidata": "Q1430"
+  },
+  {
+    "id": "marx",
+    "name": "Karl Marx",
+    "born": 1818,
+    "died": 1883,
+    "origin": "Germany",
+    "summary": "Philosopher and economist of historical materialism and communism.",
+    "movements": [
+      "left-hegelianism"
+    ],
+    "wikidata": "Q9061"
+  },
+  {
+    "id": "maupassant",
+    "name": "Guy de Maupassant",
+    "born": 1850,
+    "died": 1893,
+    "origin": "France",
+    "summary": "French story writer and novelist, a pupil of Flaubert.",
+    "wikidata": "Q9327"
+  },
+  {
+    "id": "napoleon-iii",
+    "name": "Napoleon III",
+    "born": 1808,
+    "died": 1873,
+    "origin": "France",
+    "summary": "Emperor of the French, 1852–1870. His Life of Julius Caesar argued that providential great men stand above ordinary morality.",
+    "wikidata": "Q7721"
+  },
+  {
+    "id": "nechaev",
+    "name": "Sergey Nechaev",
+    "born": 1847,
+    "died": 1882,
+    "origin": "Russia",
+    "summary": "Revolutionary conspirator. In November 1869 his cell murdered the student Ivan Ivanov; the case became the plot of Demons.",
+    "movements": [
+      "revolutionary-populism"
+    ],
+    "wikidata": "Q430883"
+  },
+  {
+    "id": "nietzsche",
+    "name": "Friedrich Nietzsche",
+    "born": 1844,
+    "died": 1900,
+    "origin": "Germany",
+    "summary": "Philosopher of the death of God, nihilism and the revaluation of values. Discovered Dostoevsky in 1887.",
+    "movements": [
+      "existentialism"
+    ],
+    "wikidata": "Q9358"
+  },
+  {
+    "id": "paul-ree",
+    "name": "Paul Rée",
+    "born": 1849,
+    "died": 1901,
+    "origin": "Germany (Pomerania)",
+    "summary": "German philosopher and physician, Nietzsche's close friend in the late 1870s. Wrote short works explaining morality as a product of evolution and habit, in the manner of English moral philosophy.",
+    "wikidata": "Q62596"
+  },
+  {
+    "id": "pisarev",
+    "name": "Dmitry Pisarev",
+    "born": 1840,
+    "died": 1868,
+    "origin": "Russia",
+    "summary": "Radical critic who embraced Turgenev's Bazarov as a model and pushed nihilism toward a cult of the useful and the scientific.",
+    "movements": [
+      "russian-nihilism"
+    ],
+    "wikidata": "Q378753"
+  },
+  {
+    "id": "plotinus",
+    "name": "Plotinus",
+    "born": 205,
+    "died": 270,
+    "origin": "Roman Egypt",
+    "summary": "Founder of Neoplatonism. Taught that everything flows from a single source, the One, and that the soul can return to it. His treatises were collected by his student Porphyry as the Enneads.",
+    "wikidata": "Q134189"
+  },
+  {
+    "id": "pushkin",
+    "name": "Alexander Pushkin",
+    "born": 1799,
+    "died": 1837,
+    "origin": "Russia",
+    "summary": "Russia's national poet. Dostoevsky treated him as the measure of the Russian spirit and quoted him throughout his work.",
+    "wikidata": "Q7200"
+  },
+  {
+    "id": "renan",
+    "name": "Ernest Renan",
+    "born": 1823,
+    "died": 1892,
+    "origin": "France (Brittany)",
+    "summary": "French scholar of religion whose Life of Jesus (1863) presented Jesus as a gentle, purely human genius. The book was a sensation across Europe.",
+    "wikidata": "Q157155"
+  },
+  {
+    "id": "rimbaud",
+    "name": "Arthur Rimbaud",
+    "born": 1854,
+    "died": 1891,
+    "origin": "France",
+    "summary": "French poet of A Season in Hell and Illuminations, who stopped writing poetry around twenty-one. His call to \"change life\" became a watchword for later rebels.",
+    "wikidata": "Q493"
+  },
+  {
+    "id": "rousseau",
+    "name": "Jean-Jacques Rousseau",
+    "born": 1712,
+    "died": 1778,
+    "origin": "Geneva / France",
+    "summary": "Philosopher of natural goodness and the social contract; his Confessions invented the modern self-revealing autobiography.",
+    "movements": [
+      "enlightenment"
+    ],
+    "wikidata": "Q6527"
+  },
+  {
+    "id": "sade",
+    "name": "Marquis de Sade",
+    "born": 1740,
+    "died": 1814,
+    "origin": "France",
+    "summary": "Libertine writer; in The Rebel, Camus reads him as the first absolute rebel against God and morality.",
+    "wikidata": "Q123867"
+  },
+  {
+    "id": "saint-just",
+    "name": "Louis Antoine de Saint-Just",
+    "born": 1767,
+    "died": 1794,
+    "origin": "France",
+    "summary": "Jacobin and member of the Committee of Public Safety during the Terror. Argued at Louis XVI's trial that a king is guilty simply by reigning. Guillotined with Robespierre.",
+    "wikidata": "Q27764"
+  },
+  {
+    "id": "sartre",
+    "name": "Jean-Paul Sartre",
+    "born": 1905,
+    "died": 1980,
+    "origin": "France",
+    "summary": "Existentialist philosopher, novelist and playwright. Friend and then opponent of Camus after The Rebel.",
+    "movements": [
+      "existentialism",
+      "phenomenology"
+    ],
+    "wikidata": "Q9364"
+  },
+  {
+    "id": "schiller",
+    "name": "Friedrich Schiller",
+    "born": 1759,
+    "died": 1805,
+    "origin": "Germany",
+    "summary": "Poet and dramatist of freedom and the \"beautiful soul\". Dostoevsky read him as a boy and his characters quote him constantly.",
+    "movements": [
+      "romanticism"
+    ],
+    "wikidata": "Q22670"
+  },
+  {
+    "id": "schopenhauer",
+    "name": "Arthur Schopenhauer",
+    "born": 1788,
+    "died": 1860,
+    "origin": "Germany",
+    "summary": "Pessimist who saw the world as blind striving Will. Shaped Nietzsche, Tolstoy and much of late-19th-century literature.",
+    "wikidata": "Q38193"
+  },
+  {
+    "id": "shakespeare",
+    "name": "William Shakespeare",
+    "born": 1564,
+    "died": 1616,
+    "origin": "England",
+    "summary": "English playwright and poet.",
+    "wikidata": "Q692"
+  },
+  {
+    "id": "shestov",
+    "name": "Lev Shestov",
+    "born": 1866,
+    "died": 1938,
+    "origin": "Russia / France",
+    "summary": "Russian-Jewish existentialist who set Dostoevsky and Nietzsche against reason. Camus treats him as a key witness to the absurd.",
+    "movements": [
+      "existentialism"
+    ],
+    "wikidata": "Q314189"
+  },
+  {
+    "id": "socrates",
+    "name": "Socrates",
+    "born": -470,
+    "died": -399,
+    "origin": "Athens",
+    "summary": "Athenian philosopher who wrote nothing and is known through Plato and Xenophon. Questioned his fellow citizens about virtue and knowledge, and was condemned to death for impiety and corrupting the young.",
+    "wikidata": "Q913"
+  },
+  {
+    "id": "sophocles",
+    "name": "Sophocles",
+    "born": -496,
+    "died": -406,
+    "origin": "Athens",
+    "summary": "Athenian tragedian (born 497 or 496 BC), author of Oedipus the King and Antigone. Seven of his more than a hundred plays survive.",
+    "wikidata": "Q7235"
+  },
+  {
+    "id": "spinoza",
+    "name": "Baruch Spinoza",
+    "born": 1632,
+    "died": 1677,
+    "origin": "Dutch Republic",
+    "summary": "Dutch philosopher, expelled from Amsterdam's Jewish community, whose Ethics sets out in the manner of geometry a single substance, God or Nature, of which everything is a part.",
+    "wikidata": "Q35802"
+  },
+  {
+    "id": "stirner",
+    "name": "Max Stirner",
+    "born": 1806,
+    "died": 1856,
+    "origin": "Germany",
+    "summary": "Left Hegelian egoist who rejected every abstraction above the individual, including Feuerbach's \"Man\".",
+    "movements": [
+      "left-hegelianism"
+    ],
+    "wikidata": "Q76725"
+  },
+  {
+    "id": "tolstoy",
+    "name": "Leo Tolstoy",
+    "born": 1828,
+    "died": 1910,
+    "origin": "Russia",
+    "summary": "Novelist whose midlife crisis led him to a rational, anti-church Christianity of non-resistance.",
+    "wikidata": "Q7243"
+  },
+  {
+    "id": "turgenev",
+    "name": "Ivan Turgenev",
+    "born": 1818,
+    "died": 1883,
+    "origin": "Russia",
+    "summary": "Novelist of the Russian gentry and the \"superfluous man\". Fathers and Sons gave the 1860s its word for the young radicals: nihilist. Dostoevsky quarreled with him and caricatured him.",
+    "wikidata": "Q42831"
+  },
+  {
+    "id": "voltaire",
+    "name": "Voltaire",
+    "born": 1694,
+    "died": 1778,
+    "origin": "France",
+    "summary": "Enlightenment satirist and deist, enemy of the Church.",
+    "movements": [
+      "enlightenment"
+    ],
+    "wikidata": "Q9068"
+  },
+  {
+    "id": "wagner",
+    "name": "Richard Wagner",
+    "born": 1813,
+    "died": 1883,
+    "origin": "Germany (Saxony)",
+    "summary": "German composer of the Ring cycle, Tristan and Parsifal, and author of essays on art and politics. Nietzsche's close friend in the early 1870s and, after their break, his chief target.",
+    "wikidata": "Q1511"
+  }
+]

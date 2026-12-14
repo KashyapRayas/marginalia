@@ -1,0 +1,123 @@
+{
+  "rule": "Breadth-first from Dostoevsky. Each ring adds the writers that the previous ring's books cite, or that answered them, oldest first. A ring counts as done when every reference in it has been checked. Names in plain text are queued but not yet in the catalog.",
+  "rings": [
+    {
+      "label": "Dostoevsky",
+      "state": "done",
+      "thinkers": [
+        "dostoevsky"
+      ]
+    },
+    {
+      "label": "His sources and later readers",
+      "state": "done",
+      "thinkers": [
+        "cervantes",
+        "voltaire",
+        "rousseau",
+        "diderot",
+        "goethe",
+        "schiller",
+        "fourier",
+        "heine",
+        "pushkin",
+        "napoleon-iii",
+        "gogol",
+        "dickens",
+        "granovsky",
+        "turgenev",
+        "chernyshevsky",
+        "nietzsche",
+        "nechaev",
+        "freud",
+        "shestov",
+        "berdyaev",
+        "bakhtin",
+        "camus"
+      ]
+    },
+    {
+      "label": "Their sources, as far as the catalogued links reach",
+      "state": "done",
+      "thinkers": [
+        "marcus-aurelius",
+        "defoe",
+        "sade",
+        "hegel",
+        "schopenhauer",
+        "feuerbach",
+        "stirner",
+        "belinsky",
+        "kierkegaard",
+        "lermontov",
+        "marx",
+        "buchner",
+        "tolstoy",
+        "pisarev",
+        "husserl",
+        "chekhov",
+        "jaspers",
+        "kafka",
+        "heidegger",
+        "sartre"
+      ]
+    },
+    {
+      "label": "Camus: the rest of his sources",
+      "state": "done",
+      "thinkers": [
+        "plotinus",
+        "augustine",
+        "epicurus",
+        "lucretius",
+        "dante",
+        "saint-just",
+        "lautreamont",
+        "rimbaud"
+      ],
+      "note": "Not added: Baudelaire, Pascal and Malraux. No fetched page tied them to a specific Camus passage."
+    },
+    {
+      "label": "Nietzsche",
+      "state": "done",
+      "thinkers": [
+        "heraclitus",
+        "socrates",
+        "spinoza",
+        "kant",
+        "david-strauss",
+        "wagner",
+        "renan",
+        "paul-ree"
+      ],
+      "note": "Each link is confirmed in a public-domain translation of Nietzsche at the section it cites. Not added yet: Plato, Emerson and Lange. Their influence is well documented, but no section-level passage was found in the texts registered so far."
+    },
+    {
+      "label": "Kierkegaard and Hegel",
+      "state": "done",
+      "thinkers": [
+        "sophocles"
+      ],
+      "note": "Added Antigone and Stoicism to the Phenomenology (checked in the German original) and Kierkegaard's dissertation on Socrates (SEP). Not added: the Schiller lines that close the Phenomenology (no page names the source), and Fear and Trembling's Agamemnon and Jephthah (the registered selection omits those passages)."
+    },
+    {
+      "label": "Tolstoy and Chekhov",
+      "state": "done",
+      "thinkers": [
+        "khomyakov",
+        "garrison",
+        "adin-ballou",
+        "chelcicky",
+        "shakespeare",
+        "maupassant"
+      ],
+      "note": "Added War and Peace, Anna Karenina, The Kreutzer Sonata, The Kingdom of God Is Within You and What Is Art? for Tolstoy, and The Seagull and The Duel for Chekhov. Every link is confirmed in a public-domain translation at the chapter or act it cites. Not added: the \"six feet of earth\" line in Gooseberries (no checkable page ties it to Tolstoy's How Much Land Does a Man Need?), the Kiesewetter syllogism in The Death of Ivan Ilyich, and the philosophers Levin and Tolstoy only list in passing (Plato, Schelling, Hegel, Baumgarten, Eduard von Hartmann, Herbert Spencer)."
+    },
+    {
+      "label": "Plato and the idealists",
+      "state": "next",
+      "thinkers": [],
+      "note": "Queued from earlier rings: Plato (Nietzsche, Kierkegaard, Tolstoy), Schelling, Eduard von Hartmann, F. A. Lange, Ralph Waldo Emerson and Herbert Spencer."
+    }
+  ]
+}
