@@ -137,7 +137,7 @@ async function wikidataFind() {
   let pinned = 0;
   for (const r of recs) {
     const q = which === 'thinkers' ? r.name : r.title;
-    const url = `https://www.wikidata.org/w/api.php?action=wbsearchentities&search=${encodeURIComponent(q)}&language=en&limit=3&format=json`;
+    const url = `https://www.wikidata.org/w/api.php?action=wbsearchentities&search=${encodeURIComponent(q)}&language=en&limit=7&format=json`;
     let j;
     for (let attempt = 0; attempt < 4 && !j; attempt++) {
       try {

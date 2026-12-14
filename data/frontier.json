@@ -205,9 +205,26 @@
     },
     {
       "label": "Dostoevsky’s remaining references: scientists, poets and painters",
+      "state": "done",
+      "thinkers": [
+        "raphael",
+        "luther",
+        "kepler",
+        "newton",
+        "napoleon",
+        "byron",
+        "ryleyev",
+        "claude-bernard",
+        "vogt",
+        "moleschott"
+      ],
+      "note": "Added Raphael, Luther, Kepler, Newton, Napoleon, Byron, Ryleyev, Claude Bernard, Vogt and Moleschott, and Gogol’s Dead Souls. They come from Crime and Punishment (Raskolnikov’s Napoleon, Kepler and Newton; Raphael’s Madonna), Notes from Underground, The Idiot (General Ivolgin as Napoleon’s page; Kolya’s “It was Gogol, in Dead Souls”), The Brothers Karamazov (Smerdyakov on 1812; Dmitri’s “Bernards”; Luther’s inkstand; the “Byronic” Smerdyakov) and Demons (the lieutenant’s shrine to Vogt, Moleschott and Büchner; Stepan Trofimovitch’s Sistine Madonna; Ryleyev’s Dumy among his forbidden books). Every link is confirmed in a public-domain translation at the place it cites. Not added: Klopstock in Crime and Punishment (a civil counsellor who has not paid Sonya for the shirts she sewed, not the poet); Copernicus and Cicero in Shigalov’s list; the Book of Job, Revelation and Lazarus, which have no single author the schema can hold."
+    },
+    {
+      "label": "Nietzsche’s Greeks and Romans",
       "state": "next",
       "thinkers": [],
-      "note": "Queued: names in Dostoevsky’s registered novels not yet in the catalog: Kepler and Newton (Crime and Punishment, Raskolnikov’s article), Claude Bernard (The Brothers Karamazov), Moleschott and Vogt (Demons), Byron (Demons; The Brothers Karamazov), Raphael (Demons; Crime and Punishment), Luther (The Brothers Karamazov), Klopstock (Crime and Punishment). After that: Tolstoy’s and Chekhov’s remaining references (Beethoven and the Kreutzer Sonata, Mozart, Plutarch), Nietzsche’s Greeks (Homer, Aeschylus, Euripides, Thucydides) and Nietzsche’s Germans (Luther, Lessing, Hölderlin). The Book of Job, Revelation and the raising of Lazarus are referenced throughout Dostoevsky but have no single author, which the catalog’s schema cannot yet represent."
+      "note": "Queued: the ancient authors Nietzsche names in the registered texts and the catalog lacks: Homer, Hesiod, Archilochus, Aeschylus, Euripides, Aristophanes, Thucydides, Sallust, Horace and Plutarch (The Birth of Tragedy; Twilight of the Idols, “What I Owe to the Ancients”; Beyond Good and Evil; The Genealogy of Morals). After that: Nietzsche’s Germans and musicians (Lessing, Hölderlin, Beethoven, Mozart), and the remaining references in Tolstoy and Chekhov."
     }
   ]
 }

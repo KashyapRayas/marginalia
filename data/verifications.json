@@ -6710,5 +6710,734 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 255,
+    "link": "crime-punishment--napoleon--references",
+    "kind": "text",
+    "patterns": [
+      "think ourselves Napoleons"
+    ],
+    "expected": "Part III, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 5",
+        "excerpt": "“Oh, come, don’t we all  think ourselves Napoleons now in Russia?” Porfiry Petrovitch said with alarming familiarity.",
+        "where": {
+          "part": 3,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 256,
+    "link": "crime-punishment--napoleon--references",
+    "kind": "text",
+    "patterns": [
+      "wanted to become a Napoleon"
+    ],
+    "expected": "Part V, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part V, ch. 4",
+        "excerpt": "… that?” he said, as though reaching a conclusion. “Yes, that’s what it was! I  wanted to become a Napoleon, that is why I killed her.... Do you understand now?”",
+        "where": {
+          "part": 5,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 257,
+    "link": "crime-punishment--newton--references",
+    "kind": "text",
+    "patterns": [
+      "Kepler and Newton",
+      "eliminate"
+    ],
+    "expected": "Part III, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 5",
+        "excerpt": "… thinking you want me to; very well. I maintain that if the discoveries of  Kepler and Newton could not have been made known except by sacrificing the lives of one, a dozen, a hundred, or more men, Newton would …",
+        "where": {
+          "part": 3,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 258,
+    "link": "crime-punishment--kepler--references",
+    "kind": "text",
+    "patterns": [
+      "discoveries of Kepler"
+    ],
+    "expected": "Part III, ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 5",
+        "excerpt": "… right in thinking you want me to; very well. I maintain that if the  discoveries of Kepler and Newton could not have been made known except by sacrificing the lives of one, a dozen, a hundred, or more men, …",
+        "where": {
+          "part": 3,
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 259,
+    "link": "crime-punishment--raphael--references",
+    "kind": "text",
+    "patterns": [
+      "work of a Raphael and a Pushkin"
+    ],
+    "expected": "Part V, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part V, ch. 1",
+        "excerpt": "… useful work which is as good as any other and much better than the  work of a Raphael and a Pushkin, because it is more useful.”",
+        "where": {
+          "part": 5,
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 260,
+    "link": "crime-punishment--raphael--references",
+    "kind": "text",
+    "patterns": [
+      "like Raphael.s Madonna",
+      "Sistine"
+    ],
+    "expected": "Part VI, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2554",
+    "source_url": "https://www.gutenberg.org/ebooks/2554",
+    "edition": "Crime and Punishment, tr. Constance Garnett (Project Gutenberg #2554)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part VI, ch. 4",
+        "excerpt": "… Sometimes she steals a look at me that positively scorches me. Her face is  like Raphael’s Madonna. You know, the Sistine Madonna’s face has something fantastic in it, the face of mournful religious ecstasy. Haven’t you noticed it? Well, …",
+        "where": {
+          "part": 6,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 261,
+    "link": "notes-underground--napoleon--references",
+    "kind": "text",
+    "patterns": [
+      "Take Napoleon",
+      "Buckle"
+    ],
+    "expected": "Part I, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg600",
+    "source_url": "https://www.gutenberg.org/ebooks/600",
+    "edition": "Notes from the Underground, tr. Constance Garnett (Project Gutenberg #600)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 7",
+        "excerpt": "… it were champagne. Take the whole of the nineteenth century in which Buckle lived.  Take Napoleon—the Great and also the present one. Take North America—the eternal union. Take the farce of Schleswig-Holstein.... And what is it that civilisation softens …",
+        "where": {
+          "part": 1,
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 262,
+    "link": "idiot--napoleon--references",
+    "kind": "text",
+    "patterns": [
+      "Napoleon.s page, De Bazancour"
+    ],
+    "expected": "Part IV, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2638",
+    "source_url": "https://www.gutenberg.org/ebooks/2638",
+    "edition": "The Idiot, tr. Eva Martin (Project Gutenberg #2638)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, ch. 4",
+        "excerpt": "… out of their minds about me at home. A couple of days after this,  Napoleon’s page, De Bazancour, died; he had not been able to stand the trials of the campaign. Napoleon remembered me; I was taken away without …",
+        "where": {
+          "part": 4,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 263,
+    "link": "idiot--dead-souls--references",
+    "kind": "text",
+    "patterns": [
+      "It was Gogol, in Dead Souls"
+    ],
+    "expected": "Part IV, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2638",
+    "source_url": "https://www.gutenberg.org/ebooks/2638",
+    "edition": "The Idiot, tr. Eva Martin (Project Gutenberg #2638)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, ch. 4",
+        "excerpt": "“ It was Gogol, in Dead Souls, father,” cried Colia, glancing at him in some alarm.",
+        "where": {
+          "part": 4,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 264,
+    "link": "idiot--gogol--references",
+    "kind": "text",
+    "patterns": [
+      "depicted by Gogol",
+      "Pirogoff"
+    ],
+    "expected": "Part IV, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2638",
+    "source_url": "https://www.gutenberg.org/ebooks/2638",
+    "edition": "The Idiot, tr. Eva Martin (Project Gutenberg #2638)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, ch. 1",
+        "excerpt": "This confidence of a stupid man in his own talents has been wonderfully  depicted by Gogol in the amazing character of Pirogoff. Pirogoff has not the slightest doubt of his own genius,—nay, of his _superiority_ of genius,—so certain is …",
+        "where": {
+          "part": 4,
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 265,
+    "link": "idiot--gogol--references",
+    "kind": "text",
+    "patterns": [
+      "Podkoleosin",
+      "Gogol"
+    ],
+    "expected": "Part IV, ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg2638",
+    "source_url": "https://www.gutenberg.org/ebooks/2638",
+    "edition": "The Idiot, tr. Eva Martin (Project Gutenberg #2638)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, ch. 1",
+        "excerpt": "“ Podkoleosin” [A character in Gogol’s comedy, The Wedding.] was perhaps an exaggeration, but he was by no means a non-existent character; on the contrary, how many intelligent people, after hearing of this Podkoleosin from Gogol, immediately began to find …",
+        "where": {
+          "part": 4,
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 266,
+    "link": "karamazov--napoleon--references",
+    "kind": "text",
+    "patterns": [
+      "invasion of Russia by Napoleon",
+      "conquered"
+    ],
+    "expected": "Part II, Book V, ch. 2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, Book V, ch. 2",
+        "excerpt": "“There’s no need of defense. In 1812 there was a great  invasion of Russia by Napoleon, first Emperor of the French, father of the present one, and it would have been a good thing if they had conquered us. …",
+        "where": {
+          "part": 2,
+          "book": 5,
+          "chapter": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 267,
+    "link": "karamazov--claude-bernard--references",
+    "kind": "text",
+    "patterns": [
+      "Claude Bernard"
+    ],
+    "expected": "Part IV, Book XI, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, Book XI, ch. 4",
+        "excerpt": "“No, not Karl. Stay, I made a mistake.  Claude Bernard. What was he? Chemist or what?”",
+        "where": {
+          "part": 4,
+          "book": 11,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 268,
+    "link": "karamazov--claude-bernard--references",
+    "kind": "text",
+    "patterns": [
+      "these Bernards",
+      "Rakitin"
+    ],
+    "expected": "Part IV, Book XI, ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, Book XI, ch. 4",
+        "excerpt": "… will make his way. Rakitin will get on anywhere; he is another Bernard. Ugh,  these Bernards! They are all over the place.”",
+        "where": {
+          "part": 4,
+          "book": 11,
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 269,
+    "link": "karamazov--claude-bernard--references",
+    "kind": "text",
+    "patterns": [
+      "The Bernards"
+    ],
+    "expected": "Part IV, Book XII, ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, Book XII, ch. 9",
+        "excerpt": "… smile of contempt and anger passed over his face and he murmured rather audibly, “ The Bernards!” When Ippolit Kirillovitch described how he had questioned and tortured him at Mokroe, Mitya raised his head and listened with intense curiosity. At …",
+        "where": {
+          "part": 4,
+          "book": 12,
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 270,
+    "link": "karamazov--luther--references",
+    "kind": "text",
+    "patterns": [
+      "Luther.s inkstand"
+    ],
+    "expected": "Part IV, Book XI, ch. 9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, Book XI, ch. 9",
+        "excerpt": "… up from the sofa and shaking the drops of tea off himself. “He remembers  Luther’s inkstand! He takes me for a dream and throws glasses at a dream! It’s like a woman! I suspected you were only pretending to …",
+        "where": {
+          "part": 4,
+          "book": 11,
+          "chapter": 9
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 271,
+    "link": "karamazov--byron--references",
+    "kind": "text",
+    "patterns": [
+      "Byronic hero",
+      "romance in the Byronic style"
+    ],
+    "expected": "Part IV, Book XII, ch. 14",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part IV, Book XII, ch. 14",
+        "excerpt": "… the money? Who heard what he said? The weak-minded idiot, Smerdyakov, transformed into a  Byronic hero, avenging society for his illegitimate birth—isn’t this a romance in the Byronic style? And the son who breaks into his father’s house and …",
+        "where": {
+          "part": 4,
+          "book": 12,
+          "chapter": 14
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 272,
+    "link": "karamazov--dead-souls--references",
+    "kind": "text",
+    "patterns": [
+      "Gogol wrote _Dead Souls_ about him"
+    ],
+    "expected": "Part III, Book VIII, ch. 7",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg28054",
+    "source_url": "https://www.gutenberg.org/ebooks/28054",
+    "edition": "The Brothers Karamazov, tr. Constance Garnett (Project Gutenberg #28054)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, Book VIII, ch. 7",
+        "excerpt": "… Only fancy, he claims (he was arguing about it all the way yesterday) that  Gogol wrote _Dead Souls_ about him. Do you remember, there’s a landowner called Maximov in it, whom Nozdryov thrashed. He was charged, do you remember, …",
+        "where": {
+          "part": 3,
+          "book": 8,
+          "chapter": 7
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 273,
+    "link": "demons--byron--references",
+    "kind": "text",
+    "patterns": [
+      "mixture of Nozdryov and Byron"
+    ],
+    "expected": "Part II, ch. 1, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 1, §2",
+        "excerpt": "… first to disown him as unlike anyone. That Bazarov is a sort of indistinct  mixture of Nozdryov and Byron, _c'est le mot._ Look at them attentively: they caper about and squeal with joy like puppies in the sun. They …",
+        "where": {
+          "part": 2,
+          "chapter": 1,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 274,
+    "link": "demons--raphael--references",
+    "kind": "text",
+    "patterns": [
+      "Sistine Madonna",
+      "Queen of Queens"
+    ],
+    "expected": "Part II, ch. 5, §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 5, §3",
+        "excerpt": "\"Why, about that very Queen of Queens, that ideal of humanity, the  Sistine Madonna, who to your thinking is inferior to a glass or a pencil.\"",
+        "where": {
+          "part": 2,
+          "chapter": 5,
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 275,
+    "link": "demons--raphael--references",
+    "kind": "text",
+    "patterns": [
+      "Shakespeare and Raphael are more precious"
+    ],
+    "expected": "Part III, ch. 1, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 1, §4",
+        "excerpt": "… I maintain,\" Stepan Trofimovitch shrilled at the utmost pitch of excitement, \"I maintain that  Shakespeare and Raphael are more precious than the emancipation of the serfs, more precious than Nationalism, more precious than Socialism, more precious than the young …",
+        "where": {
+          "part": 3,
+          "chapter": 1,
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 276,
+    "link": "demons--moleschott--references",
+    "kind": "text",
+    "patterns": [
+      "works of Vogt, Moleschott, and Buchner"
+    ],
+    "expected": "Part II, ch. 6, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 6, §2",
+        "excerpt": "… in his own room he had, on three stands resembling lecterns, laid out the  works of Vogt, Moleschott, and Buchner, and before each lectern he used to burn a church wax-candle. From the number of books found in his …",
+        "where": {
+          "part": 2,
+          "chapter": 6,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 277,
+    "link": "demons--vogt--references",
+    "kind": "text",
+    "patterns": [
+      "works of Vogt",
+      "lectern"
+    ],
+    "expected": "Part II, ch. 6, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 6, §2",
+        "excerpt": "… in his own room he had, on three stands resembling lecterns, laid out the  works of Vogt, Moleschott, and Buchner, and before each lectern he used to burn a church wax-candle. From the number of books found in his …",
+        "where": {
+          "part": 2,
+          "chapter": 6,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 278,
+    "link": "demons--buchner--references",
+    "kind": "text",
+    "patterns": [
+      "Moleschott, and Buchner",
+      "wax-candle"
+    ],
+    "expected": "Part II, ch. 6, §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 6, §2",
+        "excerpt": "… room he had, on three stands resembling lecterns, laid out the works of Vogt,  Moleschott, and Buchner, and before each lectern he used to burn a church wax-candle. From the number of books found in his rooms it could …",
+        "where": {
+          "part": 2,
+          "chapter": 6,
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 279,
+    "link": "demons--ryleyev--references",
+    "kind": "text",
+    "patterns": [
+      "Ryliev.s .Reflections"
+    ],
+    "expected": "Part II, ch. 6, §4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part II, ch. 6, §4",
+        "excerpt": "… and social doctrines has always been concealed there. He keeps all the forbidden books,  Ryliev's 'Reflections,' all Herzen's works.... I have an approximate catalogue, in case of need.\"",
+        "where": {
+          "part": 2,
+          "chapter": 6,
+          "section": 4
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 280,
+    "link": "demons--dead-souls--references",
+    "kind": "text",
+    "patterns": [
+      "Gogol.s Madame Box"
+    ],
+    "expected": "Part I, ch. 3, §10",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 3, §10",
+        "excerpt": "… amie?... Enfin,_ this Praskovya, as _cette chère amie_ calls her, is a type. She's  Gogol's Madame Box, of immortal memory, only she's a spiteful Madame Box, a malignant Box, and in an immensely exaggerated form.\"",
+        "where": {
+          "part": 1,
+          "chapter": 3,
+          "section": 10
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 281,
+    "link": "demons--dead-souls--references",
+    "kind": "text",
+    "patterns": [
+      "Gogol.s Tentyotnikov"
+    ],
+    "expected": "Part III, ch. 1, §1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg8117",
+    "source_url": "https://www.gutenberg.org/ebooks/8117",
+    "edition": "The Possessed, tr. Constance Garnett (Project Gutenberg #8117)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part III, ch. 1, §1",
+        "excerpt": "… even simpered approval in a most shameless way. People like Lyamshin and Telyatnikov, like  Gogol's Tentyotnikov, drivelling home-bred editions of Radishtchev, wretched little Jews with a mournful but haughty smile, guffawing foreigners, poets of advanced tendencies from the capital, …",
+        "where": {
+          "part": 3,
+          "chapter": 1,
+          "section": 1
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

@@ -599,6 +599,20 @@
     "original_title": "Faust. Der Tragödie erster Teil"
   },
   {
+    "id": "gogol-dead-souls",
+    "title": "Dead Souls",
+    "original_title": "Мёртвые души",
+    "author": "gogol",
+    "year": 1842,
+    "form": "novel",
+    "overview": "The swindler Chichikov travels the provinces buying up serfs who have died since the last census, to mortgage them as if they were alive. Each landowner he visits is a comic portrait of Russian life.",
+    "key_points": [
+      "A gallery of landowners: Manilov, Korobochka (\"Madame Box\"), Nozdryov, Sobakevich, Plyushkin.",
+      "The tale of Captain Kopeikin, told inside the novel.",
+      "Only fragments of the second volume survive; Gogol burned the manuscript shortly before he died."
+    ]
+  },
+  {
     "id": "gogol-overcoat",
     "title": "The Overcoat",
     "author": "gogol",

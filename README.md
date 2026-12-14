@@ -4,7 +4,7 @@ A checked reading map of philosophy and literature. For any book in it, Marginal
 
 The site is **static and read-only**: no forms, no editing. Claude adds records and checks them, and the site shows exactly how each reference was checked. To add something, ask Claude in chat.
 
-As of the last build: 114 thinkers, 91 works, 13 movements and 210 references. 157 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
+As of the last build: 124 thinkers, 92 works, 13 movements and 230 references. 177 of the references are verified in a public-domain text and 45 are corroborated by a reference page.
 
 ```bash
 npm run build         # writes dist/index.html: one self-contained file that opens from disk
@@ -74,8 +74,9 @@ The catalog grows breadth-first, one ring at a time, as recorded in `data/fronti
 | 11 | The French novelists and poets: Molière, Stendhal, Paul de Kock, Balzac, Victor Hugo, George Sand, Baudelaire, Zola |
 | 12 | The French socialists, moralists and historians: Montaigne, Pascal, Galiani, Saint-Simon, Robert Owen, Cabet, Thiers, Littré, Tocqueville, Proudhon, Guyau |
 | 13 | The Russian contemporaries: Derzhavin, Krylov, Zhukovsky, Tyutchev, Kukolnik, Herzen, Bakunin, Nekrasov, Ostrovsky, Leskov |
+| 14 | Dostoevsky's remaining references: Raphael, Luther, Kepler, Newton, Napoleon, Byron, Ryleyev, Claude Bernard, Vogt, Moleschott |
 
-Next: Dostoevsky's remaining references (Kepler, Newton, Claude Bernard, Moleschott, Vogt, Byron, Raphael, Luther, Klopstock).
+Next: Nietzsche's Greeks and Romans (Homer, Hesiod, Archilochus, Aeschylus, Euripides, Aristophanes, Thucydides, Sallust, Horace, Plutarch).
 
 ## Adding to it
 

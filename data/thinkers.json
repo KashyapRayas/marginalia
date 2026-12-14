@@ -123,6 +123,15 @@
     "wikidata": "Q435699"
   },
   {
+    "id": "byron",
+    "name": "Lord Byron",
+    "born": 1788,
+    "died": 1824,
+    "origin": "England",
+    "summary": "English Romantic poet of Childe Harold's Pilgrimage and Don Juan, whose brooding, rebellious heroes gave Europe the \"Byronic hero\".",
+    "wikidata": "Q5679"
+  },
+  {
     "id": "cabet",
     "name": "Étienne Cabet",
     "born": 1788,
@@ -191,6 +200,15 @@
       "utopian-socialism"
     ],
     "wikidata": "Q192331"
+  },
+  {
+    "id": "claude-bernard",
+    "name": "Claude Bernard",
+    "born": 1813,
+    "died": 1878,
+    "origin": "France",
+    "summary": "French physiologist who founded experimental medicine, set out in his Introduction to the Study of Experimental Medicine (1865).",
+    "wikidata": "Q208230"
   },
   {
     "id": "comte",
@@ -549,6 +567,15 @@
     "wikidata": "Q9312"
   },
   {
+    "id": "kepler",
+    "name": "Johannes Kepler",
+    "born": 1571,
+    "died": 1630,
+    "origin": "Württemberg",
+    "summary": "German astronomer who found the three laws of planetary motion.",
+    "wikidata": "Q8963"
+  },
+  {
     "id": "khomyakov",
     "name": "Aleksey Khomyakov",
     "born": 1804,
@@ -642,6 +669,15 @@
     "wikidata": "Q47154"
   },
   {
+    "id": "luther",
+    "name": "Martin Luther",
+    "born": 1483,
+    "died": 1546,
+    "origin": "Saxony",
+    "summary": "German monk whose Ninety-five Theses (1517) began the Protestant Reformation, and who translated the Bible into German. Legend has him throw his inkstand at the devil.",
+    "wikidata": "Q9554"
+  },
+  {
     "id": "malthus",
     "name": "Thomas Robert Malthus",
     "born": 1766,
@@ -684,6 +720,15 @@
     "wikidata": "Q9327"
   },
   {
+    "id": "moleschott",
+    "name": "Jacob Moleschott",
+    "born": 1822,
+    "died": 1893,
+    "origin": "Netherlands",
+    "summary": "Dutch physiologist whose The Circuit of Life (1852) made him, with Vogt and Büchner, a leader of German scientific materialism.",
+    "wikidata": "Q518623"
+  },
+  {
     "id": "moliere",
     "name": "Molière",
     "born": 1622,
@@ -700,6 +745,15 @@
     "origin": "France",
     "summary": "French writer who invented the essay as a form. His Essais test every question against his own experience, under the motto \"Que sais-je?\" (\"What do I know?\").",
     "wikidata": "Q41568"
+  },
+  {
+    "id": "napoleon",
+    "name": "Napoleon Bonaparte",
+    "born": 1769,
+    "died": 1821,
+    "origin": "Corsica",
+    "summary": "Corsican-born general who made himself Emperor of the French (1804–15) and invaded Russia in 1812; for many nineteenth-century writers, the model of the extraordinary man.",
+    "wikidata": "Q517"
   },
   {
     "id": "napoleon-iii",
@@ -730,6 +784,15 @@
     "origin": "Russia",
     "summary": "Poet of peasant suffering and editor of The Contemporary, who published Dostoevsky's Poor Folk in 1846.",
     "wikidata": "Q208003"
+  },
+  {
+    "id": "newton",
+    "name": "Isaac Newton",
+    "born": 1643,
+    "died": 1727,
+    "origin": "England",
+    "summary": "English mathematician and physicist whose Principia (1687) set out the laws of motion and universal gravitation.",
+    "wikidata": "Q935"
   },
   {
     "id": "nietzsche",
@@ -828,6 +891,15 @@
     "wikidata": "Q7200"
   },
   {
+    "id": "raphael",
+    "name": "Raphael",
+    "born": 1483,
+    "died": 1520,
+    "origin": "Urbino",
+    "summary": "Italian High Renaissance painter. His Sistine Madonna (c. 1512) hangs in Dresden, where Dostoevsky saw it.",
+    "wikidata": "Q5597"
+  },
+  {
     "id": "renan",
     "name": "Ernest Renan",
     "born": 1823,
@@ -865,6 +937,15 @@
       "enlightenment"
     ],
     "wikidata": "Q6527"
+  },
+  {
+    "id": "ryleyev",
+    "name": "Kondraty Ryleyev",
+    "born": 1795,
+    "died": 1826,
+    "origin": "Russia",
+    "summary": "Russian poet and a leader of the Decembrist rising of 1825, hanged in 1826. His historical ballads, the Dumy (Meditations), were long banned.",
+    "wikidata": "Q49509"
   },
   {
     "id": "sade",
@@ -1067,6 +1148,15 @@
     "origin": "France",
     "summary": "French poet, playwright and novelist who led French Romanticism, spent nearly twenty years in exile under Napoleon III, and wrote Notre-Dame de Paris and Les Misérables.",
     "wikidata": "Q535"
+  },
+  {
+    "id": "vogt",
+    "name": "Carl Vogt",
+    "born": 1817,
+    "died": 1895,
+    "origin": "Germany",
+    "summary": "German naturalist and popular materialist, remembered for saying that the brain secretes thought as the kidneys secrete urine.",
+    "wikidata": "Q76513"
   },
   {
     "id": "voltaire",

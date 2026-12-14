@@ -706,6 +706,38 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "crime-punishment--kepler--references",
+    "from": "dostoevsky-crime-punishment",
+    "to": "kepler",
+    "type": "references",
+    "locator": "Part III, ch. 5",
+    "claim": "Kepler is named with Newton in Raskolnikov's example of discoveries that would justify sacrificing lives.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part III, ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "crime-punishment--napoleon--references",
+    "from": "dostoevsky-crime-punishment",
+    "to": "napoleon",
+    "type": "references",
+    "locator": "Part III, ch. 5; Part V, ch. 4",
+    "claim": "Raskolnikov's article names Napoleon among the lawgivers who were all criminals, Porfiry asks whether all Russians now think themselves Napoleons, and Raskolnikov later tells Sonya: \"I wanted to become a Napoleon, that is why I killed her.\"",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part III, ch. 5; Part V, ch. 4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "crime-punishment--napoleon3-julius-caesar--alludes",
     "from": "dostoevsky-crime-punishment",
     "to": "napoleon3-julius-caesar",
@@ -725,6 +757,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "crime-punishment--newton--references",
+    "from": "dostoevsky-crime-punishment",
+    "to": "newton",
+    "type": "references",
+    "locator": "Part III, ch. 5",
+    "claim": "Raskolnikov tells Porfiry that if Kepler's and Newton's discoveries could have become known only by sacrificing a hundred lives, Newton would have had the right, even the duty, to eliminate them.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part III, ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "crime-punishment--nihilism--embodies",
     "from": "dostoevsky-crime-punishment",
     "to": "russian-nihilism",
@@ -738,6 +786,22 @@
       },
       {
         "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "crime-punishment--raphael--references",
+    "from": "dostoevsky-crime-punishment",
+    "to": "raphael",
+    "type": "references",
+    "locator": "Part V, ch. 1; Part VI, ch. 4",
+    "claim": "Lebeziatnikov calls useful work better than the work of a Raphael or a Pushkin, and Svidrigailov says his young fiancée's face is like Raphael's Sistine Madonna.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-crime-punishment",
+        "locator": "Part V, ch. 1; Part VI, ch. 4"
       }
     ],
     "added_by": "claude",
@@ -779,6 +843,38 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "demons--buchner--references",
+    "from": "dostoevsky-demons",
+    "to": "buchner",
+    "type": "references",
+    "locator": "Part II, ch. 6, §2",
+    "claim": "Büchner's works stand on the third lectern of the lieutenant's materialist shrine.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 6, §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--byron--references",
+    "from": "dostoevsky-demons",
+    "to": "byron",
+    "type": "references",
+    "locator": "Part II, ch. 1, §2",
+    "claim": "Stepan Trofimovitch calls Turgenev's Bazarov \"an indistinct mixture of Nozdryov and Byron\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 1, §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "demons--cabet--references",
     "from": "dostoevsky-demons",
     "to": "cabet",
@@ -806,6 +902,22 @@
       },
       {
         "source": "wiki-catechism"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--dead-souls--references",
+    "from": "dostoevsky-demons",
+    "to": "gogol-dead-souls",
+    "type": "references",
+    "locator": "Part I, ch. 3, §10; Part III, ch. 1, §1",
+    "claim": "Stepan Trofimovitch calls Praskovya \"Gogol's Madame Box\" (Korobochka), only spiteful, and the narrator compares the town's hangers-on to Gogol's Tentyotnikov.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part I, ch. 3, §10; Part III, ch. 1, §1"
       }
     ],
     "added_by": "claude",
@@ -979,6 +1091,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "demons--moleschott--references",
+    "from": "dostoevsky-demons",
+    "to": "moleschott",
+    "type": "references",
+    "locator": "Part II, ch. 6, §2",
+    "claim": "A lieutenant who smashed his landlady's icon with an axe had laid out the works of Vogt, Moleschott and Büchner on lecterns, and burned a church candle before each.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 6, §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "demons--nechaev--character",
     "from": "dostoevsky-demons",
     "to": "nechaev",
@@ -1088,6 +1216,38 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "demons--raphael--references",
+    "from": "dostoevsky-demons",
+    "to": "raphael",
+    "type": "references",
+    "locator": "Part II, ch. 5, §3; Part III, ch. 1, §4",
+    "claim": "Stepan Trofimovitch is set on speaking of the Sistine Madonna at the fête, and there declares Shakespeare and Raphael more precious than the emancipation of the serfs.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 5, §3; Part III, ch. 1, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--ryleyev--references",
+    "from": "dostoevsky-demons",
+    "to": "ryleyev",
+    "type": "references",
+    "locator": "Part II, ch. 6, §4",
+    "claim": "Pyotr Verkhovensky tells Lembke that Stepan Trofimovitch keeps forbidden books, \"Ryliev's 'Reflections,' all Herzen's works\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 6, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "demons--socialism--embodies",
     "from": "dostoevsky-demons",
     "to": "utopian-socialism",
@@ -1136,6 +1296,22 @@
       },
       {
         "source": "frank-miraculous"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "demons--vogt--references",
+    "from": "dostoevsky-demons",
+    "to": "vogt",
+    "type": "references",
+    "locator": "Part II, ch. 6, §2",
+    "claim": "Vogt heads the lieutenant's three materialists set out on lecterns with church candles before them.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-demons",
+        "locator": "Part II, ch. 6, §2"
       }
     ],
     "added_by": "claude",
@@ -1507,6 +1683,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "idiot--dead-souls--references",
+    "from": "dostoevsky-idiot",
+    "to": "gogol-dead-souls",
+    "type": "references",
+    "locator": "Part IV, ch. 4",
+    "claim": "When General Ivolgin passes off a story as his own, his son Kolya cries that it was Gogol, in Dead Souls.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-idiot",
+        "locator": "Part IV, ch. 4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "idiot--don-quixote--influenced",
     "from": "dostoevsky-idiot",
     "to": "cervantes-don-quixote",
@@ -1519,6 +1711,22 @@
       },
       {
         "source": "wiki-idiot"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "idiot--gogol--references",
+    "from": "dostoevsky-idiot",
+    "to": "gogol",
+    "type": "references",
+    "locator": "Part IV, ch. 1",
+    "claim": "In his essay on ordinary people the narrator uses Gogol's Podkolesin and Pirogov as types: the bridegroom who flees his wedding, and the stupid man wholly sure of his own talents.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-idiot",
+        "locator": "Part IV, ch. 1"
       }
     ],
     "added_by": "claude",
@@ -1551,6 +1759,22 @@
       {
         "source": "text-dostoevsky-idiot",
         "locator": "Part IV, ch. 1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "idiot--napoleon--references",
+    "from": "dostoevsky-idiot",
+    "to": "napoleon",
+    "type": "references",
+    "locator": "Part IV, ch. 4",
+    "claim": "General Ivolgin tells Myshkin a long tale of having served as Napoleon's page in Moscow in 1812.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-idiot",
+        "locator": "Part IV, ch. 4"
       }
     ],
     "added_by": "claude",
@@ -1610,6 +1834,54 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "karamazov--byron--references",
+    "from": "dostoevsky-karamazov",
+    "to": "byron",
+    "type": "references",
+    "locator": "Part IV, Book XII, ch. 14",
+    "claim": "In his reply the prosecutor mocks the defence's picture of Smerdyakov as a Byronic hero avenging his illegitimate birth: \"a romance in the Byronic style\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part IV, Book XII, ch. 14"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--claude-bernard--references",
+    "from": "dostoevsky-karamazov",
+    "to": "claude-bernard",
+    "type": "references",
+    "locator": "Part IV, Book XI, ch. 4; Book XII, ch. 9",
+    "claim": "In prison Dmitri asks Alyosha who Claude Bernard was, and makes \"Bernards\" his word for clever materialists like Rakitin; he mutters it again at his trial.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part IV, Book XI, ch. 4; Book XII, ch. 9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--dead-souls--references",
+    "from": "dostoevsky-karamazov",
+    "to": "gogol-dead-souls",
+    "type": "references",
+    "locator": "Part III, Book VIII, ch. 7",
+    "claim": "At Mokroe, Kalganov reports that Maximov claims Gogol wrote Dead Souls about him.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part III, Book VIII, ch. 7"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "karamazov--diderot--references",
     "from": "dostoevsky-karamazov",
     "to": "diderot",
@@ -1639,6 +1911,38 @@
       },
       {
         "source": "frank-mantle"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--luther--references",
+    "from": "dostoevsky-karamazov",
+    "to": "luther",
+    "type": "references",
+    "locator": "Part IV, Book XI, ch. 9",
+    "claim": "When Ivan throws a glass at his visitor, the devil cries that he \"remembers Luther's inkstand\".",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part IV, Book XI, ch. 9"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "karamazov--napoleon--references",
+    "from": "dostoevsky-karamazov",
+    "to": "napoleon",
+    "type": "references",
+    "locator": "Part II, Book V, ch. 2",
+    "claim": "Smerdyakov says it would have been a good thing if Napoleon had conquered Russia in 1812: a clever nation would have annexed a very stupid one.",
+    "sources": [
+      {
+        "source": "text-dostoevsky-karamazov",
+        "locator": "Part II, Book V, ch. 2"
       }
     ],
     "added_by": "claude",
@@ -2308,6 +2612,22 @@
       {
         "source": "text-dostoevsky-notes-underground",
         "locator": "Part I, ch. 11"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "notes-underground--napoleon--references",
+    "from": "dostoevsky-notes-underground",
+    "to": "napoleon",
+    "type": "references",
+    "locator": "Part I, ch. 7",
+    "claim": "Against the theory that civilization makes people gentler, the Underground Man points to the bloodshed of the century: \"Take Napoleon—the Great and also the present one.\"",
+    "sources": [
+      {
+        "source": "text-dostoevsky-notes-underground",
+        "locator": "Part I, ch. 7"
       }
     ],
     "added_by": "claude",

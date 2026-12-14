@@ -482,3 +482,44 @@
 {"at":"2026-12-14T13:27:13.550Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"ostrovsky"}
 {"at":"2026-12-14T13:27:15.227Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"tyutchev"}
 {"at":"2026-12-14T13:27:16.964Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"zhukovsky"}
+{"at":"2026-12-14T13:32:52.601Z","by":"claude","action":"create","collection":"thinkers","id":"raphael","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.610Z","by":"claude","action":"create","collection":"thinkers","id":"luther","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.617Z","by":"claude","action":"create","collection":"thinkers","id":"kepler","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.626Z","by":"claude","action":"create","collection":"thinkers","id":"newton","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.634Z","by":"claude","action":"create","collection":"thinkers","id":"napoleon","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.642Z","by":"claude","action":"create","collection":"thinkers","id":"byron","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.649Z","by":"claude","action":"create","collection":"thinkers","id":"ryleyev","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.656Z","by":"claude","action":"create","collection":"thinkers","id":"claude-bernard","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.663Z","by":"claude","action":"create","collection":"thinkers","id":"vogt","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.671Z","by":"claude","action":"create","collection":"thinkers","id":"moleschott","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.677Z","by":"claude","action":"create","collection":"works","id":"gogol-dead-souls","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.685Z","by":"claude","action":"create","collection":"links","id":"crime-punishment--napoleon--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.693Z","by":"claude","action":"create","collection":"links","id":"crime-punishment--newton--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.700Z","by":"claude","action":"create","collection":"links","id":"crime-punishment--kepler--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.708Z","by":"claude","action":"create","collection":"links","id":"crime-punishment--raphael--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.714Z","by":"claude","action":"create","collection":"links","id":"notes-underground--napoleon--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.721Z","by":"claude","action":"create","collection":"links","id":"idiot--napoleon--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.728Z","by":"claude","action":"create","collection":"links","id":"idiot--dead-souls--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.734Z","by":"claude","action":"create","collection":"links","id":"idiot--gogol--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.742Z","by":"claude","action":"create","collection":"links","id":"karamazov--napoleon--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.748Z","by":"claude","action":"create","collection":"links","id":"karamazov--claude-bernard--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.756Z","by":"claude","action":"create","collection":"links","id":"karamazov--luther--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.763Z","by":"claude","action":"create","collection":"links","id":"karamazov--byron--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.770Z","by":"claude","action":"create","collection":"links","id":"karamazov--dead-souls--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.777Z","by":"claude","action":"create","collection":"links","id":"demons--byron--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.783Z","by":"claude","action":"create","collection":"links","id":"demons--raphael--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.790Z","by":"claude","action":"create","collection":"links","id":"demons--moleschott--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.797Z","by":"claude","action":"create","collection":"links","id":"demons--vogt--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.806Z","by":"claude","action":"create","collection":"links","id":"demons--buchner--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.813Z","by":"claude","action":"create","collection":"links","id":"demons--ryleyev--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:32:52.819Z","by":"claude","action":"create","collection":"links","id":"demons--dead-souls--references","note":"Ring 14 (Dostoevsky's remaining references)"}
+{"at":"2026-12-14T13:33:03.200Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"byron"}
+{"at":"2026-12-14T13:33:04.870Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"claude-bernard"}
+{"at":"2026-12-14T13:33:06.509Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"kepler"}
+{"at":"2026-12-14T13:33:08.154Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"luther"}
+{"at":"2026-12-14T13:33:09.817Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"moleschott"}
+{"at":"2026-12-14T13:33:11.578Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"napoleon"}
+{"at":"2026-12-14T13:33:14.855Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"newton"}
+{"at":"2026-12-14T13:34:10.796Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"vogt"}
+{"at":"2026-12-14T13:34:27.064Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"ryleyev"}
+{"at":"2026-12-14T13:35:05.021Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"raphael"}

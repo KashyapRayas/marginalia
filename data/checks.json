@@ -3233,5 +3233,383 @@
    "chapter": 16
   },
   "expect_label": "ch. 16"
+ },
+ {
+  "link": "crime-punishment--napoleon--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "think ourselves Napoleons"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 5
+  },
+  "expect_label": "Part III, ch. 5"
+ },
+ {
+  "link": "crime-punishment--napoleon--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "wanted to become a Napoleon"
+  ],
+  "expect": {
+   "part": 5,
+   "chapter": 4
+  },
+  "expect_label": "Part V, ch. 4"
+ },
+ {
+  "link": "crime-punishment--newton--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "Kepler and Newton",
+   "eliminate"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 5
+  },
+  "expect_label": "Part III, ch. 5"
+ },
+ {
+  "link": "crime-punishment--kepler--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "discoveries of Kepler"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 5
+  },
+  "expect_label": "Part III, ch. 5"
+ },
+ {
+  "link": "crime-punishment--raphael--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "work of a Raphael and a Pushkin"
+  ],
+  "expect": {
+   "part": 5,
+   "chapter": 1
+  },
+  "expect_label": "Part V, ch. 1"
+ },
+ {
+  "link": "crime-punishment--raphael--references",
+  "kind": "text",
+  "text": "pg2554",
+  "all": [
+   "like Raphael.s Madonna",
+   "Sistine"
+  ],
+  "expect": {
+   "part": 6,
+   "chapter": 4
+  },
+  "expect_label": "Part VI, ch. 4"
+ },
+ {
+  "link": "notes-underground--napoleon--references",
+  "kind": "text",
+  "text": "pg600",
+  "all": [
+   "Take Napoleon",
+   "Buckle"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 7
+  },
+  "expect_label": "Part I, ch. 7"
+ },
+ {
+  "link": "idiot--napoleon--references",
+  "kind": "text",
+  "text": "pg2638",
+  "all": [
+   "Napoleon.s page, De Bazancour"
+  ],
+  "expect": {
+   "part": 4,
+   "chapter": 4
+  },
+  "expect_label": "Part IV, ch. 4"
+ },
+ {
+  "link": "idiot--dead-souls--references",
+  "kind": "text",
+  "text": "pg2638",
+  "all": [
+   "It was Gogol, in Dead Souls"
+  ],
+  "expect": {
+   "part": 4,
+   "chapter": 4
+  },
+  "expect_label": "Part IV, ch. 4"
+ },
+ {
+  "link": "idiot--gogol--references",
+  "kind": "text",
+  "text": "pg2638",
+  "all": [
+   "depicted by Gogol",
+   "Pirogoff"
+  ],
+  "expect": {
+   "part": 4,
+   "chapter": 1
+  },
+  "expect_label": "Part IV, ch. 1"
+ },
+ {
+  "link": "idiot--gogol--references",
+  "kind": "text",
+  "text": "pg2638",
+  "all": [
+   "Podkoleosin",
+   "Gogol"
+  ],
+  "expect": {
+   "part": 4,
+   "chapter": 1
+  },
+  "expect_label": "Part IV, ch. 1"
+ },
+ {
+  "link": "karamazov--napoleon--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "invasion of Russia by Napoleon",
+   "conquered"
+  ],
+  "expect": {
+   "part": 2,
+   "book": 5,
+   "chapter": 2
+  },
+  "expect_label": "Part II, Book V, ch. 2"
+ },
+ {
+  "link": "karamazov--claude-bernard--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Claude Bernard"
+  ],
+  "expect": {
+   "part": 4,
+   "book": 11,
+   "chapter": 4
+  },
+  "expect_label": "Part IV, Book XI, ch. 4"
+ },
+ {
+  "link": "karamazov--claude-bernard--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "these Bernards",
+   "Rakitin"
+  ],
+  "expect": {
+   "part": 4,
+   "book": 11,
+   "chapter": 4
+  },
+  "expect_label": "Part IV, Book XI, ch. 4"
+ },
+ {
+  "link": "karamazov--claude-bernard--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "The Bernards"
+  ],
+  "expect": {
+   "part": 4,
+   "book": 12,
+   "chapter": 9
+  },
+  "expect_label": "Part IV, Book XII, ch. 9"
+ },
+ {
+  "link": "karamazov--luther--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Luther.s inkstand"
+  ],
+  "expect": {
+   "part": 4,
+   "book": 11,
+   "chapter": 9
+  },
+  "expect_label": "Part IV, Book XI, ch. 9"
+ },
+ {
+  "link": "karamazov--byron--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Byronic hero",
+   "romance in the Byronic style"
+  ],
+  "expect": {
+   "part": 4,
+   "book": 12,
+   "chapter": 14
+  },
+  "expect_label": "Part IV, Book XII, ch. 14"
+ },
+ {
+  "link": "karamazov--dead-souls--references",
+  "kind": "text",
+  "text": "pg28054",
+  "all": [
+   "Gogol wrote _Dead Souls_ about him"
+  ],
+  "expect": {
+   "part": 3,
+   "book": 8,
+   "chapter": 7
+  },
+  "expect_label": "Part III, Book VIII, ch. 7"
+ },
+ {
+  "link": "demons--byron--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "mixture of Nozdryov and Byron"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 1,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 1, §2"
+ },
+ {
+  "link": "demons--raphael--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Sistine Madonna",
+   "Queen of Queens"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 5,
+   "section": 3
+  },
+  "expect_label": "Part II, ch. 5, §3"
+ },
+ {
+  "link": "demons--raphael--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Shakespeare and Raphael are more precious"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 1,
+   "section": 4
+  },
+  "expect_label": "Part III, ch. 1, §4"
+ },
+ {
+  "link": "demons--moleschott--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "works of Vogt, Moleschott, and Buchner"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 6,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 6, §2"
+ },
+ {
+  "link": "demons--vogt--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "works of Vogt",
+   "lectern"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 6,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 6, §2"
+ },
+ {
+  "link": "demons--buchner--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Moleschott, and Buchner",
+   "wax-candle"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 6,
+   "section": 2
+  },
+  "expect_label": "Part II, ch. 6, §2"
+ },
+ {
+  "link": "demons--ryleyev--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Ryliev.s .Reflections"
+  ],
+  "expect": {
+   "part": 2,
+   "chapter": 6,
+   "section": 4
+  },
+  "expect_label": "Part II, ch. 6, §4"
+ },
+ {
+  "link": "demons--dead-souls--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Gogol.s Madame Box"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 3,
+   "section": 10
+  },
+  "expect_label": "Part I, ch. 3, §10"
+ },
+ {
+  "link": "demons--dead-souls--references",
+  "kind": "text",
+  "text": "pg8117",
+  "all": [
+   "Gogol.s Tentyotnikov"
+  ],
+  "expect": {
+   "part": 3,
+   "chapter": 1,
+   "section": 1
+  },
+  "expect_label": "Part III, ch. 1, §1"
  }
 ]
