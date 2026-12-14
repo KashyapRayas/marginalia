@@ -1,17 +1,17 @@
-/* Webline — a quiet, bordered, Vercel-style shell. One accent (blue) for interaction;
+/* Marginalia — a quiet, bordered, Vercel-style shell. One accent (basil green) for interaction;
    status hues only for evidence status, always paired with a label and an icon. */
 :root {
   --bg: #ffffff; --bg-2: #fafafa; --bg-3: #f2f2f2; --hover: #f5f5f5;
   --border: #eaeaea; --border-2: #d4d4d4; --control: #c9c9c9;
   --fg: #171717; --fg-2: #4d4d4d; --muted: #6b6b6b;
-  --accent: #0068d6; --accent-soft: #e8f1fd; --focus: #0068d6; --accent-fill: #0068d6;
+  --accent: #467a28; --accent-soft: #edf4e6; --focus: #467a28; --accent-fill: #467a28;
   --ok: #107a3b; --ok-soft: #e6f4ea;
   --cor: #0a6872; --cor-soft: #e2f2f4;
   --info: #3a3a3a; --info-soft: #ededed;
   --warn: #8a5a00; --warn-soft: #fdf3dc;
   --lead: #b04a00; --lead-soft: #fdeee3;
   --bad: #c51f1f; --bad-soft: #fde8e8;
-  --brand: #f6821f; --brand-2: #fbad41; --logo-bg: #0b1220; --logo-fg: #ffffff; --side: #fafafa;
+  --brand: #4e8530; --brand-2: #8cc46a; --logo-bg: #0b1220; --logo-fg: #ffffff; --side: #fafafa;
   --radius: 8px; --radius-lg: 12px;
   --shadow-overlay: 0 8px 30px rgba(0,0,0,.12), 0 0 0 1px var(--border);
   --font: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -22,12 +22,12 @@
     --bg: #0a0a0a; --bg-2: #111111; --bg-3: #1a1a1a; --hover: #161616;
     --border: #262626; --border-2: #363636; --control: #474747;
     --fg: #ededed; --fg-2: #c2c2c2; --muted: #a0a0a0;
-    --accent: #4d9fff; --accent-soft: #0f2742; --focus: #4d9fff; --accent-fill: #2563eb;
+    --accent: #8cc46a; --accent-soft: #16240f; --focus: #8cc46a; --accent-fill: #467a28;
     --ok: #4ccf7d; --ok-soft: #0f2a1a; --cor: #5cd3dd; --cor-soft: #0c272a; --info: #d0d0d0; --info-soft: #222;
     --warn: #f0b545; --warn-soft: #2e2510; --lead: #ff9a5c; --lead-soft: #33200f;
     --bad: #ff6b6b; --bad-soft: #3a1414;
     --shadow-overlay: 0 8px 30px rgba(0,0,0,.6), 0 0 0 1px var(--border);
-    --brand: #f6821f; --brand-2: #fbad41; --logo-bg: #ededed; --logo-fg: #0a0a0a; --side: #0f0f0f;
+    --brand: #4e8530; --brand-2: #8cc46a; --logo-bg: #ededed; --logo-fg: #0a0a0a; --side: #0f0f0f;
     color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -35,12 +35,12 @@
     --bg: #0a0a0a; --bg-2: #111111; --bg-3: #1a1a1a; --hover: #161616;
     --border: #262626; --border-2: #363636; --control: #474747;
     --fg: #ededed; --fg-2: #c2c2c2; --muted: #a0a0a0;
-    --accent: #4d9fff; --accent-soft: #0f2742; --focus: #4d9fff; --accent-fill: #2563eb;
+    --accent: #8cc46a; --accent-soft: #16240f; --focus: #8cc46a; --accent-fill: #467a28;
     --ok: #4ccf7d; --ok-soft: #0f2a1a; --cor: #5cd3dd; --cor-soft: #0c272a; --info: #d0d0d0; --info-soft: #222;
     --warn: #f0b545; --warn-soft: #2e2510; --lead: #ff9a5c; --lead-soft: #33200f;
     --bad: #ff6b6b; --bad-soft: #3a1414;
     --shadow-overlay: 0 8px 30px rgba(0,0,0,.6), 0 0 0 1px var(--border);
-    --brand: #f6821f; --brand-2: #fbad41; --logo-bg: #ededed; --logo-fg: #0a0a0a; --side: #0f0f0f;
+    --brand: #4e8530; --brand-2: #8cc46a; --logo-bg: #ededed; --logo-fg: #0a0a0a; --side: #0f0f0f;
     color-scheme: dark;
   }
 }

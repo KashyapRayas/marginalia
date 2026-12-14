@@ -12,7 +12,7 @@ const pos = args.filter((a) => !a.startsWith('--'));
 const c = { red: (s) => `\x1b[31m${s}\x1b[0m`, yellow: (s) => `\x1b[33m${s}\x1b[0m`, dim: (s) => `\x1b[2m${s}\x1b[0m`, green: (s) => `\x1b[32m${s}\x1b[0m`, bold: (s) => `\x1b[1m${s}\x1b[0m` };
 
 const HELP = `
-Philosophical Webline — catalog tools
+Marginalia — catalog tools
 
   node cli.mjs validate [--urls] [--wikidata] [--strict]
       Check every record. --urls checks each source URL responds.
@@ -81,7 +81,7 @@ async function wikidataEntities(ids) {
   const res = {};
   for (let i = 0; i < ids.length; i += 40) {
     const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids.slice(i, i + 40).join('|')}&props=claims|labels&languages=en&format=json`;
-    const r = await fetch(url, { headers: { 'User-Agent': 'philosophical-webline/1.0 (catalog validator)' } });
+    const r = await fetch(url, { headers: { 'User-Agent': 'marginalia/1.0 (catalog validator)' } });
     Object.assign(res, (await r.json()).entities);
   }
   return res;
@@ -131,7 +131,7 @@ async function wikidataFind() {
     let j;
     for (let attempt = 0; attempt < 4 && !j; attempt++) {
       try {
-        const res = await fetch(url, { headers: { 'User-Agent': 'philosophical-webline/1.0 (catalog validator)' } });
+        const res = await fetch(url, { headers: { 'User-Agent': 'marginalia/1.0 (catalog validator)' } });
         if (res.status === 429 || !(res.headers.get('content-type') || '').includes('json')) { await new Promise((ok) => setTimeout(ok, 5000 * (attempt + 1))); continue; }
         j = await res.json();
       } catch (e) { console.log(c.red(`  ${r.id}: lookup failed (${e.cause?.code || e.message})`)); break; }
@@ -147,7 +147,7 @@ async function wikidataFind() {
       // claims (P569, P570), matched within the precision Wikidata gives (year, decade or century).
       if (!hit && j.search?.length) {
         const ids = j.search.map((h) => h.id).join('|');
-        const ent = await (await fetch(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=claims&format=json`, { headers: { 'User-Agent': 'philosophical-webline/1.0 (catalog validator)' } })).json();
+        const ent = await (await fetch(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=claims&format=json`, { headers: { 'User-Agent': 'marginalia/1.0 (catalog validator)' } })).json();
         const fits = (claims, want) => want == null || (claims || []).some((cl) => {
           const v = cl.mainsnak.datavalue?.value; if (!v) return false;
           const y = parseInt(v.time.slice(0, v.time.indexOf('-', 1)), 10);
@@ -188,7 +188,7 @@ async function add() {
   const text = src === '-' || !src ? await new Promise((res) => { let s = ''; process.stdin.on('data', (d) => (s += d)); process.stdin.on('end', () => res(s)); }) : await readFile(src, 'utf8');
   const items = [].concat(JSON.parse(text));
   for (const rec of items) {
-    try { await upsert(collection, rec, { by: process.env.WEBLINE_AUTHOR || 'cli' }); console.log(c.green(`✓ ${collection}/${rec.id}`)); }
+    try { await upsert(collection, rec, { by: process.env.MARGINALIA_AUTHOR || process.env.WEBLINE_AUTHOR || 'cli' }); console.log(c.green(`✓ ${collection}/${rec.id}`)); }
     catch (e) { console.log(c.red(`✗ ${collection}/${rec.id}: ${e.message}`)); (e.errors || []).forEach((er) => console.log(`    ${er.field}: ${er.message}`)); process.exitCode = 1; }
   }
 }

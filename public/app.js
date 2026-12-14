@@ -221,7 +221,7 @@ function viewLineage(tid) {
           <p class="muted" style="margin:0">${esc(t.summary)}</p>
           ${(t.movements || []).length ? `<div style="display:flex;gap:6px;flex-wrap:wrap">${t.movements.map((m) => `<a class="chip" href="#/movement/${m}">${esc(idx.movements.get(m)?.name)}</a>`).join('')}</div>` : ''}
           <details class="works-more disclose" ${main.clientWidth > 1140 ? 'open' : ''}><summary><svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 4 4 4-4 4"/></svg>Works in the catalog <span class="count">${mine.length}</span></summary>
-          <ul class="work-list">${mine.map((w) => `<li><a href="#/work/${w.id}"><span class="yr">${w.year}</span><span>${esc(w.title)}</span></a></li>`).join('') || '<li class="muted">None yet.</li>'}</ul></details>
+          <ul class="work-list">${mine.map((w) => `<li><a href="#/work/${w.id}"><span class="yr">${fmtYear(w.year)}</span><span>${esc(w.title)}</span></a></li>`).join('') || '<li class="muted">None yet.</li>'}</ul></details>
           <div><a class="btn sm" href="#/thinker/${tid}">Thinker page</a></div>
         </div>
       </aside>
@@ -253,7 +253,7 @@ function viewTimeline(sel) {
   if (sel) tlSelected = sel;
   main.innerHTML = `
     <div class="page-head"><div><div class="eyebrow">Timeline</div><h1>Who wrote what, when</h1>
-    <p>Each row is a life; dots are works. Select a work to draw its references. Blue lines go to what it references, grey lines come from later works that reference it. Dashed lines have weaker evidence. Years before 1760 are compressed.</p></div></div>
+    <p>Each row is a life; dots are works. Select a work to draw its references. Green lines go to what it references, grey lines come from later works that reference it. Dashed lines have weaker evidence. Years before 1760 are compressed.</p></div></div>
     <div class="tl-wrap">
       <div>
         <div class="tl-scroll tl" id="tl"></div>
@@ -328,7 +328,7 @@ function drawTimeline() {
     ${outL.map((l) => { const p = pointFor(l.to, selW.year); return p ? arc(pos.get(sel), p, `out ${statusOf(l)}`) : ''; }).join('')}
     ${inL.map((l) => { const p = pos.get(l.from); return p ? arc(p, pos.get(sel), `in ${statusOf(l)}`) : ''; }).join('')}
     ${db.works.map((w) => { const [cx, cy] = pos.get(w.id); const cls = w.id === sel ? 'sel' : hit.has(w.id) ? 'hit' : ''; const dim = sel && !hit.has(w.id) && !hitRows.has(w.author) ? 'dim' : '';
-      return `<g data-work="${w.id}" tabindex="0" role="button" aria-pressed="${w.id === sel}" aria-label="${esc(`${w.title}, ${authorName(w)}, ${w.year}`)}" class="${dim}"><title>${esc(`${w.title} (${w.year}) — ${authorName(w)}`)}</title><circle class="dot ${cls}" cx="${cx}" cy="${cy}" r="${w.id === sel ? 6 : 4.5}"/><circle cx="${cx}" cy="${cy}" r="12" fill="transparent"/></g>`; }).join('')}
+      return `<g data-work="${w.id}" tabindex="0" role="button" aria-pressed="${w.id === sel}" aria-label="${esc(`${w.title}, ${authorName(w)}, ${fmtYear(w.year)}`)}" class="${dim}"><title>${esc(`${w.title} (${fmtYear(w.year)}) — ${authorName(w)}`)}</title><circle class="dot ${cls}" cx="${cx}" cy="${cy}" r="${w.id === sel ? 6 : 4.5}"/><circle cx="${cx}" cy="${cy}" r="12" fill="transparent"/></g>`; }).join('')}
   </svg>${names}</div>`;
   host.innerHTML = svg;
   host.querySelectorAll('[data-work]').forEach((g) => {
@@ -495,7 +495,7 @@ function pathChronology(w, path) {
   return `<div class="viz" style="border-bottom:1px solid var(--border)"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${items.length} items to read before ${esc(w.title)}, placed by how many years earlier they appeared. Listed in full below.">
     <line class="base" x1="20" x2="${W - 20}" y1="${base}" y2="${base}"/>
     ${ticks.map((d) => `<g class="axis"><line class="base" x1="${x(w.year - d)}" x2="${x(w.year - d)}" y1="${base}" y2="${base + 5}"/><text x="${x(w.year - d)}" y="${base + 18}" text-anchor="middle">${d} yrs</text></g>`).join('')}
-    <text x="${W - 40}" y="${base + 18}" text-anchor="middle" style="fill:var(--accent);font-weight:600">${w.year}</text>
+    <text x="${W - 40}" y="${base + 18}" text-anchor="middle" style="fill:var(--accent);font-weight:600">${fmtYear(w.year)}</text>
     ${lab.map(({ px, lane, name, p, flip }) => `<line class="base" x1="${px}" x2="${px}" y1="${base - 8}" y2="${16 + lane * 22 + 4}" stroke-dasharray="2 2"/><text class="lbl ${p.tier === 'essential' ? 'e' : ''}" x="${flip ? px - 4 : px + 4}" text-anchor="${flip ? 'end' : 'start'}" y="${16 + lane * 22}">${esc(name)}</text>`).join('')}
     ${items.map((p) => `<circle class="${p.tier === 'essential' ? 'dot-e' : p.tier === 'helpful' ? 'dot-h' : 'dot-b'}" cx="${x(p.year)}" cy="${base}" r="${p.tier === 'essential' ? 6 : 5}"><title>${esc(`${p.kind === 'works' ? p.rec.title : p.rec.name} (${fmtYear(p.year)}), ${p.tier}`)}</title></circle>`).join('')}
     <path class="book-mark" d="M${W - 46} ${base - 9}h12v18l-6-4-6 4z"/>
@@ -528,7 +528,7 @@ function viewWork(id) {
     <p class="lede">${esc(w.overview)}</p>
     <div class="detail">
       <div>
-        <section><div class="card"><div class="card-head"><h2 style="margin:0">Read before this</h2><span class="count">${steps.length}</span><span class="spacer"></span><span class="muted" style="font-size:12px">Nothing published after ${w.year}</span></div>
+        <section><div class="card"><div class="card-head"><h2 style="margin:0">Read before this</h2><span class="count">${steps.length}</span><span class="spacer"></span><span class="muted" style="font-size:12px">Nothing published after ${fmtYear(w.year)}</span></div>
           ${pathChronology(w, path)}
           ${steps.length ? `<ol class="path">${steps.map(step).join('')}</ol>` : '<div class="empty"><strong>Nothing to read first, yet</strong>No references from this book have been catalogued.</div>'}
         </div></section>
@@ -677,7 +677,7 @@ function openPalette() { palIn.value = ''; drawPalette(); pal.showModal(); palIn
 function drawPalette() {
   const q = palIn.value.toLowerCase().trim();
   const all = [
-    ...db.works.map((w) => ({ label: w.title, sub: `${authorName(w)} · ${w.year}`, href: `#/work/${w.id}`, t: `${w.title} ${w.original_title || ''} ${authorName(w)}` })),
+    ...db.works.map((w) => ({ label: w.title, sub: `${authorName(w)} · ${fmtYear(w.year)}`, href: `#/work/${w.id}`, t: `${w.title} ${w.original_title || ''} ${authorName(w)}` })),
     ...db.thinkers.map((t) => ({ label: t.name, sub: 'Lineage', href: `#/lineage/${t.id}`, t: t.name })),
     ...db.movements.map((m) => ({ label: m.name, sub: 'Movement', href: `#/movement/${m.id}`, t: m.name })),
   ];

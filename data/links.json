@@ -16,6 +16,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "anna-karenina--symposium--references",
+    "from": "tolstoy-anna-karenina",
+    "to": "plato-symposium",
+    "type": "references",
+    "locator": "Part I, ch. 11",
+    "claim": "Over dinner Oblonsky calls his affairs a tragedy. Levin answers that the two kinds of love \"Plato defines in his Banquet\" are the test of a man, and that only the non-platonic kind talks of tragedy.",
+    "sources": [
+      {
+        "source": "text-tolstoy-anna-karenina",
+        "locator": "Part I, ch. 11"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "anna-karenina--world-will--references",
     "from": "tolstoy-anna-karenina",
     "to": "schopenhauer-world-will",
@@ -206,6 +222,22 @@
       {
         "source": "text-nietzsche-beyond-good-evil",
         "locator": "Ch. I, §5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "bge--schelling--references",
+    "from": "nietzsche-beyond-good-evil",
+    "to": "schelling",
+    "type": "references",
+    "locator": "Ch. I, §11",
+    "claim": "Nietzsche mocks the German search for \"faculties\" after Kant, and the faculty for the transcendental that Schelling named intellectual intuition.",
+    "sources": [
+      {
+        "source": "text-nietzsche-beyond-good-evil",
+        "locator": "Ch. I, §11"
       }
     ],
     "added_by": "claude",
@@ -671,6 +703,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "duel--spencer--references",
+    "from": "chekhov-duel",
+    "to": "spencer",
+    "type": "references",
+    "locator": "ch. 1; ch. 4",
+    "claim": "Laevsky remembers his romance as \"kisses, and calm evenings, and vows, and Spencer\". Von Koren sneers that Laevsky has never read the Spencer he talks down to.",
+    "sources": [
+      {
+        "source": "text-chekhov-duel",
+        "locator": "ch. 1; ch. 4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "ego--essence-christianity--responds",
     "from": "stirner-ego",
     "to": "feuerbach-essence-christianity",
@@ -829,6 +877,22 @@
       {
         "source": "text-nietzsche-genealogy",
         "locator": "Preface, §4"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "genealogy--spencer--references",
+    "from": "nietzsche-genealogy",
+    "to": "spencer",
+    "type": "references",
+    "locator": "First Essay, §3; Second Essay, §12",
+    "claim": "Nietzsche cites Spencer's equation of \"good\" with \"useful\" as more logical than the English psychologists' theory, though no truer, and attacks his definition of life as adaptation for leaving out the will to power.",
+    "sources": [
+      {
+        "source": "text-nietzsche-genealogy",
+        "locator": "First Essay, §3; Second Essay, §12"
       }
     ],
     "added_by": "claude",
@@ -1037,6 +1101,22 @@
       {
         "source": "text-tolstoy-kingdom-of-god",
         "locator": "ch. 1"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "kreutzer-sonata--hartmann--references",
+    "from": "tolstoy-kreutzer-sonata",
+    "to": "eduard-von-hartmann",
+    "type": "references",
+    "locator": "ch. 11",
+    "claim": "Pozdnyshev cites \"the Schopenhauers, the Hartmanns, and all the Buddhists\" on Nirvana as the greatest happiness.",
+    "sources": [
+      {
+        "source": "text-tolstoy-kreutzer-sonata",
+        "locator": "ch. 11"
       }
     ],
     "added_by": "claude",
@@ -1798,6 +1878,22 @@
     "added_at": "2026-12-14"
   },
   {
+    "id": "twilight--emerson--references",
+    "from": "nietzsche-twilight",
+    "to": "emerson",
+    "type": "references",
+    "locator": "\"Skirmishes of an Untimely Man\", §13",
+    "claim": "Nietzsche praises Emerson as more enlightened, versatile and subtle than Carlyle, and above all happier.",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"Skirmishes of an Untimely Man\", §13"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--heraclitus--references",
     "from": "nietzsche-twilight",
     "to": "heraclitus",
@@ -1835,6 +1931,22 @@
     ]
   },
   {
+    "id": "twilight--plato--references",
+    "from": "nietzsche-twilight",
+    "to": "plato",
+    "type": "references",
+    "locator": "\"The Problem of Socrates\", §2; \"What I Owe to the Ancients\", §2",
+    "claim": "Nietzsche calls Socrates and Plato symptoms of decline, and later declares himself a thorough sceptic about Plato, a moralist who was \"pre-existently Christian\".",
+    "sources": [
+      {
+        "source": "text-nietzsche-twilight",
+        "locator": "\"The Problem of Socrates\", §2; \"What I Owe to the Ancients\", §2"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
     "id": "twilight--socrates--references",
     "from": "nietzsche-twilight",
     "to": "socrates",
@@ -1845,6 +1957,38 @@
       {
         "source": "text-nietzsche-twilight",
         "locator": "The Problem of Socrates"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--emerson--references",
+    "from": "nietzsche-untimely",
+    "to": "emerson",
+    "type": "references",
+    "locator": "\"Schopenhauer as Educator\", §8",
+    "claim": "Nietzsche quotes Emerson on what happens when God \"lets loose a thinker on this planet\": then all things are at risk.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"Schopenhauer as Educator\", §8"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "untimely--philosophy-unconscious--references",
+    "from": "nietzsche-untimely",
+    "to": "hartmann-philosophy-unconscious",
+    "type": "references",
+    "locator": "\"On the Use and Abuse of History\", §9",
+    "claim": "Nietzsche ridicules Hartmann's Philosophy of the Unconscious as a philosophy of \"unconscious irony\", whose faith in the world process flatters an age sick with history.",
+    "sources": [
+      {
+        "source": "text-nietzsche-untimely",
+        "locator": "\"On the Use and Abuse of History\", §9"
       }
     ],
     "added_by": "claude",
@@ -1960,6 +2104,54 @@
       {
         "source": "text-tolstoy-what-is-art",
         "locator": "ch. 10; ch. 17"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--republic--references",
+    "from": "tolstoy-what-is-art",
+    "to": "plato-republic",
+    "type": "references",
+    "locator": "ch. 5",
+    "claim": "Tolstoy names Plato in the Republic among the teachers of mankind who went so far as to repudiate all art.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 5"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--schelling--references",
+    "from": "tolstoy-what-is-art",
+    "to": "schelling",
+    "type": "references",
+    "locator": "ch. 3",
+    "claim": "In his survey of aesthetics Tolstoy summarises Schelling: beauty is the infinite perceived in the finite, and art unites the conscious with the unconscious.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3"
+      }
+    ],
+    "added_by": "claude",
+    "added_at": "2026-12-14"
+  },
+  {
+    "id": "what-is-art--spencer--references",
+    "from": "tolstoy-what-is-art",
+    "to": "spencer",
+    "type": "references",
+    "locator": "ch. 3; ch. 5",
+    "claim": "Tolstoy summarises Spencer's theory that art originates in play, and in ch. 5 files it under the \"physiological-evolutionary\" definitions he rejects.",
+    "sources": [
+      {
+        "source": "text-tolstoy-what-is-art",
+        "locator": "ch. 3; ch. 5"
       }
     ],
     "added_by": "claude",

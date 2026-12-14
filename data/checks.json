@@ -1494,5 +1494,222 @@
    "chapter": 19
   },
   "expect_label": "ch. 19"
+ },
+ {
+  "link": "anna-karenina--symposium--references",
+  "kind": "text",
+  "text": "pg1399",
+  "all": [
+   "Plato defines in his Banquet",
+   "tragedy"
+  ],
+  "expect": {
+   "part": 1,
+   "chapter": 11
+  },
+  "expect_label": "Part I, ch. 11"
+ },
+ {
+  "link": "what-is-art--republic--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Plato in his _?Republic",
+   "repudiate all art"
+  ],
+  "expect": {
+   "chapter": 5
+  },
+  "expect_label": "ch. 5"
+ },
+ {
+  "link": "twilight--plato--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Socrates and Plato as symptoms of decline"
+  ],
+  "expect": {
+   "chapter": "THE PROBLEM OF SOCRATES",
+   "section": 2
+  },
+  "expect_label": "\"The Problem of Socrates\", §2"
+ },
+ {
+  "link": "twilight--plato--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "In regard to Plato I am a thorough sceptic",
+   "pre-existently Christian"
+  ],
+  "expect": {
+   "chapter": "THINGS I OWE",
+   "section": 2
+  },
+  "expect_label": "\"Things I Owe to the Ancients\", §2"
+ },
+ {
+  "link": "what-is-art--schelling--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "According to Schelling",
+   "infinite in the finite"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "bge--schelling--references",
+  "kind": "text",
+  "text": "pg4363",
+  "all": [
+   "Schelling christened it",
+   "intellectual intuition"
+  ],
+  "expect": {
+   "chapter": 1,
+   "section": 11
+  },
+  "expect_label": "Ch. I, §11"
+ },
+ {
+  "link": "kreutzer-sonata--hartmann--references",
+  "kind": "text",
+  "text": "pg689",
+  "all": [
+   "the Hartmanns",
+   "Nirvana"
+  ],
+  "expect": {
+   "chapter": 11
+  },
+  "expect_label": "ch. 11"
+ },
+ {
+  "link": "untimely--philosophy-unconscious--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "Hartmann",
+   "Philosophy of the Unconscious",
+   "unconscious irony"
+  ],
+  "expect": {
+   "chapter": "THE USE AND ABUSE",
+   "section": 9
+  },
+  "expect_label": "\"The Use and Abuse of History\", §9"
+ },
+ {
+  "link": "twilight--emerson--references",
+  "kind": "text",
+  "text": "pg52263",
+  "all": [
+   "Emerson",
+   "Carlyle",
+   "happier"
+  ],
+  "expect": {
+   "chapter": "SKIRMISHES",
+   "section": 13
+  },
+  "expect_label": "Skirmishes, §13"
+ },
+ {
+  "link": "untimely--emerson--references",
+  "kind": "text",
+  "text": "pg38226",
+  "all": [
+   "says Emerson",
+   "lets loose a thinker"
+  ],
+  "expect": {
+   "chapter": "SCHOPENHAUER AS EDUCATOR",
+   "section": 8
+  },
+  "expect_label": "\"Schopenhauer as Educator\", §8"
+ },
+ {
+  "link": "genealogy--spencer--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Herbert Spencer",
+   "useful"
+  ],
+  "expect": {
+   "chapter": "FIRST ESSAY",
+   "section": 3
+  },
+  "expect_label": "First Essay, §3"
+ },
+ {
+  "link": "genealogy--spencer--references",
+  "kind": "text",
+  "text": "pg52319",
+  "all": [
+   "Herbert Spencer",
+   "adaptation"
+  ],
+  "expect": {
+   "chapter": "SECOND ESSAY",
+   "section": 12
+  },
+  "expect_label": "Second Essay, §12"
+ },
+ {
+  "link": "what-is-art--spencer--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "According to Herbert Spencer",
+   "play"
+  ],
+  "expect": {
+   "chapter": 3
+  },
+  "expect_label": "ch. 3"
+ },
+ {
+  "link": "what-is-art--spencer--references",
+  "kind": "text",
+  "text": "pg64908",
+  "all": [
+   "Schiller, Darwin, Spencer",
+   "physiological-evolutionary"
+  ],
+  "expect": {
+   "chapter": 5
+  },
+  "expect_label": "ch. 5"
+ },
+ {
+  "link": "duel--spencer--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "vows, and Spencer"
+  ],
+  "expect": {
+   "chapter": 1
+  },
+  "expect_label": "ch. 1"
+ },
+ {
+  "link": "duel--spencer--references",
+  "kind": "text",
+  "text": "pg13505",
+  "all": [
+   "old Spencer",
+   "has not read Spencer"
+  ],
+  "expect": {
+   "chapter": 4
+  },
+  "expect_label": "ch. 4"
  }
 ]

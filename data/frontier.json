@@ -115,9 +115,21 @@
     },
     {
       "label": "Plato and the idealists",
+      "state": "done",
+      "thinkers": [
+        "plato",
+        "schelling",
+        "emerson",
+        "spencer",
+        "eduard-von-hartmann"
+      ],
+      "note": "Added Plato (Symposium, Republic), Schelling, Emerson, Herbert Spencer and Eduard von Hartmann (Philosophy of the Unconscious), each confirmed in a public-domain translation of a Tolstoy, Nietzsche or Chekhov work at the place it cites. Not added: F. A. Lange, whom Nietzsche read closely in 1866 but never names in the registered texts; Levin’s passing list of philosophers in Anna Karenina Part VIII; and the Schelling in War and Peace, who is a household tutor, not the philosopher."
+    },
+    {
+      "label": "Their sources: Fichte and the Romantics",
       "state": "next",
       "thinkers": [],
-      "note": "Queued from earlier rings: Plato (Nietzsche, Kierkegaard, Tolstoy), Schelling, Eduard von Hartmann, F. A. Lange, Ralph Waldo Emerson and Herbert Spencer."
+      "note": "Queued from this ring and earlier ones: Fichte and Baumgarten (Tolstoy’s survey of aesthetics), Carlyle (Nietzsche on Emerson), Darwin (The Duel, What Is Art?), Aristotle (What Is Art?), and F. A. Lange if a checkable passage turns up."
     }
   ]
 }

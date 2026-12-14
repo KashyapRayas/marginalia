@@ -280,3 +280,29 @@
 {"at":"2026-12-14T07:24:31.189Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"khomyakov"}
 {"at":"2026-12-14T07:24:32.884Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"maupassant"}
 {"at":"2026-12-14T07:24:34.598Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"shakespeare"}
+{"at":"2026-12-14T12:17:42.238Z","by":"claude","action":"create","collection":"thinkers","id":"plato","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.248Z","by":"claude","action":"create","collection":"thinkers","id":"schelling","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.254Z","by":"claude","action":"create","collection":"thinkers","id":"emerson","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.261Z","by":"claude","action":"create","collection":"thinkers","id":"spencer","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.269Z","by":"claude","action":"create","collection":"thinkers","id":"eduard-von-hartmann","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.276Z","by":"claude","action":"create","collection":"works","id":"plato-symposium","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.282Z","by":"claude","action":"create","collection":"works","id":"plato-republic","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.288Z","by":"claude","action":"create","collection":"works","id":"hartmann-philosophy-unconscious","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.295Z","by":"claude","action":"create","collection":"links","id":"anna-karenina--symposium--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.301Z","by":"claude","action":"create","collection":"links","id":"what-is-art--republic--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.307Z","by":"claude","action":"create","collection":"links","id":"twilight--plato--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.314Z","by":"claude","action":"create","collection":"links","id":"what-is-art--schelling--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.321Z","by":"claude","action":"create","collection":"links","id":"bge--schelling--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.326Z","by":"claude","action":"create","collection":"links","id":"kreutzer-sonata--hartmann--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.331Z","by":"claude","action":"create","collection":"links","id":"untimely--philosophy-unconscious--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.336Z","by":"claude","action":"create","collection":"links","id":"twilight--emerson--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.342Z","by":"claude","action":"create","collection":"links","id":"untimely--emerson--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.349Z","by":"claude","action":"create","collection":"links","id":"genealogy--spencer--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.353Z","by":"claude","action":"create","collection":"links","id":"what-is-art--spencer--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:17:42.359Z","by":"claude","action":"create","collection":"links","id":"duel--spencer--references","note":"Ring 8 (Plato and the idealists)"}
+{"at":"2026-12-14T12:18:40.995Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"eduard-von-hartmann"}
+{"at":"2026-12-14T12:18:42.658Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"emerson"}
+{"at":"2026-12-14T12:18:45.820Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"plato"}
+{"at":"2026-12-14T12:18:47.455Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"schelling"}
+{"at":"2026-12-14T12:18:49.088Z","by":"wikidata-find","action":"update","collection":"thinkers","id":"spencer"}
+{"at":"2026-12-14T12:19:52.376Z","by":"claude","action":"update","collection":"thinkers","id":"plato","note":"Ring 8: Plato born 428/427 BCE; use 428 so the year sits within a year of Wikidata (429 BCE)"}

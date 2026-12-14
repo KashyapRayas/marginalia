@@ -597,6 +597,19 @@
     ]
   },
   {
+    "id": "hartmann-philosophy-unconscious",
+    "title": "Philosophy of the Unconscious",
+    "original_title": "Philosophie des Unbewussten",
+    "author": "eduard-von-hartmann",
+    "year": 1869,
+    "form": "treatise",
+    "overview": "Hartmann's system: an unconscious will and idea drive nature and history toward the point where consciousness sees the misery of existence and ends it. It went through many editions within a decade.",
+    "key_points": [
+      "The Unconscious, will and idea together, works purposefully in nature and history.",
+      "Life holds more pain than pleasure, so the world process tends toward its own end."
+    ]
+  },
+  {
     "id": "hegel-phenomenology",
     "title": "Phenomenology of Spirit",
     "author": "hegel",
@@ -909,6 +922,34 @@
       "The useful and the scientific over the aesthetic."
     ],
     "original_title": "Базаров"
+  },
+  {
+    "id": "plato-republic",
+    "title": "Republic",
+    "original_title": "Πολιτεία",
+    "author": "plato",
+    "year": -375,
+    "form": "dialogue",
+    "overview": "Written around 375 BCE. Socrates asks what justice is and answers by designing an ideal city ruled by philosophers, with the soul's parts matching the city's classes. The work includes the allegory of the cave and banishes most poetry from the city.",
+    "key_points": [
+      "Justice is each part of the soul, and of the city, doing its own work.",
+      "Philosophers should rule, because only they know the Good.",
+      "Imitative poetry is expelled for feeding the passions and copying copies."
+    ]
+  },
+  {
+    "id": "plato-symposium",
+    "title": "Symposium",
+    "original_title": "Συμπόσιον",
+    "author": "plato",
+    "year": -385,
+    "form": "dialogue",
+    "overview": "Written around 385–370 BCE. At a drinking party the guests each give a speech in praise of Eros. Socrates, retelling what the priestess Diotima taught him, describes love as a climb from desire for one beautiful body to the love of beauty itself.",
+    "key_points": [
+      "Pausanias distinguishes a common, bodily love from a heavenly love of the soul.",
+      "Diotima's ladder: love rises from bodies to souls to beauty itself.",
+      "Alcibiades bursts in drunk and praises Socrates."
+    ]
   },
   {
     "id": "pushkin-demons",

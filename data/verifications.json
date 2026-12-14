@@ -3276,5 +3276,438 @@
       }
     ],
     "total_hits": 1
+  },
+  {
+    "check": 127,
+    "link": "anna-karenina--symposium--references",
+    "kind": "text",
+    "patterns": [
+      "Plato defines in his Banquet",
+      "tragedy"
+    ],
+    "expected": "Part I, ch. 11",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg1399",
+    "source_url": "https://www.gutenberg.org/ebooks/1399",
+    "edition": "Anna Karenina, tr. Constance Garnett (Project Gutenberg #1399)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "Part I, ch. 11",
+        "excerpt": "… why. To my mind, love ... both the sorts of love, which you remember  Plato defines in his Banquet, served as the test of men. Some men only understand one sort, and some only the other. And those who …",
+        "where": {
+          "part": 1,
+          "chapter": 11
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 128,
+    "link": "what-is-art--republic--references",
+    "kind": "text",
+    "patterns": [
+      "Plato in his _?Republic",
+      "repudiate all art"
+    ],
+    "expected": "ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5",
+        "excerpt": "Some teachers of mankind—as  Plato in his _Republic_, and people such as the primitive Christians, the strict Mahommedans, and the Buddhists—have gone so far as to repudiate all art.",
+        "where": {
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 129,
+    "link": "twilight--plato--references",
+    "kind": "text",
+    "patterns": [
+      "Socrates and Plato as symptoms of decline"
+    ],
+    "expected": "\"The Problem of Socrates\", §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"The Problem of Socrates\", §2",
+        "excerpt": "… which both learned and vulgar prejudice was most opposed to my view. I recognised  Socrates and Plato as symptoms of decline, as instruments in the disintegration of Hellas, as pseudo-Greek, as anti-Greek (“The Birth of Tragedy,” 1872). That _consensus …",
+        "where": {
+          "chapter": "THE PROBLEM OF SOCRATES",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 130,
+    "link": "twilight--plato--references",
+    "kind": "text",
+    "patterns": [
+      "In regard to Plato I am a thorough sceptic",
+      "pre-existently Christian"
+    ],
+    "expected": "\"Things I Owe to the Ancients\", §2",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Things I Owe to the Ancients\", §2",
+        "excerpt": "… have learned it without the Romans!... Do not let anyone suggest Plato to me.  In regard to Plato I am a thorough sceptic, and have never been able to agree to the admiration of Plato the _artist,_ which is …",
+        "where": {
+          "chapter": "THINGS I OWE TO THE ANCIENTS",
+          "section": 2
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 131,
+    "link": "what-is-art--schelling--references",
+    "kind": "text",
+    "patterns": [
+      "According to Schelling",
+      "infinite in the finite"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "… (1775-1854), who has had a great influence on the æsthetic conceptions of our times.  According to Schelling’s philosophy, art is the production or result of that conception of things by which the subject becomes its own object, or the …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 132,
+    "link": "bge--schelling--references",
+    "kind": "text",
+    "patterns": [
+      "Schelling christened it",
+      "intellectual intuition"
+    ],
+    "expected": "Ch. I, §11",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg4363",
+    "source_url": "https://www.gutenberg.org/ebooks/4363",
+    "edition": "Beyond Good and Evil, tr. Helen Zimmern (Project Gutenberg #4363)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1, §11",
+        "excerpt": "… not yet distinguish between \"finding\" and \"inventing\"! Above all a faculty for the \"transcendental\";  Schelling christened it, intellectual intuition, and thereby gratified the most earnest longings of the naturally pious-inclined Germans. One can do no greater wrong to the …",
+        "where": {
+          "chapter": 1,
+          "section": 11
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 133,
+    "link": "kreutzer-sonata--hartmann--references",
+    "kind": "text",
+    "patterns": [
+      "the Hartmanns",
+      "Nirvana"
+    ],
+    "expected": "ch. 11",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg689",
+    "source_url": "https://www.gutenberg.org/ebooks/689",
+    "edition": "The Kreutzer Sonata (in The Kreutzer Sonata and Other Stories), tr. Benjamin R. Tucker (Project Gutenberg #689)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 11",
+        "excerpt": "“And why live? The Schopenhauers,  the Hartmanns, and all the Buddhists, say that the greatest happiness is Nirvana, Non-Life; and they are right in this sense,—that human happiness is coincident with the annihilation of ‘Self.’ Only they do not …",
+        "where": {
+          "chapter": 11
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 134,
+    "link": "untimely--philosophy-unconscious--references",
+    "kind": "text",
+    "patterns": [
+      "Hartmann",
+      "Philosophy of the Unconscious",
+      "unconscious irony"
+    ],
+    "expected": "\"The Use and Abuse of History\", §9",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"The Use and Abuse of History\", §9",
+        "excerpt": "… at hand.\" Our time did make a fresh start--into irony, and lo! Edward von  Hartmann was at hand, with his famous Philosophy of the Unconscious--or, more plainly, his philosophy of unconscious irony. We have seldom read a more jovial …",
+        "where": {
+          "chapter": "THE USE AND ABUSE OF HISTORY",
+          "section": 9
+        }
+      },
+      {
+        "locator": "\"The Use and Abuse of History\", §9",
+        "excerpt": "If we wished to express in the fewest words what  Hartmann really has to tell us from his mephitic tripod of unconscious irony, it would be something like this: our time could only remain as it is, if men …",
+        "where": {
+          "chapter": "THE USE AND ABUSE OF HISTORY",
+          "section": 9
+        }
+      }
+    ],
+    "total_hits": 2
+  },
+  {
+    "check": 135,
+    "link": "twilight--emerson--references",
+    "kind": "text",
+    "patterns": [
+      "Emerson",
+      "Carlyle",
+      "happier"
+    ],
+    "expected": "Skirmishes, §13",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52263",
+    "source_url": "https://www.gutenberg.org/ebooks/52263",
+    "edition": "The Twilight of the Idols, tr. Anthony M. Ludovici (Project Gutenberg #52263)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Skirmishes in a War with the Age\", §13",
+        "excerpt": "_ Emerson._—He is much more enlightened, much broader, more versatile, and more subtle than Carlyle; but above all, he is happier. He is one who instinctively lives on ambrosia and who leaves the indigestible parts of things on his plate. …",
+        "where": {
+          "chapter": "SKIRMISHES IN A WAR WITH THE AGE",
+          "section": 13
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 136,
+    "link": "untimely--emerson--references",
+    "kind": "text",
+    "patterns": [
+      "says Emerson",
+      "lets loose a thinker"
+    ],
+    "expected": "\"Schopenhauer as Educator\", §8",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg38226",
+    "source_url": "https://www.gutenberg.org/ebooks/38226",
+    "edition": "Thoughts out of Season, Part II, tr. Adrian Collins (Project Gutenberg #38226)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Schopenhauer As Educator\", §8",
+        "excerpt": "… this earth. \"Beware when the great God lets loose a thinker on this planet,\"  says Emerson.[3] \"Then all things are at risk. It is as when a conflagration has broken out in a great city, and no man knows …",
+        "where": {
+          "chapter": "SCHOPENHAUER AS EDUCATOR",
+          "section": 8
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 137,
+    "link": "genealogy--spencer--references",
+    "kind": "text",
+    "patterns": [
+      "Herbert Spencer",
+      "useful"
+    ],
+    "expected": "First Essay, §3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"First Essay\", §3",
+        "excerpt": "… theory (it is not the truer for that) which is represented, for instance, by  Herbert Spencer, who places the concept \"good\" as essentially similar to the concept \"useful,\" \"purposive,\" so that in the judgments \"good\" and \"bad\" mankind is …",
+        "where": {
+          "chapter": "FIRST ESSAY",
+          "section": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 138,
+    "link": "genealogy--spencer--references",
+    "kind": "text",
+    "patterns": [
+      "Herbert Spencer",
+      "adaptation"
+    ],
+    "expected": "Second Essay, §12",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg52319",
+    "source_url": "https://www.gutenberg.org/ebooks/52319",
+    "edition": "The Genealogy of Morals, tr. Horace B. Samuel (Project Gutenberg #52319)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "\"Second Essay\", §12",
+        "excerpt": "… activity, a mere capacity for \"reacting\"; in fact, life itself has been defined (by  Herbert Spencer) as an increasingly effective internal adaptation to external circumstances. This definition, however, fails to realise the real essence of life, its will to …",
+        "where": {
+          "chapter": "SECOND ESSAY",
+          "section": 12
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 139,
+    "link": "what-is-art--spencer--references",
+    "kind": "text",
+    "patterns": [
+      "According to Herbert Spencer",
+      "play"
+    ],
+    "expected": "ch. 3",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 3",
+        "excerpt": "According to Herbert Spencer (b. 1820), the origin of art is play, a thought previously expressed by Schiller. In the lower animals all the energy of life is expended in life-maintenance and race-maintenance; in man, however, there remains, after …",
+        "where": {
+          "chapter": 3
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 140,
+    "link": "what-is-art--spencer--references",
+    "kind": "text",
+    "patterns": [
+      "Schiller, Darwin, Spencer",
+      "physiological-evolutionary"
+    ],
+    "expected": "ch. 5",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg64908",
+    "source_url": "https://www.gutenberg.org/ebooks/64908",
+    "edition": "What Is Art?, tr. Aylmer Maude (Project Gutenberg #64908)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 5",
+        "excerpt": "… in the animal kingdom, and springing from sexual desire and the propensity to play ( Schiller, Darwin, Spencer), and (1 _b_) accompanied by a pleasurable excitement of the nervous system (Grant Allen). This is the physiological-evolutionary definition. (2) Art is …",
+        "where": {
+          "chapter": 5
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 141,
+    "link": "duel--spencer--references",
+    "kind": "text",
+    "patterns": [
+      "vows, and Spencer"
+    ],
+    "expected": "ch. 1",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 1",
+        "excerpt": "… me. . . . To begin with, we had kisses, and calm evenings, and  vows, and Spencer, and ideals, and interests in common. . . . What a deception! We really ran away from her husband, but we lied …",
+        "where": {
+          "chapter": 1
+        }
+      }
+    ],
+    "total_hits": 1
+  },
+  {
+    "check": 142,
+    "link": "duel--spencer--references",
+    "kind": "text",
+    "patterns": [
+      "old Spencer",
+      "has not read Spencer"
+    ],
+    "expected": "ch. 4",
+    "ran_at": "2026-12-14",
+    "by": "claude (automated)",
+    "text": "pg13505",
+    "source_url": "https://www.gutenberg.org/ebooks/13505",
+    "edition": "The Duel (in The Duel and Other Stories), tr. Constance Garnett (Project Gutenberg #13505)",
+    "outcome": "confirmed",
+    "found": [
+      {
+        "locator": "ch. 4",
+        "excerpt": "… slaps them on the shoulder in a fatherly way: 'Well, what do you say,  old Spencer?' He has not read Spencer, of course, but how charming he is when with light, careless irony he says of his lady friend: …",
+        "where": {
+          "chapter": 4
+        }
+      }
+    ],
+    "total_hits": 1
   }
 ]

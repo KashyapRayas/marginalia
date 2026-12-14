@@ -1,9 +1,9 @@
 {
-  "name": "philosophical-webline",
+  "name": "marginalia",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "A sourced, validated reading map of philosophy and literature.",
+  "description": "Marginalia: a checked reading map of philosophy and literature.",
   "scripts": {
     "start": "node server.mjs",
     "check": "NODE_USE_ENV_PROXY=1 node cli.mjs validate",

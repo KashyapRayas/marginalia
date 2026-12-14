@@ -6,7 +6,7 @@ The owner does not verify anything themselves. Claude does all the checking, and
 
 ## Adding a reference
 
-1. Add records through `lib/store.mjs` (`upsert`, with a `note` saying why) or `node cli.mjs add <collection> <file>` with `WEBLINE_AUTHOR=claude`, so `data/changelog.jsonl` logs every change. Never hand-edit `data/*.json` silently.
+1. Add records through `lib/store.mjs` (`upsert`, with a `note` saying why) or `node cli.mjs add <collection> <file>` with `MARGINALIA_AUTHOR=claude`, so `data/changelog.jsonl` logs every change. Never hand-edit `data/*.json` silently.
 2. Every link needs a `locator` (part and chapter, which hold across translations, or a letter's date) and at least one citation.
 3. Add at least one check to `data/checks.json` for every new link:
    - If a public-domain translation exists (Project Gutenberg), register it in `data/texts.json` with its heading structure, and add a **text** check with `expect` set to the place the locator claims.

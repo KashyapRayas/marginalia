@@ -173,6 +173,24 @@
     "wikidata": "Q991"
   },
   {
+    "id": "eduard-von-hartmann",
+    "name": "Eduard von Hartmann",
+    "born": 1842,
+    "died": 1906,
+    "origin": "Germany",
+    "summary": "German philosopher who joined Schopenhauer's pessimism to Hegel's idealism. His Philosophy of the Unconscious made him the most read philosopher in Germany for a time.",
+    "wikidata": "Q77057"
+  },
+  {
+    "id": "emerson",
+    "name": "Ralph Waldo Emerson",
+    "born": 1803,
+    "died": 1882,
+    "origin": "United States",
+    "summary": "American essayist and lecturer, the leading voice of Transcendentalism. Preached self-reliance and trust in one's own intuition over custom and authority.",
+    "wikidata": "Q48226"
+  },
+  {
     "id": "epicurus",
     "name": "Epicurus",
     "born": -341,
@@ -477,6 +495,15 @@
     "wikidata": "Q378753"
   },
   {
+    "id": "plato",
+    "name": "Plato",
+    "born": -428,
+    "died": -347,
+    "origin": "Athens",
+    "summary": "Athenian philosopher, Socrates' student and the founder of the Academy. His dialogues, most with Socrates as the main speaker, set the questions of Western philosophy on knowledge, love, justice and the soul. Dates are approximate.",
+    "wikidata": "Q859"
+  },
+  {
     "id": "plotinus",
     "name": "Plotinus",
     "born": 205,
@@ -556,6 +583,15 @@
     "wikidata": "Q9364"
   },
   {
+    "id": "schelling",
+    "name": "Friedrich Wilhelm Joseph Schelling",
+    "born": 1775,
+    "died": 1854,
+    "origin": "Germany",
+    "summary": "German idealist, between Fichte and Hegel. Held that nature and mind are two sides of one absolute, and made art the place where that unity is seen.",
+    "wikidata": "Q60070"
+  },
+  {
     "id": "schiller",
     "name": "Friedrich Schiller",
     "born": 1759,
@@ -614,6 +650,15 @@
     "origin": "Athens",
     "summary": "Athenian tragedian (born 497 or 496 BC), author of Oedipus the King and Antigone. Seven of his more than a hundred plays survive.",
     "wikidata": "Q7235"
+  },
+  {
+    "id": "spencer",
+    "name": "Herbert Spencer",
+    "born": 1820,
+    "died": 1903,
+    "origin": "England",
+    "summary": "English philosopher and sociologist who built a system of philosophy on evolution and coined \"survival of the fittest\". Widely read in Russia in the 1870s and 1880s.",
+    "wikidata": "Q144535"
   },
   {
     "id": "spinoza",
