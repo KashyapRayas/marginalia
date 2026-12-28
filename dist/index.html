@@ -282,6 +282,23 @@ ul.points li { margin-bottom: 6px; }
 .ref-chips { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
 .ref-chip-by { font-size: 11px; font-weight: 400; color: var(--muted); }
 .fchip[aria-pressed="true"] .ref-chip-by { color: var(--accent); }
+
+/* Page section nav: sticky on narrow layouts so long stacked sections stay one tap away. */
+.page-nav { display: none; }
+.page-nav-btn { flex: none; display: inline-flex; align-items: center; gap: 5px; height: 32px; padding: 0 10px; border: 1px solid var(--border-2); border-radius: 999px; background: var(--bg); color: var(--fg-2); font-size: 12px; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background-color 140ms var(--ease-out), color 140ms var(--ease-out), border-color 140ms var(--ease-out); }
+.page-nav-btn:hover { background: var(--hover); color: var(--fg); }
+.page-nav-btn.active { border-color: var(--accent-fill); background: var(--accent-soft); color: var(--accent); }
+.page-nav-btn .count { margin-left: 0; min-width: 18px; padding: 0 5px; line-height: 18px; }
+.page-nav-btn.active .count { color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--bg-3)); }
+@media (max-width: 1184px) {
+  .page-nav { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 6px; margin: 0 0 18px; padding: 6px 0; overflow-x: auto; background: var(--bg); border-bottom: 1px solid var(--border); scrollbar-width: thin; overscroll-behavior-x: contain; }
+  .nav-target { scroll-margin-top: 68px; }
+}
+@media (max-width: 767px) {
+  .page-nav { top: 56px; margin: 0 -16px 18px; padding: 6px 16px; }
+  .nav-target { scroll-margin-top: 124px; }
+}
+@media (pointer: coarse) { .page-nav-btn { height: 36px; } }
 .ref { display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; padding: 14px 16px; border-bottom: 1px solid var(--border); }
 .ref:last-child { border-bottom: 0; }
 .ref-title { font-weight: 500; }
@@ -1122,8 +1139,45 @@ function renderTabs(active) {
   $('#tabs').innerHTML = NAV.map(([g, items]) => `<div class="nav-group">${g}</div>${items.map(([k, label, href]) => `<a class="tab" href="${href}" ${k === active ? 'aria-current="page"' : ''}>${NI[k]}<span>${label}</span></a>`).join('')}`).join('') + `<div class="theme" role="group" aria-label="Colour theme"><span>Theme</span><div class="seg">${[['system', 'Match system'], ['light', 'Light'], ['dark', 'Dark']].map(([v, l]) => `<button type="button" data-theme-set="${v}" aria-pressed="${th === v}" aria-label="${l}" data-tip="${l}">${ICON[v]}</button>`).join('')}</div></div>`;
 }
 
+let navCleanup = null;
+const pageNav = (items) => `<nav class="page-nav" aria-label="On this page">${items.filter(Boolean).map(([id, label, count]) => `<button type="button" class="page-nav-btn" data-jump="${esc(id)}">${esc(label)}${count != null ? `<span class="count">${count}</span>` : ''}</button>`).join('')}</nav>`;
+// Sticky, tappable section links for narrow layouts where long pages stack into one column.
+function wirePageNav() {
+  if (navCleanup) { navCleanup(); navCleanup = null; }
+  const nav = $('.page-nav'); if (!nav) return;
+  const links = [...nav.querySelectorAll('[data-jump]')];
+  const entries = links.map((b) => [b, document.getElementById(b.dataset.jump)]).filter(([, t]) => t);
+  if (!entries.length) return;
+  const setActive = (id) => links.forEach((b) => { const on = b.dataset.jump === id; b.classList.toggle('active', on); if (on) b.setAttribute('aria-current', 'location'); else b.removeAttribute('aria-current'); });
+  links.forEach((b) => b.addEventListener('click', () => {
+    const t = document.getElementById(b.dataset.jump); if (!t) return;
+    setActive(b.dataset.jump);
+    t.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    const focusEl = t.querySelector('h1, h2') || t;
+    if (!focusEl.hasAttribute('tabindex')) focusEl.setAttribute('tabindex', '-1');
+    focusEl.focus({ preventScroll: true });
+  }));
+  let raf = 0;
+  const update = () => {
+    raf = 0;
+    const navBottom = nav.getBoundingClientRect().bottom;
+    const atBottom = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    const line = (parseFloat(getComputedStyle(entries[0][1]).scrollMarginTop) || navBottom + 12) + 4;
+    let current = entries[0][0];
+    if (atBottom) current = entries[entries.length - 1][0];
+    else for (const [b, t] of entries) if (t.getBoundingClientRect().top <= line) current = b;
+    setActive(current.dataset.jump);
+  };
+  const onScroll = () => { if (!raf) raf = requestAnimationFrame(update); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  navCleanup = () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); if (raf) cancelAnimationFrame(raf); };
+  update();
+}
+
 function route() {
   if (!db) return;
+  if (navCleanup) { navCleanup(); navCleanup = null; }
   const [, view = 'start', a, b] = location.hash.split('/');
   const views = { start: viewStart, lineage: () => viewLineage(a || 'dostoevsky'), timeline: () => viewTimeline(a), catalog: () => viewCatalog(a || 'works'), work: () => viewWork(a), thinker: () => viewThinker(a), movement: () => viewMovement(a), sources: viewSources, checks: () => viewChecks(a), review: () => viewChecks(a) };
   const active = ['work', 'thinker', 'movement'].includes(view) ? 'catalog' : views[view] ? view : 'start';
@@ -1213,8 +1267,9 @@ function viewLineage(tid) {
         <button data-lf="strong" aria-pressed="${lineageFilter === 'strong'}">Checked only</button>
       </div>
     </div>
+    ${pageNav([['lineage-before', 'Read before', up.length], ['lineage-after', 'Read after', down.length]])}
     <div class="lineage">
-      <section aria-labelledby="up-h">
+      <section aria-labelledby="up-h" id="lineage-before" class="nav-target">
         <div class="col-head"><h2 id="up-h">Read before</h2><span class="count">${up.length}</span></div>
         <p class="col-sub">Earlier works, people and movements that ${esc(sur)}’s books reference, oldest first.</p>
         ${up.map((g) => node(g, 'up')).join('') || `<div class="card empty"><strong>No upstream references yet</strong>This thinker is on the expansion frontier; see Verification.</div>`}
@@ -1229,7 +1284,7 @@ function viewLineage(tid) {
           <div><a class="btn sm" href="#/thinker/${tid}">Thinker page</a></div>
         </div>
       </aside>
-      <section aria-labelledby="down-h">
+      <section aria-labelledby="down-h" id="lineage-after" class="nav-target">
         <div class="col-head"><h2 id="down-h">Read after</h2><span class="count">${down.length}</span></div>
         <p class="col-sub">Later works that reference ${esc(sur)} or ${esc(sur)}’s books, oldest first.</p>
         ${down.map((g) => node(g, 'down')).join('') || `<div class="card empty"><strong>No later responses yet</strong>Later readers of this thinker have not been catalogued yet.</div>`}
@@ -1237,6 +1292,7 @@ function viewLineage(tid) {
     </div>`;
   wirePicker('center-pick', tid, (id) => { location.hash = `#/lineage/${id}`; });
   main.querySelectorAll('[data-lf]').forEach((b) => (b.onclick = () => { lineageFilter = b.dataset.lf; viewLineage(tid); }));
+  wirePageNav();
 }
 
 // ---------- Timeline ----------
@@ -1498,9 +1554,9 @@ function placeOf(l, o) {
 
 function chapterMap(w, out) {
   const o = db.outlines?.[w.id];
-  if (!o) return '';
+  if (!o) return { html: '', count: 0 };
   const placed = out.map((l) => ({ l, i: placeOf(l, o) })).filter((p) => p.i != null).sort((a, b) => a.i - b.i);
-  if (!placed.length) return '';
+  if (!placed.length) return { html: '', count: 0 };
   const W = vizWidth(), top = 22, h = 18;
   let x = 0; const xs = o.units.map((u, i) => { const gap = i && o.group && o.units[i - 1].g !== u.g ? 6 : 0; x += gap; const r = [x, u.w * W]; x += r[1]; return r; });
   const scale = W / x;
@@ -1518,9 +1574,9 @@ function chapterMap(w, out) {
   </svg>`;
   const list = placed.map((p, k) => `<li><span class="where"><span class="pin-n" aria-hidden="true">${k + 1}</span>${esc(unitLabel(p.i))}</span><span><a class="lnk" href="${hrefOf(p.l.to)}">${esc(titleOf(p.l.to))}</a> <span class="muted">· ${esc(typeLabel(p.l.type))}</span><br><span class="muted">${esc(p.l.claim)}</span></span></li>`).join('');
   const unplaced = out.length - placed.length;
-  return `<section><div class="card"><div class="card-head"><h2 style="margin:0">Where references come up in the book</h2><span class="count">${placed.length}</span></div><div class="viz">
+  return { count: placed.length, html: `<section id="work-map" class="nav-target"><div class="card"><div class="card-head"><h2 style="margin:0">Where references come up in the book</h2><span class="count">${placed.length}</span></div><div class="viz">
     ${svg}<p class="viz-note">Each block is a ${o.unit}, sized by its length in ${esc(o.edition)}. Read the item before you reach its number.${unplaced ? ` ${unplaced} more ${unplaced === 1 ? 'reference runs' : 'references run'} through the whole book or ${unplaced === 1 ? 'has' : 'have'} no single place.` : ''}</p>
-    <ol class="along">${list}</ol></div></div></section>`;
+    <ol class="along">${list}</ol></div></div></section>` };
 }
 
 const vizWidth = () => { const cs = getComputedStyle(main); const inner = main.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight); return Math.max(280, Math.min(1000, (innerWidth > 1100 ? inner - 364 : inner) - 34)); };
@@ -1617,6 +1673,7 @@ function viewWork(id) {
   const path = readingPath(db, idx, id);
   const order = { essential: 0, helpful: 1, background: 2 };
   const steps = path.slice().sort((a, b) => order[a.tier] - order[b.tier] || a.year - b.year);
+  const map = chapterMap(w, out);
   const step = (p) => {
     const direct = p.via.map((v) => db.links.find((l) => l.id === v.link)).filter((l) => l && l.from === id);
     const name = p.kind === 'works' ? p.rec.title : p.rec.name;
@@ -1633,14 +1690,21 @@ function viewWork(id) {
     <div class="page-head"><div><div class="eyebrow"><a class="lnk" href="#/catalog/works">Works</a> / ${esc(w.form)}</div><h1>${esc(w.title)}</h1>
       <p><a class="lnk" href="#/lineage/${w.author}">${esc(authorName(w))}</a> · ${span(w.year, w.year_end)}${w.original_title ? ` · <span lang="">${esc(w.original_title)}</span>` : ''}</p></div></div>
     <p class="lede">${esc(w.overview)}</p>
+    ${pageNav([
+      ['work-before', 'Read before', steps.length],
+      map.html ? ['work-map', 'Where they appear', map.count] : null,
+      ['work-refs', 'References', out.length],
+      ['work-after', 'Read after', inn.length],
+      ['work-facts', 'Key points & facts'],
+    ])}
     <div class="detail">
       <div>
-        <section><div class="card"><div class="card-head"><h2 style="margin:0">Read before this</h2><span class="count">${steps.length}</span><span class="spacer"></span><span class="muted" style="font-size:12px">Nothing published after ${fmtYear(w.year)}</span></div>
+        <section id="work-before" class="nav-target"><div class="card"><div class="card-head"><h2 style="margin:0">Read before this</h2><span class="count">${steps.length}</span><span class="spacer"></span><span class="muted" style="font-size:12px">Nothing published after ${fmtYear(w.year)}</span></div>
           ${pathChronology(w, path)}
           ${steps.length ? `<ol class="path">${steps.map(step).join('')}</ol>` : '<div class="empty"><strong>Nothing to read first, yet</strong>No references from this book have been catalogued.</div>'}
         </div></section>
-        ${chapterMap(w, out)}
-        <section><div class="card"><div class="card-head"><h2 style="margin:0">Every reference, with its evidence</h2><span class="count" id="work-ref-count">${out.length}</span></div>
+        ${map.html}
+        <section id="work-refs" class="nav-target"><div class="card"><div class="card-head"><h2 style="margin:0">Every reference, with its evidence</h2><span class="count" id="work-ref-count">${out.length}</span></div>
           ${out.length ? `<div class="ref-tools">
             <div class="ref-tools-top">${searchBox('ref-q', 'Filter references', 'Filter by author, book or claim', workRefState.q)}
               <button type="button" class="fchip" data-ref-facet="" aria-pressed="${!workRefState.facet}">All<span class="n">${out.length}</span></button>
@@ -1650,10 +1714,10 @@ function viewWork(id) {
             ${facetRows}
           </div>` : ''}
           <div class="ref-list" id="work-ref-list"></div></div></section>
-        <section><div class="card"><div class="card-head"><h2 style="margin:0">Read after: later works that answer it</h2><span class="count">${inn.length}</span></div>
+        <section id="work-after" class="nav-target"><div class="card"><div class="card-head"><h2 style="margin:0">Read after: later works that answer it</h2><span class="count">${inn.length}</span></div>
           <div class="ref-list">${inn.map((l) => refRow(l, 'in')).join('') || '<div class="empty"><strong>No later responses recorded</strong></div>'}</div></div></section>
       </div>
-      <aside>
+      <aside id="work-facts" class="nav-target">
         <div class="card" style="margin-bottom:16px"><div class="card-head"><h2 style="margin:0">Key points</h2></div><div class="card-body"><ul class="points" style="margin:0">${w.key_points.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></div></div>
         <div class="card"><div class="card-body"><dl class="facts">
           <dt>Author</dt><dd><a class="lnk" href="#/thinker/${w.author}">${esc(authorName(w))}</a></dd>
@@ -1693,6 +1757,7 @@ function viewWork(id) {
   } else {
     $('#work-ref-list').innerHTML = '<div class="empty"><strong>No references recorded yet</strong></div>';
   }
+  wirePageNav();
 }
 
 // ---------- Start: pick the book you are about to read ----------
@@ -1727,16 +1792,18 @@ function viewThinker(id) {
   main.innerHTML = `
     <div class="page-head"><div><div class="eyebrow"><a class="lnk" href="#/catalog/thinkers">Thinkers</a> / ${esc(t.origin || '')}</div><h1>${esc(t.name)}</h1><p>${yrs(t.born, t.died)}</p></div>
       <span class="spacer"></span><a class="btn primary" href="#/lineage/${id}">Open lineage</a></div>
+    ${pageNav([['thinker-works', 'Works', ws.length], direct.length ? ['thinker-named', 'Named as a person', direct.length] : null, ['thinker-facts', 'Facts']])}
     <div class="detail"><div>
-      <section><div class="prose"><p>${esc(t.summary)}</p></div></section>
-      <section><div class="card"><div class="card-head"><h2 style="margin:0">Works</h2><span class="count">${ws.length}</span></div>
+      <section class="prose"><p>${esc(t.summary)}</p></section>
+      <section id="thinker-works" class="nav-target"><div class="card"><div class="card-head"><h2 style="margin:0">Works</h2><span class="count">${ws.length}</span></div>
         <div class="ref-list">${ws.map((w) => `<a class="ref" href="#/work/${w.id}"><div><div class="ref-title">${esc(w.title)} <span class="ref-type">· ${span(w.year, w.year_end)} · ${esc(w.form)}</span></div></div><div class="muted" style="font-size:13px">${(() => { const o = db.links.filter((l) => l.from === w.id).length, c = db.links.filter((l) => l.to === w.id).length; return `${plural(o, 'reference')}${c ? ` · cited by ${c}` : ''}`; })()}</div><p>${esc(w.overview)}</p></a>`).join('') || '<div class="empty"><strong>No works yet</strong></div>'}</div></div></section>
-      ${direct.length ? `<section><div class="card"><div class="card-head"><h2 style="margin:0">Named as a person in</h2><span class="count">${direct.length}</span></div><div class="ref-list">${direct.map((l) => refRow(l, 'in')).join('')}</div></div></section>` : ''}
-    </div><aside><div class="card"><div class="card-body"><dl class="facts">
+      ${direct.length ? `<section id="thinker-named" class="nav-target"><div class="card"><div class="card-head"><h2 style="margin:0">Named as a person in</h2><span class="count">${direct.length}</span></div><div class="ref-list">${direct.map((l) => refRow(l, 'in')).join('')}</div></div></section>` : ''}
+    </div><aside id="thinker-facts" class="nav-target"><div class="card"><div class="card-body"><dl class="facts">
       <dt>Lived</dt><dd>${yrs(t.born, t.died)}</dd><dt>Origin</dt><dd>${esc(t.origin || '—')}</dd>
       ${(t.movements || []).length ? `<dt>Movements</dt><dd>${t.movements.map((m) => `<a class="lnk" href="#/movement/${m}">${esc(idx.movements.get(m)?.name)}</a>`).join(', ')}</dd>` : ''}
       <dt>Wikidata</dt><dd>${t.wikidata ? `<a class="lnk" href="https://www.wikidata.org/wiki/${esc(t.wikidata)}" target="_blank" rel="noopener">${esc(t.wikidata)} ${ICON.ext}</a> <span class="muted">· dates cross-checked</span>` : '<span class="muted">Not linked; dates unchecked</span>'}</dd>
     </dl></div></div></aside></div>`;
+  wirePageNav();
 }
 
 function viewMovement(id) {
@@ -1747,14 +1814,16 @@ function viewMovement(id) {
   main.innerHTML = `
     <div class="page-head"><div><div class="eyebrow"><a class="lnk" href="#/catalog/movements">Movements</a></div><h1>${esc(m.name)}</h1><p>${yrs(m.start, m.end, 'present')}</p></div>
 </div>
+    ${pageNav([['movement-ideas', 'Key ideas'], ['movement-refs', 'Where it shows up', refs.length], ['movement-facts', 'Key works & thinkers']])}
     <div class="detail"><div>
-      <section><div class="prose"><p>${esc(m.summary)}</p></div></section>
-      <section><h2>Key ideas</h2><ul class="points">${m.key_ideas.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></section>
-      <section><div class="card"><div class="card-head"><h2 style="margin:0">Where it shows up in the literature</h2><span class="count">${refs.length}</span></div><div class="ref-list">${refs.map((l) => refRow(l, 'in')).join('') || '<div class="empty"><strong>No references yet</strong></div>'}</div></div></section>
-    </div><aside>
+      <section class="prose"><p>${esc(m.summary)}</p></section>
+      <section id="movement-ideas" class="nav-target"><h2>Key ideas</h2><ul class="points">${m.key_ideas.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></section>
+      <section id="movement-refs" class="nav-target"><div class="card"><div class="card-head"><h2 style="margin:0">Where it shows up in the literature</h2><span class="count">${refs.length}</span></div><div class="ref-list">${refs.map((l) => refRow(l, 'in')).join('') || '<div class="empty"><strong>No references yet</strong></div>'}</div></div></section>
+    </div><aside id="movement-facts" class="nav-target">
       <div class="card" style="margin-bottom:16px"><div class="card-head"><h2 style="margin:0">Key works</h2></div><div class="card-body tierlist">${(m.key_works || []).map((w) => { const r = idx.works.get(w); return `<a class="rp" href="#/work/${w}"><span class="muted">${r.year}</span><span>${esc(r.title)} <span class="muted">· ${esc(authorName(r))}</span></span></a>`; }).join('') || '<span class="muted">None listed.</span>'}</div></div>
       <div class="card"><div class="card-head"><h2 style="margin:0">Thinkers</h2></div><div class="card-body tierlist">${members.map((t) => `<a class="rp" href="#/lineage/${t.id}"><span class="muted">${fmtYear(t.born)}</span><span>${esc(t.name)}</span></a>`).join('') || '<span class="muted">None tagged.</span>'}</div></div>
     </aside></div>`;
+  wirePageNav();
 }
 
 // ---------- Sources & method ----------
@@ -1765,17 +1834,19 @@ function viewSources() {
   main.innerHTML = `
     <div class="page-head"><div><div class="eyebrow">Sources & method</div><h1>Where every claim comes from</h1>
       <p>Every reference cites sources, and Claude runs automated checks against them. A reference's status is computed from those checks and citations, never typed in, so a claim can't look stronger than its evidence.</p></div></div>
-    <section class="tier-grid">
+    ${pageNav([['sources-tiers', 'Evidence tiers', 4], ['sources-status', 'Status rules'], ['sources-list', 'All sources', rows.length]])}
+    <section class="tier-grid nav-target" id="sources-tiers">
       ${Object.entries(SOURCE_TIERS).map(([k, v]) => `<div class="card"><div class="card-body"><div style="display:flex;gap:8px;align-items:center;margin-bottom:6px">${tierBadge(k)}<h3>${v.label}</h3><span class="spacer"></span><span class="muted">${db.sources.filter((s) => s.tier === k).length}</span></div><p class="muted" style="margin:0;font-size:13px">${esc(v.desc)}</p></div></div>`).join('')}
     </section>
-    <section class="card" style="margin-bottom:24px"><div class="card-head"><h2 style="margin:0">How a link's status is decided</h2></div><div class="card-body" style="display:grid;gap:10px">
+    <section class="card nav-target" id="sources-status" style="margin-bottom:24px"><div class="card-head"><h2 style="margin:0">How a link's status is decided</h2></div><div class="card-body" style="display:grid;gap:10px">
       ${STATUS_ORDER.map((s) => `<div style="display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center">${badge(s)}<span class="muted">${esc(STATUSES[s].desc)}</span></div>`).join('')}
       <p class="muted" style="margin:6px 0 0;font-size:13px">A text check downloads a public-domain translation from Project Gutenberg, splits it into parts, books, chapters and letters, and passes only if the passage sits where the reference says. A web check fetches a scholarly or reference page and looks for the claim's key terms close together. The validator also checks that no book cites something published after it, that every id resolves, and that thinkers' dates and names match Wikidata.</p>
     </div></section>
-    <div class="card"><div style="overflow-x:auto"><table>
+    <div class="card nav-target" id="sources-list"><div style="overflow-x:auto"><table>
       <thead><tr><th>Tier</th><th>Source</th><th class="hide-sm">Kind</th><th>Used in</th><th class="hide-sm">Link</th></tr></thead>
       <tbody>${rows.map((s) => `<tr><td>${tierBadge(s.tier)}</td><td><div class="tcell-title">${esc(s.title)}</div><div class="tcell-sub">${esc([s.author, s.publisher, s.year].filter(Boolean).join(' · '))}${s.note ? ` — ${esc(s.note)}` : ''}</div></td><td class="hide-sm muted">${esc(s.kind.replace('_', ' '))}</td><td class="num">${used(s.id)} ${used(s.id) === 1 ? 'link' : 'links'}</td><td class="hide-sm">${s.url ? `<a class="lnk" href="${esc(s.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Open ${ICON.ext}</a>` : '<span class="muted">—</span>'}</td></tr>`).join('')}</tbody>
     </table></div></div>`;
+  wirePageNav();
 }
 
 // ---------- Verification ----------
@@ -1792,22 +1863,24 @@ function viewChecks() {
   main.innerHTML = `
     <div class="page-head"><div><div class="eyebrow">Verification</div><h1>How the catalog was checked</h1>
       <p>Claude checked every reference it could, automatically and reproducibly. It ran ${runs.length} checks: ${texts.length} public-domain texts were searched passage by passage and ${pages.length} scholarly or reference pages were fetched. Last run ${esc(db.meta.checked_at)}. Open any reference to see its trail.</p></div></div>
-    <div class="card stats" role="group" aria-label="Filter by status">${STATUS_ORDER.map((s) => `<button class="stat" data-cf="${s}" aria-pressed="${checkFilter === s}"><span class="n">${counts[s] || 0}</span>${badge(s)}</button>`).join('')}</div>
+    ${pageNav([['checks-filter', 'Status filter'], ['checks-list', 'References', list.length], f ? ['checks-expansion', 'Expansion order'] : null, ['checks-texts', 'Texts searched', texts.length], ['checks-validator', 'Validator'], ['checks-log', 'Recent changes']])}
+    <div class="card stats nav-target" id="checks-filter" role="group" aria-label="Filter by status">${STATUS_ORDER.map((s) => `<button class="stat" data-cf="${s}" aria-pressed="${checkFilter === s}"><span class="n">${counts[s] || 0}</span>${badge(s)}</button>`).join('')}</div>
     <div class="detail"><div>
-      <div class="card"><div class="card-head"><h2 style="margin:0">${checkFilter ? STATUSES[checkFilter].label : 'All references, least certain first'}</h2><span class="count">${list.length}</span><span class="spacer"></span>${checkFilter ? '<button class="btn sm ghost" data-cf="">Show all</button>' : ''}</div>
+      <div class="card nav-target" id="checks-list"><div class="card-head"><h2 style="margin:0">${checkFilter ? STATUSES[checkFilter].label : 'All references, least certain first'}</h2><span class="count">${list.length}</span><span class="spacer"></span>${checkFilter ? '<button class="btn sm ghost" data-cf="">Show all</button>' : ''}</div>
         <div class="ref-list">${list.map((l) => `<div style="padding:10px 16px 0;font-size:12px" class="muted">In <a class="lnk" href="#/work/${l.from}">${esc(titleOf(l.from))}</a> (${esc(authorName(idx.works.get(l.from)))})</div>${refRow(l, 'out')}`).join('') || '<div class="empty"><strong>Nothing in this group</strong></div>'}</div></div>
     </div><aside>
-      ${f ? `<div class="card" style="margin-bottom:16px"><div class="card-head"><h2 style="margin:0">Expansion order</h2></div><div class="card-body" style="display:grid;gap:10px">
+      ${f ? `<div class="card nav-target" id="checks-expansion" style="margin-bottom:16px"><div class="card-head"><h2 style="margin:0">Expansion order</h2></div><div class="card-body" style="display:grid;gap:10px">
         <p class="muted" style="margin:0;font-size:13px">${esc(f.rule)}</p>
         <ol class="frontier">${f.rings.map((r) => `<li><strong>${esc(r.label)}</strong> <span class="status ${r.state === 'done' ? 'verified' : r.state === 'next' ? 'weak' : 'sourced'}">${esc(r.state)}</span><div class="muted">${r.thinkers.length ? r.thinkers.map((t) => idx.thinkers.has(t) ? `<a class="lnk" href="#/lineage/${t}">${esc(idx.thinkers.get(t).name)}</a>` : esc(t)).join(', ') : 'Chosen from the catalog when this ring starts.'}</div>${r.note ? `<div class="muted">${esc(r.note)}</div>` : ''}</li>`).join('')}</ol>
       </div></div>` : ''}
-      <div class="card" style="margin-bottom:16px"><div class="card-head"><h2 style="margin:0">Texts searched</h2><span class="count">${texts.length}</span></div><div class="card-body"><ul class="plain">${texts.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div></div>
-      <div class="card" style="margin-bottom:16px"><div class="card-head"><h2 style="margin:0">Validator</h2><span class="spacer"></span><span class="muted" style="font-size:12px">${db.issues.filter((i) => i.level === 'error').length} errors · ${db.issues.filter((i) => i.level === 'warning').length} warnings</span></div>
+      <div class="card nav-target" id="checks-texts" style="margin-bottom:16px"><div class="card-head"><h2 style="margin:0">Texts searched</h2><span class="count">${texts.length}</span></div><div class="card-body"><ul class="plain">${texts.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div></div>
+      <div class="card nav-target" id="checks-validator" style="margin-bottom:16px"><div class="card-head"><h2 style="margin:0">Validator</h2><span class="spacer"></span><span class="muted" style="font-size:12px">${db.issues.filter((i) => i.level === 'error').length} errors · ${db.issues.filter((i) => i.level === 'warning').length} warnings</span></div>
         ${issues.map((i) => `<div class="issue"><span class="lvl ${i.level}">${i.level}</span><span><span class="mono">${esc(i.id)}</span> <span class="muted">${esc(i.field)}</span><br>${esc(i.message)}</span></div>`).join('') || '<div class="empty" style="padding:16px"><strong>No errors or warnings</strong>Integrity, chronology and Wikidata dates all pass.</div>'}
       </div>
-      <div class="card"><div class="card-head"><h2 style="margin:0">Recent changes</h2></div><div class="card-body"><ul class="log">${db.changelog.map((e) => `<li><span class="muted mono" style="white-space:nowrap">${esc(e.at.slice(0, 10))}</span><span>${esc(e.by)} ${esc(e.action)}d <span class="mono">${esc(e.collection)}/${esc(e.id)}</span>${e.note ? ` <span class="muted">· ${esc(e.note)}</span>` : ''}</span></li>`).join('') || '<li class="muted">No changes yet.</li>'}</ul></div></div>
+      <div class="card nav-target" id="checks-log"><div class="card-head"><h2 style="margin:0">Recent changes</h2></div><div class="card-body"><ul class="log">${db.changelog.map((e) => `<li><span class="muted mono" style="white-space:nowrap">${esc(e.at.slice(0, 10))}</span><span>${esc(e.by)} ${esc(e.action)}d <span class="mono">${esc(e.collection)}/${esc(e.id)}</span>${e.note ? ` <span class="muted">· ${esc(e.note)}</span>` : ''}</span></li>`).join('') || '<li class="muted">No changes yet.</li>'}</ul></div></div>
     </aside></div>`;
   main.querySelectorAll('[data-cf]').forEach((b) => (b.onclick = () => { checkFilter = b.dataset.cf === checkFilter ? null : b.dataset.cf || null; viewChecks(); }));
+  wirePageNav();
 }
 
 function notFound(kind, id) {
