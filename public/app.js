@@ -636,9 +636,12 @@ function chapterMap(w, out) {
   const scale = W / x;
   const groups = []; o.units.forEach((u, i) => { if (!groups.length || groups[groups.length - 1].g !== u.g) groups.push({ g: u.g, x: xs[i][0] * scale }); });
   const hitSet = new Set(placed.map((p) => p.i));
-  const pins = []; placed.forEach((p, k) => { const [ux, uw] = xs[p.i]; const cx = (ux + uw / 2) * scale; const prev = pins.filter((q) => Math.abs(q.cx - cx) < 18).length; pins.push({ cx, k, lift: prev }); });
+  // Put each pin in the first vertical lane where it clears its neighbours, then size the
+  // viewBox to the tallest stack so pins never spill over the note and list below.
+  const pins = []; placed.forEach((p, k) => { const [ux, uw] = xs[p.i]; const cx = (ux + uw / 2) * scale; let lift = 0; while (pins.some((q) => q.lift === lift && Math.abs(q.cx - cx) < 18)) lift++; pins.push({ cx, k, lift }); });
+  const maxLift = pins.reduce((m, p) => Math.max(m, p.lift), 0);
   const unitLabel = (i) => { const u = o.units[i]; const g = o.group ? `${(GROUP_LABEL[o.group] || String)(u.g)}, ` : ''; return o.unit === 'letter' ? `Letter of ${u.n}` : o.unit === 'section' ? `${g}§${u.n}` : `${g}ch. ${u.n}`; };
-  const svg = `<svg viewBox="-4 0 ${W + 8} ${top + h + 44}" role="img" aria-label="Map of ${esc(w.title)} by ${o.group || o.unit}, with ${placed.length} references marked. The same references are listed below in reading order.">
+  const svg = `<svg viewBox="-4 0 ${W + 8} ${top + h + 44 + maxLift * 16}" role="img" aria-label="Map of ${esc(w.title)} by ${o.group || o.unit}, with ${placed.length} references marked. The same references are listed below in reading order.">
     ${o.group ? groups.map((g, i) => { const avail = (groups[i + 1]?.x ?? W + 40) - g.x; const full = (GROUP_LABEL[o.group] || String)(g.g); const short = typeof g.g === 'number' ? toRoman(g.g) : ''; const t = full.length * 6.2 + 6 < avail ? full : short.length * 6.2 + 4 < avail ? short : ''; return t ? `<text x="${g.x}" y="12">${esc(t)}</text>` : ''; }).join('') : `<text x="0" y="12">Start</text><text x="${W}" y="12" text-anchor="end">End</text>`}
     ${xs.map(([ux, uw], i) => `<rect class="unit ${hitSet.has(i) ? 'hit' : ''}" x="${ux * scale}" y="${top}" width="${Math.max(uw * scale, 1)}" height="${h}" rx="2" data-tip="${esc(unitLabel(i))}"/>`).join('')}
     ${pins.map((p) => `<line class="pin-line" x1="${p.cx}" x2="${p.cx}" y1="${top + h}" y2="${top + h + 10 + p.lift * 16}"/><circle class="pin" cx="${p.cx}" cy="${top + h + 18 + p.lift * 16}" r="8"/><text x="${p.cx}" y="${top + h + 22 + p.lift * 16}" text-anchor="middle" style="fill:#fff;font-weight:600;font-size:10px">${p.k + 1}</text>`).join('')}
@@ -689,11 +692,58 @@ function pathChronology(w, path) {
   </svg><div class="legend" aria-hidden="true"><span><svg width="12" height="12"><circle cx="6" cy="6" r="5" class="dot-e" fill="var(--fg)"/></svg>Essential</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--bg)" stroke="var(--fg-2)" stroke-width="1.5"/></svg>Helpful</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="var(--bg)" stroke="var(--border-2)" stroke-width="1.5"/></svg>Background</span><span>Distance back in time is on a log scale.</span></div></div>`;
 }
 
+let workRefState = { work: null, q: '', facet: '' };
+const refText = (s) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const surnameOf = (name) => { const p = String(name || '').trim().split(/\s+/); return p.length > 1 ? p[p.length - 1] : name; };
+
 function viewWork(id) {
   const w = idx.works.get(id);
   if (!w) return notFound('work', id);
+  if (workRefState.work !== id) workRefState = { work: id, q: '', facet: '' };
   const out = db.links.filter((l) => l.from === id);
   const inn = db.links.filter((l) => l.to === id).sort((a, b) => yearOfId(a.from) - yearOfId(b.from));
+  // Facets group references by author (the person plus their referenced books) and also expose
+  // each referenced book and movement on its own, with counts.
+  const facets = (() => {
+    const authors = new Map(), books = new Map(), movements = new Map();
+    const add = (map, key, label, extra = {}) => { if (!map.has(key)) map.set(key, { id: key, label, n: 0, ...extra }); map.get(key).n++; };
+    for (const l of out) {
+      const t = idx.any(l.to); if (!t) continue;
+      if (t.kind === 'works') {
+        add(books, l.to, t.rec.title, { by: idx.thinkers.get(t.rec.author)?.name || t.rec.author });
+        add(authors, t.rec.author, idx.thinkers.get(t.rec.author)?.name || t.rec.author);
+      } else if (t.kind === 'thinkers') add(authors, l.to, t.rec.name);
+      else if (t.kind === 'movements') add(movements, l.to, t.rec.name);
+    }
+    const sort = (m) => [...m.values()].sort((a, b) => b.n - a.n || a.label.localeCompare(b.label));
+    return { authors: sort(authors), books: sort(books), movements: sort(movements) };
+  })();
+  const refMatches = (l) => {
+    if (workRefState.facet) {
+      const sep = workRefState.facet.indexOf(':');
+      const kind = workRefState.facet.slice(0, sep), fid = workRefState.facet.slice(sep + 1);
+      if (kind === 'work' || kind === 'movement') { if (l.to !== fid) return false; }
+      else {
+        const t = idx.any(l.to);
+        const author = t?.kind === 'works' ? t.rec.author : t?.kind === 'thinkers' ? t.rec.id : null;
+        if (author !== fid) return false;
+      }
+    }
+    const q = refText(workRefState.q.trim());
+    if (q) {
+      const t = idx.any(l.to);
+      const author = t?.kind === 'works' ? authorName(t.rec) : t?.kind === 'thinkers' ? t.rec.name : '';
+      const hay = refText(`${titleOf(l.to)} ${author} ${t?.kind || ''} ${typeLabel(l.type)} ${l.locator || ''} ${l.claim || ''} ${l.quote || ''}`);
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  };
+  const facetBtn = (kind, f) => `<button type="button" class="fchip" data-ref-facet="${kind}:${esc(f.id)}" aria-pressed="${workRefState.facet === `${kind}:${f.id}`}">${esc(f.label)}${f.by ? ` <span class="ref-chip-by">${esc(surnameOf(f.by))}</span>` : ''}<span class="n">${f.n}</span></button>`;
+  const facetRows = [
+    facets.authors.length ? `<div class="ref-facet-row"><span class="ref-filter-label">Authors</span><div class="ref-chips" role="group" aria-label="Filter by referenced author">${facets.authors.map((f) => facetBtn('author', f)).join('')}</div></div>` : '',
+    facets.books.length ? `<div class="ref-facet-row"><span class="ref-filter-label">Books</span><div class="ref-chips" role="group" aria-label="Filter by referenced book">${facets.books.map((f) => facetBtn('work', f)).join('')}</div></div>` : '',
+    facets.movements.length ? `<div class="ref-facet-row"><span class="ref-filter-label">Movements</span><div class="ref-chips" role="group" aria-label="Filter by referenced movement">${facets.movements.map((f) => facetBtn('movement', f)).join('')}</div></div>` : '',
+  ].join('');
   const path = readingPath(db, idx, id);
   const order = { essential: 0, helpful: 1, background: 2 };
   const steps = path.slice().sort((a, b) => order[a.tier] - order[b.tier] || a.year - b.year);
@@ -720,8 +770,16 @@ function viewWork(id) {
           ${steps.length ? `<ol class="path">${steps.map(step).join('')}</ol>` : '<div class="empty"><strong>Nothing to read first, yet</strong>No references from this book have been catalogued.</div>'}
         </div></section>
         ${chapterMap(w, out)}
-        <section><div class="card"><div class="card-head"><h2 style="margin:0">Every reference, with its evidence</h2><span class="count">${out.length}</span></div>
-          <div class="ref-list">${out.map((l) => refRow(l, 'out')).join('') || '<div class="empty"><strong>No references recorded yet</strong></div>'}</div></div></section>
+        <section><div class="card"><div class="card-head"><h2 style="margin:0">Every reference, with its evidence</h2><span class="count" id="work-ref-count">${out.length}</span></div>
+          ${out.length ? `<div class="ref-tools">
+            <div class="ref-tools-top">${searchBox('ref-q', 'Filter references', 'Filter by author, book or claim', workRefState.q)}
+              <button type="button" class="fchip" data-ref-facet="" aria-pressed="${!workRefState.facet}">All<span class="n">${out.length}</span></button>
+              <span class="spacer"></span><span class="ref-shown" id="ref-shown" aria-live="polite">Showing ${out.length} of ${out.length}</span>
+              <button type="button" class="btn sm ghost" id="ref-clear" hidden>Clear filters</button>
+            </div>
+            ${facetRows}
+          </div>` : ''}
+          <div class="ref-list" id="work-ref-list"></div></div></section>
         <section><div class="card"><div class="card-head"><h2 style="margin:0">Read after: later works that answer it</h2><span class="count">${inn.length}</span></div>
           <div class="ref-list">${inn.map((l) => refRow(l, 'in')).join('') || '<div class="empty"><strong>No later responses recorded</strong></div>'}</div></div></section>
       </div>
@@ -736,6 +794,35 @@ function viewWork(id) {
         </dl></div></div>
       </aside>
     </div>`;
+  if (out.length) {
+    const listEl = $('#work-ref-list'), shownEl = $('#ref-shown'), clearBtn = $('#ref-clear'), countEl = $('#work-ref-count');
+    const clearAll = () => {
+      workRefState.q = ''; workRefState.facet = '';
+      const q = $('#ref-q'); if (q) q.value = '';
+      const clearQ = $('[data-clear="ref-q"]'); if (clearQ) clearQ.hidden = true;
+      apply();
+    };
+    const apply = () => {
+      const shown = out.filter(refMatches);
+      listEl.innerHTML = shown.map((l) => refRow(l, 'out')).join('') || '<div class="empty"><strong>No references match these filters</strong><button type="button" class="btn sm ghost" id="ref-empty-clear">Clear filters</button></div>';
+      countEl.textContent = shown.length;
+      shownEl.textContent = `Showing ${shown.length} of ${out.length}`;
+      clearBtn.hidden = !(workRefState.facet || workRefState.q.trim());
+      main.querySelectorAll('[data-ref-facet]').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.refFacet || '') === workRefState.facet)));
+      const emptyClear = $('#ref-empty-clear');
+      if (emptyClear) emptyClear.onclick = clearAll;
+    };
+    wireSearch('ref-q', (v) => { workRefState.q = v; apply(); });
+    main.querySelectorAll('[data-ref-facet]').forEach((b) => (b.onclick = () => {
+      const f = b.dataset.refFacet || '';
+      workRefState.facet = f && workRefState.facet === f ? '' : f;
+      apply();
+    }));
+    clearBtn.onclick = clearAll;
+    apply();
+  } else {
+    $('#work-ref-list').innerHTML = '<div class="empty"><strong>No references recorded yet</strong></div>';
+  }
 }
 
 // ---------- Start: pick the book you are about to read ----------
